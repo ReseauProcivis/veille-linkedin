@@ -1,16 +1,44 @@
 {
- "date": "2026-11-20",
- "valide": "2026-11-20T08:32:12.534Z",
+ "date": "2026-11-27",
+ "valide": "2026-11-27T10:15:49.054Z",
  "temps_forts": [
   {
    "n": 1,
    "page": "CIS Promotion",
    "groupe": "Procivis Savoie (CIS)",
    "page_url": "https://www.linkedin.com/company/cis-promotion/",
-   "urn": "urn:li:activity:7529212325657104384",
-   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7529212325657104384",
+   "urn": "urn:li:activity:7531752397225005056",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7531752397225005056",
    "date": "16 h",
-   "texte": "🏗️ C’EST PARTI POUR MELIA !\nÀ Montmélian, les travaux de MELIA viennent de démarrer ! 🚧\n\nUne nouvelle étape concrète pour cette résidence idéalement située à proximité de la gare, des écoles et des commerces.\n🌿 Des appartements neuf du T2 au T4\n📍 Un emplacement pratique au quotidien\n🏡 Et surtout, un projet qui prend désormais forme sur le terrain !\n\nLe chantier démarre… mais il est encore temps de choisir votre futur logement parmi les dernières opportunités disponibles.\n👉 Vous avez un projet immobilier à Montmélian ? Contactez CIS PROMOTION pour découvrir les logements disponibles et leurs conditions.\n\n#CISPromotion #Melia #Montmélian #Travaux #ImmobilierNeuf #AppartementNeuf #Savoie",
+   "texte": "🏡 HANAMI : VOTRE FUTUR CHEZ-VOUS DEVIENT RÉALITÉ !\n\nÀ Tours-en-Savoie, la livraison de HANAMI est en cours ! Une nouvelle étape pour cette résidence qui s'apprête à accueillir ses habitants.\n\nEt si vous profitiez de cette occasion pour découvrir les dernières opportunités ?\n✨ Des appartements confortables\n🌿 Des espaces extérieurs avec vues montagnes\n🔑 Une résidence livrée\n📦 La perspective d'un emménagement sans attendre plusieurs mois de construction\n\nVous avez un projet immobilier dans le secteur d'Albertville ?\n👉 Contactez CIS PROMOTION pour découvrir les dernières disponibilités et organiser votre visite.\n\n#CISPromotion #Hanami #ToursEnSavoie #Livraison #ImmobilierNeuf #AppartementNeuf #Savoie #ProjetImmobilier",
+   "auteur": "CIS PROMOTION",
+   "entete": "",
+   "reprise": null,
+   "kind": [
+    "imageComponent"
+   ],
+   "images": [
+    {
+     "url": "https://media.licdn.com/dms/image/v2/D4E22AQE0CRZUqRz0XQ/feedshare-shrink_800/B4EaIYkyhnI8Ag-/0/1795708628303?e=1797465600&v=beta&t=U19uOCZzehlOWBN3JPjHRJQ0HY1ymeJN0Qn7ueypC7s",
+     "w": 640,
+     "h": 360
+    }
+   ],
+   "doc_pages": [],
+   "video": null,
+   "photo": {
+    "url": "https://media.licdn.com/dms/image/v2/D4E22AQE0CRZUqRz0XQ/feedshare-shrink_800/B4EaIYkyhnI8Ag-/0/1795708628303?e=1797465600&v=beta&t=U19uOCZzehlOWBN3JPjHRJQ0HY1ymeJN0Qn7ueypC7s"
+   }
+  },
+  {
+   "n": 2,
+   "page": "CIS Promotion",
+   "groupe": "Procivis Savoie (CIS)",
+   "page_url": "https://www.linkedin.com/company/cis-promotion/",
+   "urn": "urn:li:activity:7531386278810959873",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7531386278810959873",
+   "date": "2 j",
+   "texte": "✨ EN AVANT-PREMIÈRE : DÉCOUVREZ EPUR !\n\nUn nouveau programme immobilier se prépare… et il pourrait bien correspondre à votre projet !\nEPUR, la nouvelle résidence signée CIS PROMOTION, vous ouvre de nouvelles perspectives pour devenir propriétaire.\n\nEt si vous profitiez d'un dispositif avantageux pour concrétiser votre achat ?\n💡 EPUR est éligible à la TVA réduite, sous conditions.\nUn avantage à découvrir dès maintenant pour étudier votre projet immobilier et envisager votre futur logement.\n\n📩 Vous souhaitez découvrir EPUR en avant-première ? Contactez CIS PROMOTION pour recevoir les premières informations.\n\n#CISPromotion #EPUR #NouveauProgramme #ImmobilierNeuf #TVARéduite #ProjetImmobilier #DevenirPropriétaire #Savoie",
    "auteur": "CIS PROMOTION",
    "entete": "",
    "reprise": null,
@@ -19,260 +47,62 @@
    ],
    "images": [
     {
-     "url": "https://media.licdn.com/dms/image/v2/D4E05AQHujmmxF34uPQ/videocover-high/B4EaHz2NX2HoBM-/0/1795092438060?e=1795770000&v=beta&t=VhxkGOrGehtemwDwzyHYtPR_Xx9hyqWZiLwoV_UtSSM",
-     "w": 960,
+     "url": "https://media.licdn.com/dms/image/v2/D4E05AQEeM2H-FZjHUg/videocover-high/B4EaIRwdK_I8BM-/0/1795594245961?e=1796374800&v=beta&t=Oj0QEZjrtv_VHFSUzo-koY3vgFd8rLSFYE9Ziy7UNHE",
+     "w": 1162,
      "h": 720
     }
    ],
    "doc_pages": [],
    "video": {
-    "url": "https://dms.licdn.com/playlist/vid/v2/D4E05AQHujmmxF34uPQ/mp4-720p-30fp-crf28/B4EaHz2NX2HoB8-/0/1795092438614?e=1795770000&v=beta&t=ADWywSl-Mg0G75yVvQPD8XMFlwgw6H8-_VuF5vjLUqc",
-    "w": 960,
-    "h": 720,
-    "duree_ms": 8000
+    "url": "https://dms.licdn.com/playlist/vid/v2/D4E05AQEeM2H-FZjHUg/mp4-720p-30fp-crf28/B4EaIRwdK_I8B8-/0/1795594246837?e=1796374800&v=beta&t=l4mzFCr8PX1A342U6AJt_8ZnUNVFOtBSCOT_czrKqyE",
+    "w": 720,
+    "h": 446,
+    "duree_ms": 16500
    },
    "photo": {
-    "video": "https://dms.licdn.com/playlist/vid/v2/D4E05AQHujmmxF34uPQ/mp4-720p-30fp-crf28/B4EaHz2NX2HoB8-/0/1795092438614?e=1795770000&v=beta&t=ADWywSl-Mg0G75yVvQPD8XMFlwgw6H8-_VuF5vjLUqc",
-    "t": 0
-   }
-  },
-  {
-   "n": 2,
-   "page": "Régie Simonneau",
-   "groupe": "SLCI (Procivis Rhône)",
-   "page_url": "https://www.linkedin.com/company/r%C3%A9gie-simonneau-lyon/",
-   "urn": "urn:li:activity:7529203836738256896",
-   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7529203836738256896",
-   "date": "17 h",
-   "texte": "🎂 220 ans de la Régie Simonneau | Paroles de client\n\nPour nos 220 ans, la parole est à un client dont la famille nous fait confiance depuis plusieurs générations. 🎉👨‍👦‍👦\n\nJean-René B. est client de la Régie depuis les années 70, une histoire commencée par son grand-père et qui se poursuit aujourd’hui avec lui. 🏡\n\n💬 « La relation avec la Régie s’étend sur deux siècles ! On peut parler de relation intergénérationnelle. »\n\nS’il devait résumer cette relation en deux mots, ce serait : promptitude et efficacité. ⚡ Deux qualités que nos gestionnaires et leurs assistants s’attachent à faire vivre chaque jour.\n\nCe qu’il apprécie avant tout, c’est la possibilité de communiquer facilement au quotidien. 📞 « Cette proximité est un véritable atout qui différencie la Régie. » Une proximité qu’il associe à une identité ancrée dans les valeurs traditionnelles, celles qui nous accompagnent depuis 1806. 🏛️\n\nEt pour nos 220 ans, son message tient en trois mots : « Ne changez rien. » ✨ Avec une conviction : ce bel esprit d’équipe portera la Régie bien au-delà des 220 bougies. 🕯️\n\nMerci, Jean-René, à vous et à votre famille, pour cette fidélité et pour ces mots qui touchent toute l’équipe. 🙏❤️\n\nSylvain RICHERD, Caroline Guinamard- Cohen, Benoît de Montgrand\n\n#RégieSimonneau #220ans #ParolesDeClient #GestionLocative #Immobilier #Lyon #RelationClient",
-   "auteur": "Régie Simonneau",
-   "entete": "",
-   "reprise": null,
-   "kind": [
-    "documentComponent"
-   ],
-   "images": [],
-   "doc_pages": [
-    "https://media.licdn.com/dms/image/v2/D4E10AQH6Af6MKojJew/ads-document-cover-images_1920/B4EaH0a75UHoBA-/0/1795102069961?e=1795770000&v=beta&t=LY-POWY9idHfZdoCzR1YrcuGI4yZI_KXol_hH9AZDfk",
-    "https://media.licdn.com/dms/image/v2/D4E10AQH6Af6MKojJew/ads-document-cover-images_1920/B4EaH0a75UHoBA-/1/1795102069961?e=1795770000&v=beta&t=Mr6VmoPip_msw3PTso_VeXlGAlVpawT6_xDVnlu-gws",
-    "https://media.licdn.com/dms/image/v2/D4E10AQH6Af6MKojJew/ads-document-cover-images_1920/B4EaH0a75UHoBA-/2/1795102069961?e=1795770000&v=beta&t=VnbAZP-nrWoiq6t-NebwDzpWCBDQ0D_IyPSLge7uh2s"
-   ],
-   "video": null,
-   "photo": {
-    "url": "https://media.licdn.com/dms/image/v2/D4E10AQH6Af6MKojJew/ads-document-cover-images_1920/B4EaH0a75UHoBA-/0/1795102069961?e=1795770000&v=beta&t=LY-POWY9idHfZdoCzR1YrcuGI4yZI_KXol_hH9AZDfk"
+    "video": "https://dms.licdn.com/playlist/vid/v2/D4E05AQEeM2H-FZjHUg/mp4-720p-30fp-crf28/B4EaIRwdK_I8B8-/0/1795594246837?e=1796374800&v=beta&t=l4mzFCr8PX1A342U6AJt_8ZnUNVFOtBSCOT_czrKqyE",
+    "t": 8
    }
   },
   {
    "n": 3,
-   "page": "Cabinet Cartallier",
-   "groupe": "SLCI (Procivis Rhône)",
-   "page_url": "https://www.linkedin.com/company/cabinet-cartallier/",
-   "urn": "urn:li:activity:7528496068431392768",
-   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7528496068431392768",
+   "page": "Groupe Habiter Alpes",
+   "groupe": "Procivis Savoie (CIS)",
+   "page_url": "https://www.linkedin.com/company/groupe-cis-73/",
+   "urn": "urn:li:activity:7530913218878373889",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7530913218878373889",
    "date": "3 j",
-   "texte": "🏗️ Les Jardins à Chalon : le chantier de rénovation énergétique suit son cours\nLes travaux de rénovation énergétique de la copropriété Les Jardins à Chalon-sur-Saône progressent conformément au calendrier établi.\nLes équipes poursuivent actuellement la mise en œuvre de l'isolation thermique par l'extérieur, une étape majeure qui permettra d'améliorer durablement le confort des résidents tout en réduisant les consommations énergétiques du bâtiment.\nGrâce à la mobilisation de l'ensemble des intervenants, le chantier avance dans les délais prévus, avec un objectif constant de qualité et de maîtrise des performances énergétiques futures de la résidence.\n\n#RénovationÉnergétique #Copropriété #TransitionÉnergétique #ChalonSurSaône #LesJardins",
-   "auteur": "Cabinet Cartallier - Chalon sur Saône",
+   "texte": "🎨 Une résidence avec sa propre signature artistique !\n\nRécemment livrée à Saint-Alban-Leysse, la résidence SÉSAME a accueilli une initiative originale proposée par CIS Promotion : la réalisation d’une fresque participative pour décorer le hall de l’immeuble.\n\nUne belle manière d’apporter une identité singulière aux espaces communs et de faire de ce lieu de passage un espace vivant et convivial.\n\n🎥 Merci à Savoie News pour ce reportage qui met en lumière cette initiative et bravo à toutes celles et ceux qui ont contribué à sa réalisation !\n\n#GroupeCIS #CISPromotion #SESAME #SaintAlbanLeysse #FresqueParticipative #ImmobilierNeuf #ArtEtArchitecture #BienVivreEnsemble #Savoie",
+   "auteur": "Groupe CIS",
    "entete": "",
-   "reprise": null,
+   "reprise": {
+    "auteur": "Savoie News",
+    "texte": "🎨 Une fresque participative prend vie à la résidence Sésame\n\nAprès un premier atelier de réflexion organisé en septembre, la fresque murale de la résidence Sésame, à Saint-Alban-Leysse, a pris vie dans le hall de l’immeuble. Imaginée collectivement par les habitants, cette œuvre apporte désormais une touche de couleur et de convivialité à leur quotidien.\n\nAccompagnés par l’artiste locale Juliette Rat-Patron, les résidents ont participé à sa réalisation en s’essayant eux-mêmes à la peinture. Une expérience appréciée, qui leur a permis de s’approprier les espaces communs tout en partageant un moment créatif.\n\nPour CIS Promotion, à l’initiative du projet, cette fresque va bien au-delà de l’embellissement du hall : elle symbolise le lien entre les habitants et leur cadre de vie. L’ambition est d’ailleurs de faire de ces créations participatives une véritable signature des futures résidences.\n\n#Savoie #saintalbanleysse #fresque #murale #hall #entrée #créatif"
+   },
    "kind": [
-    "imageComponent"
+    "linkedInVideoComponent"
    ],
-   "images": [
-    {
-     "url": "https://media.licdn.com/dms/image/v2/D4E22AQEIN55eCk7zSw/feedshare-image-high-res/B4EaHqXRsXHMAQ-/0/1794933334358?e=1796860800&v=beta&t=YxmS-9RRemUbsuT8Fr421iUbY0FCQZIJsIv2Wn2Exks",
-     "w": 2048,
-     "h": 1536
-    }
-   ],
+   "images": [],
    "doc_pages": [],
-   "video": null,
-   "photo": {
-    "url": "https://media.licdn.com/dms/image/v2/D4E22AQEIN55eCk7zSw/feedshare-image-high-res/B4EaHqXRsXHMAQ-/0/1794933334358?e=1796860800&v=beta&t=YxmS-9RRemUbsuT8Fr421iUbY0FCQZIJsIv2Wn2Exks"
-   }
+   "video": {
+    "url": "https://dms.licdn.com/playlist/vid/v2/D4E05AQFB7kmI5DxSzA/mp4-720p-30fp-crf28/B4EaH86WWYHQB4-/0/1795244538208?e=1796374800&v=beta&t=wIj5TgZg7z0TZRJfzl7GIZ5W9UXNu5ONa1jtmkgVFIQ",
+    "w": 720,
+    "h": 1280,
+    "duree_ms": 100533
+   },
+   "photo": null
   },
   {
    "n": 4,
-   "page": "OFS PNA",
-   "groupe": "Procivis Nouvelle Aquitaine",
-   "page_url": "https://www.linkedin.com/company/ofs-procivis-en-nouvelle-aquitaine/",
-   "urn": "urn:li:activity:7529201017029165056",
-   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7529201017029165056",
-   "date": "17 h",
-   "texte": "ON VOUS DEMANDE D’ETRE ENCORE UN PEU PATIENT : PLUS QU’UN MOIS ET VOUS ETES DEDANS !!!\n\nL’ABRI-FAMILIAL, acteur de PROCIVIS NOUVELLE AQUITAINE, réalise actuellement l’opération Patio Verde composées de 8 maisons avec jardins et stationnement.\n\nLes travaux avancent bien et la livraison est imminente…\n\nD’ici moins d’un mois, ce sont 8 familles qui vont pouvoir aménager dans leur nouveau logement acquis à des prix très compétitifs grâce au montage en bail réel solidaire (BRS).\n\nLes maisons T3 se sont vendus à 180 000 € et les T4 à 225 000 € dans un site exceptionnel à deux pas de l’océan tout en restant très proche du centre-ville et de ses commerces et services.\n\nUn grand merci à l’équipe de L’ABRI-FAMILIAL ainsi qu’aux entreprises, architecte, bureaux d’études et autres intervenants pour cette très forte implication avant la livraison.\n\nMerci également à nos acquéreurs pour leur patience. Noël approche, … et vous pourrez bientôt passer les fêtes au sein de votre nouvel habitat fraîchement livré.\n\n#Procivis #ProcivisNouvelleAquitaine #AbriFamilial #BRS #BailRéelSolidaire #AccessionSociale #LogementAbordable #Labenne #Landes #Habitat #Territoires #LogementPourTous",
-   "auteur": "Stéphane Canonne",
-   "entete": "OFS Procivis en Nouvelle Aquitaine reposted this",
-   "reprise": null,
-   "kind": [
-    "imageComponent"
-   ],
-   "images": [
-    {
-     "url": "https://media.licdn.com/dms/image/v2/D4E22AQHWtlSsPo3w_w/feedshare-image-high-res/B4EaH0XOuHKQAU-/0/1795101093183?e=1796860800&v=beta&t=t81yVxrp56Op3ZHYsEa3V6Jc-B-YggG5S0hRxLgcUzA",
-     "w": 2048,
-     "h": 1078
-    },
-    {
-     "url": "https://media.licdn.com/dms/image/v2/D4E22AQHwTbsJA_i8pA/feedshare-image-high-res/B4EaH0XP.xIIAU-/0/1795101098402?e=1796860800&v=beta&t=yFxtrFRkrI1dcA-D1cRgkdl_wOiM58TA_9JFTaoOLso",
-     "w": 2048,
-     "h": 921
-    },
-    {
-     "url": "https://media.licdn.com/dms/image/v2/D4E22AQExWzjD_uWIqw/feedshare-image-high-res/B4EaH0XPfSGoAQ-/0/1795101096611?e=1796860800&v=beta&t=0AjFT2TApc-M8jqLOaaV-RWUlZdVBcY7SKtHeYAamIg",
-     "w": 2048,
-     "h": 921
-    },
-    {
-     "url": "https://media.licdn.com/dms/image/v2/D4E22AQG03nLNpYQF-w/feedshare-shrink_1280/B4EaH0XLD3GsAM-/0/1795101078113?e=1796860800&v=beta&t=uDvq00HYMaKi-0AY1Iv6LTxHR5N0nkzcb8HZ8_kOzNE",
-     "w": 1280,
-     "h": 2103
-    },
-    {
-     "url": "https://media.licdn.com/dms/image/v2/D4E22AQHAViTQUShVfQ/feedshare-image-high-res/B4EaH0XKssKwAQ-/0/1795101076719?e=1796860800&v=beta&t=49UZhJwhLaGdgOcU0z86A_yMyCPLmL_XSuAGmfrYlh0",
-     "w": 2048,
-     "h": 1263
-    }
-   ],
-   "doc_pages": [],
-   "video": null,
-   "photo": {
-    "url": "https://media.licdn.com/dms/image/v2/D4E22AQHWtlSsPo3w_w/feedshare-image-high-res/B4EaH0XOuHKQAU-/0/1795101093183?e=1796860800&v=beta&t=t81yVxrp56Op3ZHYsEa3V6Jc-B-YggG5S0hRxLgcUzA"
-   }
-  },
-  {
-   "n": 5,
-   "page": "Groupe CISN",
-   "groupe": "Groupe CISN",
-   "page_url": "https://www.linkedin.com/company/groupecisn/",
-   "urn": "urn:li:activity:7529176728188108801",
-   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7529176728188108801",
-   "date": "19 h",
-   "texte": "🗨️ \"Il faut lever les freins à la construction\" \"Le logement répond d'abord à un besoin social\"\n\n🙏 Merci à Céline Coletto pour ce bel article qui permet de mettre en lumière l'invitation de Matthieu Nédonchelle à la Commission européenne où il a défendu au nom du Groupe CISN le modèle coopératif et le renforcement des moyens pour produire des logements accessibles.\n\nHaut Conseil de Stabilité financière (HCSF)\nProcivis\nL'Union sociale pour l'habitat\nUSH des Pays de la Loire \nTrouver un Logement Neuf.com\n\n#CoopérativeImmobilière #AccessionSociale #BailRéelSolidaire #PSLA #locationaccession #LogementNeuf #PromotionImmobiliere",
-   "auteur": "Groupe CISN",
+   "page": "Nacarat",
+   "groupe": "Tisserin (Procivis Nord)",
+   "page_url": "https://www.linkedin.com/company/nacarat/",
+   "urn": "urn:li:activity:7531750828945375232",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7531750828945375232",
+   "date": "16 h",
+   "texte": "𝐈𝐥 𝐲 𝐚 𝐝𝐞𝐬 𝐜𝐡𝐚𝐧𝐭𝐢𝐞𝐫𝐬 𝐪𝐮𝐢 𝐨𝐧𝐭 𝐮𝐧𝐞 𝐡𝐢𝐬𝐭𝐨𝐢𝐫𝐞 𝐮𝐧 𝐩𝐞𝐮 𝐩𝐥𝐮𝐬 𝐬𝐢𝐧𝐠𝐮𝐥𝐢𝐞̀𝐫𝐞 𝐪𝐮𝐞 𝐥𝐞𝐬 𝐚𝐮𝐭𝐫𝐞𝐬.\n\nCalligramme, à Dunkerque, en fait partie.\n \nPorté par un confrère, en septembre 2024, le chantier s'arrête. Pendant près d'un an, 31 logements en pause, beaucoup de questions, très peu de réponses.\n\n1 an après, Nacarat fait le choix de reprendre l'intégralité de la société de projet pour lui donner une suite. Repartir de zéro ? Non merci. On garde les engagements, les acquéreurs, les entreprises, les partenaires, et on termine ce qui avait été commencé. \n \nAujourd'hui, le gros œuvre est terminé et le chantier a retrouvé son rythme. Alors on a sorti le traditionnel gigot bitume pour fêter ça. Et il a aussi fallu s'armer de courage pour affronter les températures ! 😉 \n \nDerrière cette relance, il y a surtout des femmes et des hommes qui ont accepté de rejouer collectif. Un grand merci à la Ville de Dunkerque, aux entreprises qui ont poursuivi l'aventure, aux partenaires qui ont gardé confiance, aux futurs habitants et aux équipes Nacarat qui n'ont pas lâché !\n\nCalligramme n'est plus seulement un chantier qui a repris. C'est un projet qui avance. Et ça, ça méritait bien un gigot bitume. Mention spéciale à la SMAC - Enveloppe du bâtiment / Etanchéité pour sa cuisson parfaite👏\n\nAttention les yeux, y'a du beau monde dans ce projet 👇  : \n\nFrançois MEGRET | Marie-Claude Kurdejak | Emilie TEJEIRO  | 𝐃𝐨𝐦𝐢𝐧𝐢𝐪𝐮𝐞 𝐋𝐢𝐚𝐠𝐫𝐞  | Olivier WARYN  | Guillaume DEVOS  | laurent TANCHOU  | Clément DESREUMAUX | 𝐀𝐧𝐭𝐡𝐨𝐧𝐲 𝐀𝐠𝐚𝐜𝐡𝐞 | Simon DUBREUX  | Florian Barthel | Melody Duhem | Thomas Beyaert | 𝐏𝐢𝐞𝐫𝐫𝐞 𝐁𝐫𝐨𝐮𝐜𝐤𝐞 | 𝐍𝐢𝐜𝐨𝐥𝐚𝐬 𝐝𝐞 𝐁𝐫𝐨𝐮𝐜𝐤𝐞𝐫 | Gauthier Lamour  | PATRICK vaesken  | Laurent MAZOUNI (Ville de Dunkerque) | Benoît Hennebelle  | François Desmazière | Vincent VOSGIEN | Justine Agache | Marcelline DUVET  | Simon Delpierre \n\nSMAC - Enveloppe du bâtiment / Etanchéité | Groupe Qualiconsult | CHRETIEN BATIMENT | 𝐕𝐀𝐍 𝐄𝐄𝐂𝐊𝐄 | CAMBRAI CHARPENTE | Opale façade | 𝐉𝐋𝐌 | BAVETTA CONSTRUCTION | R2C | 𝐒𝐀𝐑𝐋 𝐌𝐄𝐇𝐌𝐄𝐓 | 𝐈𝐍𝐃𝐈𝐆𝐎 | Baticrea Littoral | 𝐋𝐈𝐓𝐓𝐎𝐑𝐀𝐋 𝐄𝐋𝐄𝐂 | 𝐋𝐈𝐓𝐓𝐎𝐑𝐀𝐋 𝐄𝐍𝐄𝐑𝐆𝐈𝐄𝐒 | Otis Elevator Co. | 𝐍𝐄𝐄𝐃 𝐀𝐆𝐄𝐍𝐂𝐄𝐌𝐄𝐍𝐓 | SV PROPRETE | Communauté urbaine de Dunkerque | Atradius France | Sia Habitat",
+   "auteur": "Nacarat",
    "entete": "",
-   "reprise": null,
-   "kind": [
-    "articleComponent"
-   ],
-   "images": [
-    {
-     "url": "https://media.licdn.com/dms/image/sync/v2/D4E27AQGV_WHqirx3aw/articleshare-shrink_1280_800/B4EaHy0r7uHoAg-/0/1795075261046?e=1795770000&v=beta&t=uywiR-xYfiDX3EPUX-fzw_vEhsqQzVkZgH5sv1wmkA0",
-     "w": 750,
-     "h": 563
-    }
-   ],
-   "doc_pages": [],
-   "video": null,
-   "photo": {
-    "url": "https://media.licdn.com/dms/image/sync/v2/D4E27AQGV_WHqirx3aw/articleshare-shrink_1280_800/B4EaHy0r7uHoAg-/0/1795075261046?e=1795770000&v=beta&t=uywiR-xYfiDX3EPUX-fzw_vEhsqQzVkZgH5sv1wmkA0"
-   }
-  },
-  {
-   "n": 6,
-   "page": "Edifides",
-   "groupe": "Procivis Calvados (Edifidès)",
-   "page_url": "https://www.linkedin.com/company/edifides/",
-   "urn": "urn:li:activity:7527034806157787138",
-   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7527034806157787138",
-   "date": "7 j",
-   "texte": "[ INAUGURATION - Ouistreham Riva-Bella ]\nHier nous avons inauguré notre nouvelle résidence \"Les Belles Rives\", aux côtés de Romain Bail, maire de Ouistreham Riva-Bella, de nos partenaires et de nos acquéreurs, qui ont désormais les clés en main 🔑\n\nLa résidence compte18 logements, du 2 au 4 pièces, situés entre port et plage, au cœur de la ville et de ses commerces et services, le tout, à proximité de Caen. Un cadre de vie privilégié sur la Côte de Nacre ! 🌊☀️​\n\nUn grand merci à toutes celles et ceux qui ont fait naître ce projet : l'agence Millet-Chilou-Gardette architectes, les entreprises de chantier, nos équipes ainsi qu'aux services de la ville. Et bienvenue chez vous aux nouveaux habitants ! 💙\n\n📍 A Ouistreham Riva-Bella, l'histoire continue pour nous avec bientôt de nouvelles inaugurations... #staytuned\n\n#Édifidès #Ouistreham #CôteDeNacre #ImmobilierNeuf #Normandie #Calvados #Promoteur #Inauguration",
-   "auteur": "EDIFIDES",
-   "entete": "",
-   "reprise": null,
-   "kind": [
-    "imageComponent"
-   ],
-   "images": [
-    {
-     "url": "https://media.licdn.com/dms/image/v2/D4E22AQHejr_1JAickA/feedshare-image-high-res/B4EaHVmQ9CJ4AY-/0/1794584940744?e=1796860800&v=beta&t=2gSXygSNva9-OV3qTWnXoiP2rVVNp8bZp5fyZ76AdJk",
-     "w": 2016,
-     "h": 1512
-    },
-    {
-     "url": "https://media.licdn.com/dms/image/v2/D4E22AQE2rJ13zCIQtA/feedshare-image-high-res/B4EaHVmQ.OKwAQ-/0/1794584940925?e=1796860800&v=beta&t=YQeQ2NaHMKjFM6DTnZFSo9lTSemggBHdW5Trner0N4c",
-     "w": 1653,
-     "h": 1318
-    },
-    {
-     "url": "https://media.licdn.com/dms/image/v2/D4E22AQG9vD3SiGZ1HA/feedshare-image-high-res/B4EaHVmRAHHAAQ-/0/1794584940982?e=1796860800&v=beta&t=MPpqBqckFixR7eUFexBp5k1VoEyjMPNIEBvbzAYWCWM",
-     "w": 2016,
-     "h": 1512
-    },
-    {
-     "url": "https://media.licdn.com/dms/image/v2/D4E22AQEnb17FjZi9AQ/feedshare-image-high-res/B4EaHVmQ_tIIAQ-/0/1794584940972?e=1796860800&v=beta&t=mB5DPNkbQ7bGi4hVLjRhYrH2NaXPtSTUVLpZSHQtEYk",
-     "w": 2016,
-     "h": 1512
-    },
-    {
-     "url": "https://media.licdn.com/dms/image/v2/D4E22AQE_QayYhJ2BlQ/feedshare-image-high-res/B4EaHVmQ.pHEAU-/0/1794584940868?e=1796860800&v=beta&t=BSGapWGcvqGSinlAxLhhJ6VuQRHeyNYrhw4TCawSYnI",
-     "w": 2016,
-     "h": 1512
-    },
-    {
-     "url": "https://media.licdn.com/dms/image/v2/D4E22AQHG64cCmUBhnQ/feedshare-image-high-res/B4EaHVmRBhHEAU-/0/1794584941359?e=1796860800&v=beta&t=QRTMdGG64Y7_D9ps2_gJtaEmgtvOOnAK9C1s0WZj5hM",
-     "w": 2048,
-     "h": 959
-    },
-    {
-     "url": "https://media.licdn.com/dms/image/v2/D4E22AQGTTeamyTrREQ/feedshare-image-high-res/B4EaHVmQ_tG8AQ-/0/1794584941833?e=1796860800&v=beta&t=aEwh-GIA9e7AnGWWspIV5MHx_0yl-ngMPfhHiOSyTNg",
-     "w": 2048,
-     "h": 1352
-    }
-   ],
-   "doc_pages": [],
-   "video": null,
-   "photo": {
-    "url": "https://media.licdn.com/dms/image/v2/D4E22AQHejr_1JAickA/feedshare-image-high-res/B4EaHVmQ9CJ4AY-/0/1794584940744?e=1796860800&v=beta&t=2gSXygSNva9-OV3qTWnXoiP2rVVNp8bZp5fyZ76AdJk"
-   }
-  },
-  {
-   "n": 7,
-   "page": "Eclisse promotion",
-   "groupe": "Procivis Sud Massif Central Toulouse Pyrénées",
-   "page_url": "https://www.linkedin.com/company/eclisse-promotion/",
-   "urn": "urn:li:activity:7528369048888344576",
-   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7528369048888344576",
-   "date": "3 j",
-   "texte": "À Toulouse, sur les bords de la Garonne, le chantier de la résidence Vista Verde avance. \n\nLes façades prennent forme et les coursives extérieures articulent progressivement les liaisons entre les bâtiments, à chaque étage. En toiture, les charpentes des attiques dessinent la silhouette du projet. \n\nL’architecture ouverte et fragmentée se révèle à travers des volumes décalés, qui offrent de larges percées et des perspectives vers le fleuve.\n \nLa résidence comptera 147 logements répartis en cinq paires de bâtiments organisées autour de jardins et d'espaces de convivialité. \n\nElizabeth De Portzamparc\n\nSporting Promotion Eclisse Promotion SYN ARCHITECTURES Eneco XMGE STDI SOCOTEC Atelier d'architecture Diana\n\nAlexandre Belle Sarah Coriat morgane cauchy",
-   "auteur": "2Portzamparc Architects | Urban Planners",
-   "entete": "Eclisse Promotion reposted this",
-   "reprise": null,
-   "kind": [
-    "imageComponent"
-   ],
-   "images": [
-    {
-     "url": "https://media.licdn.com/dms/image/v2/D4E22AQE5Y48Zlt8RVw/feedshare-image-high-res/B4EaHjwtIeHAAQ-/0/1794822558783?e=1796860800&v=beta&t=YqTeXjD1j8KsiHcrLwMrbTeHHV4uxkPpXvqT2bRNdH8",
-     "w": 2048,
-     "h": 1364
-    },
-    {
-     "url": "https://media.licdn.com/dms/image/v2/D4E22AQGGx6HI2uLKHg/feedshare-image-high-res/B4EaHjws.EIAAQ-/0/1794822557814?e=1796860800&v=beta&t=ahLqmlOA6jcFYWBn7VLeW__QAj_CNgGKL2n0hneW1Hg",
-     "w": 1195,
-     "h": 749
-    },
-    {
-     "url": "https://media.licdn.com/dms/image/v2/D4E22AQGh7PjODGs5sw/feedshare-image-high-res/B4EaHjwtKVKwAQ-/0/1794822558903?e=1796860800&v=beta&t=k9NyKBEvD6BS9J83V3wT31IZOQSgM1KkvZqagKNLqc0",
-     "w": 1817,
-     "h": 1536
-    }
-   ],
-   "doc_pages": [],
-   "video": null,
-   "photo": {
-    "url": "https://media.licdn.com/dms/image/v2/D4E22AQGGx6HI2uLKHg/feedshare-image-high-res/B4EaHjws.EIAAQ-/0/1794822557814?e=1796860800&v=beta&t=ahLqmlOA6jcFYWBn7VLeW__QAj_CNgGKL2n0hneW1Hg"
-   }
-  },
-  {
-   "n": 8,
-   "page": "PROCIVIS ALSACE",
-   "groupe": "Procivis Alsace",
-   "page_url": "https://www.linkedin.com/company/procivis-alsace/",
-   "urn": "urn:li:activity:7529076105773817856",
-   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7529076105773817856",
-   "date": "1 j",
-   "texte": "À Strasbourg, un couple sans enfant qui déclare jusqu’à 58 000 euros de revenu net imposable peut acheter son logement en bail réel solidaire. Et très peu de gens le savent.\n\nLe BRS existe depuis 2015. Il sépare le terrain du logement : un organisme de foncier solidaire garde le terrain, le ménage achète les murs et verse une petite redevance pour le sol. Le prix est nettement inférieur à celui du marché, et l’acquéreur reste pleinement propriétaire de son logement.\n\nAu micro de Marie-Belle Parseghian pour AirZen Radio, Guillemine Robein, directrice générale de PROCIVIS Alsace, insiste sur un point : « 𝘐𝘭 𝘧𝘢𝘶𝘵 𝘲𝘶𝘦 𝘭𝘦𝘴 𝘨𝘦𝘯𝘴 𝘢𝘪𝘦𝘯𝘵 𝘤𝘰𝘯𝘴𝘤𝘪𝘦𝘯𝘤𝘦 𝘲𝘶’𝘪𝘭 𝘺 𝘢 𝘦́𝘯𝘰𝘳𝘮𝘦́𝘮𝘦𝘯𝘵 𝘥𝘦 𝘱𝘦𝘳𝘴𝘰𝘯𝘯𝘦𝘴 𝘲𝘶𝘪 𝘺 𝘴𝘰𝘯𝘵 𝘦́𝘭𝘪𝘨𝘪𝘣𝘭𝘦𝘴. »\n\nLe dispositif a une autre qualité, qui se voit à la revente. Le prix est encadré, la spéculation n’y a pas sa place, et le ménage suivant achète à son tour à un prix accessible. Pour Guillemine Robein, c’est « 𝘶𝘯 𝘭𝘰𝘨𝘦𝘮𝘦𝘯𝘵 𝘲𝘶𝘪 𝘷𝘢 𝘳𝘦𝘴𝘵𝘦𝘳 𝘱𝘰𝘶𝘳 𝘵𝘰𝘶𝘫𝘰𝘶𝘳𝘴 𝘢𝘣𝘰𝘳𝘥𝘢𝘣𝘭𝘦 ».\n\nLes trois épisodes de la série, où intervient aussi Matthieu Nédonchelle, directeur général du Groupe CISN, sont à écouter sur AirZen Radio. Le lien est en premier commentaire.",
-   "auteur": "Procivis",
-   "entete": "PROCIVIS Alsace reposted this",
    "reprise": null,
    "kind": [
     "linkedInVideoComponent"
@@ -280,58 +110,53 @@
    "images": [],
    "doc_pages": [],
    "video": {
-    "url": "https://dms.licdn.com/playlist/vid/v2/D5605AQEvVmUfAeXtow/mp4-720p-30fp-crf28/B56aHpFBWGGgB4-/0/1794911775392?e=1795770000&v=beta&t=t_bMpCoLNSvJWvebfEU9Bz0Oy9SFdTawGqD0w6003bY",
+    "url": "https://dms.licdn.com/playlist/vid/v2/D4E05AQGC0vMyWUgksA/mp4-720p-30fp-crf28/B4EaIYnaxBIkB4-/0/1795709321724?e=1796374800&v=beta&t=TFEXcFTSrD-l3YDMwvoCHv72y4ZDaVU19sGKLv3HVM0",
     "w": 720,
     "h": 900,
-    "duree_ms": 67700
+    "duree_ms": 33400
    },
    "photo": {
-    "video": "https://dms.licdn.com/playlist/vid/v2/D5605AQEvVmUfAeXtow/mp4-720p-30fp-crf28/B56aHpFBWGGgB4-/0/1794911775392?e=1795770000&v=beta&t=t_bMpCoLNSvJWvebfEU9Bz0Oy9SFdTawGqD0w6003bY",
-    "t": 5.8
+    "video": "https://dms.licdn.com/playlist/vid/v2/D4E05AQGC0vMyWUgksA/mp4-720p-30fp-crf28/B4EaIYnaxBIkB4-/0/1795709321724?e=1796374800&v=beta&t=TFEXcFTSrD-l3YDMwvoCHv72y4ZDaVU19sGKLv3HVM0",
+    "t": 26.7
    }
   },
   {
-   "n": 9,
-   "page": "IMMO DE FRANCE AIN",
-   "groupe": "Procivis Ain",
-   "page_url": "https://www.linkedin.com/company/immo-de-france-ain/",
-   "urn": "urn:li:activity:7528895643231289345",
-   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7528895643231289345",
-   "date": "2 j",
-   "texte": "Deux belles pages qui se tournent cette semaine à Bourg-en-Bresse ! 🔑🥂 \n\nEntre ce joli T3 du côté de Montholon et ce studio fonctionnel dans la rue du Stand, ce sont deux beaux projets de vie qui viennent de se concrétiser chez le notaire. \n\nUn grand merci à mes vendeurs pour leur confiance tout au long de l’aventure, et je souhaite beaucoup de bonheur aux nouveaux propriétaires dans leur chez-eux. \n\nSi vous avez un projet immobilier en tête dans le coin, n’hésitez pas à me faire signe, on en discute quand vous voulez ! ☕\n\n#bourgenbresse #polliat #ain #immobilier\n\nIMMO de France Ain",
-   "auteur": "Quentin MOISSON",
-   "entete": "IMMO de France Ain reposted this",
+   "n": 5,
+   "page": "Tisserin Habitat",
+   "groupe": "Tisserin (Procivis Nord)",
+   "page_url": "https://www.linkedin.com/company/tisserin-habitat/",
+   "urn": "urn:li:activity:7531703555750055937",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7531703555750055937",
+   "date": "19 h",
+   "texte": "𝟓𝟎 𝐋𝐎𝐆𝐄𝐌𝐄𝐍𝐓𝐒 - 𝟐𝟒 𝐌𝐎𝐈𝐒 - 𝐔𝐍 𝐍𝐎𝐔𝐕𝐄𝐀𝐔 𝐂𝐀𝐏 𝐏𝐎𝐔𝐑 𝐋𝐄 𝐂𝐀𝐃𝐑𝐄 𝐃𝐄 𝐕𝐈𝐄 !\n\nEt si votre prochain chantier avait un impact bien au-delà des murs que vous allez rénover ?\n\nChez Tisserin Habitat, nous ne faisons pas que réhabiliter des bâtiments. Nous transformons des lieux de vie, nous améliorons le quotidien des habitants et nous préparons le patrimoine de demain.\n\nAujourd'hui, nous lançons un nouvel appel d'offres pour une opération d'envergure :\n\n🏗️ 𝟓𝟎 𝐥𝐨𝐠𝐞𝐦𝐞𝐧𝐭𝐬 𝐢𝐧𝐝𝐢𝐯𝐢𝐝𝐮𝐞𝐥𝐬 𝐚̀ 𝐫𝐞́𝐡𝐚𝐛𝐢𝐥𝐢𝐭𝐞𝐫 𝐚̀ 𝐕𝐢𝐥𝐥𝐞𝐧𝐞𝐮𝐯𝐞 𝐝'𝐀𝐬𝐜𝐪 !\nAU MENU DU CHANTIER :\n→ Rénovation des façades et de l'enveloppe du bâtiment\n→ Modernisation des menuiseries\n→ Mise à niveau des installations électriques et thermiques\n→ Rénovation des équipements sanitaires\n→ Ventilation et travaux de finition\n\n📍 𝐎𝐔̀ ? Rue David et rue du Moulin d'Ascq – Villeneuve d'Ascq\n⏳ 𝐂𝐎𝐌𝐁𝐈𝐄𝐍 𝐃𝐄 𝐓𝐄𝐌𝐏𝐒 ? 24 mois de travaux prévisionnels\n📅 𝐀̀ 𝐕𝐎𝐒 𝐀𝐆𝐄𝐍𝐃𝐀𝐒 ! Date limite de remise des offres : 23/12/2026 – 12 h\n\n𝐔𝐍 𝐏𝐑𝐎𝐉𝐄𝐓 𝐂𝐎𝐋𝐋𝐄𝐂𝐓𝐈𝐅, 𝐃𝐄𝐒 𝐄𝐗𝐏𝐄𝐑𝐓𝐈𝐒𝐄𝐒 𝐂𝐎𝐌𝐏𝐋𝐄́𝐌𝐄𝐍𝐓𝐀𝐈𝐑𝐄𝐒\n👥 Maîtrise d'ouvrage : Tisserin Habitat – représentée par Sophie Citerne\n👥 Maîtrise d'œuvre : MANING – représentée par Guillaume Drelon\n\n𝐄𝐍𝐓𝐑𝐄𝐏𝐑𝐈𝐒𝐄𝐒 𝐃𝐔 𝐁𝐓𝐏, 𝐀̀ 𝐕𝐎𝐔𝐒 𝐃𝐄 𝐉𝐎𝐔𝐄𝐑 !\nVous avez le savoir-faire, les équipes et l'envie de relever le défi ? C'est le moment de vous positionner !\n\n•Consultez le dossier de consultation et déposez votre candidature sur notre plateforme :\n👉 https://lnkd.in/dFZ9px6\n\n50 logements à transformer. Des habitants à accompagner. Un patrimoine à faire évoluer.\n\nEt si c'était votre prochain chantier ?\n\n#TisserinHabitat #AppelDOffres #MarchésPublics #Réhabilitation #LogementSocial #BTP #VilleneuveDAscq #ConstruireDemain",
+   "auteur": "Tisserin Habitat",
+   "entete": "",
    "reprise": null,
    "kind": [
     "imageComponent"
    ],
    "images": [
     {
-     "url": "https://media.licdn.com/dms/image/v2/D4E22AQEZPgWsfLC3HQ/feedshare-image-high-res/B4EaHvxAMxGwAQ-/0/1795023963194?e=1796860800&v=beta&t=VoHHyelhBOenKmCYjuSHjItnhgWxtLUIku81I5U4kD8",
-     "w": 1080,
-     "h": 1350
-    },
-    {
-     "url": "https://media.licdn.com/dms/image/v2/D4E22AQGCH_UZoWMPfQ/feedshare-image-high-res/B4EaHvxAXbJ4AU-/0/1795023963864?e=1796860800&v=beta&t=a1nnl5skwAhD4x-MM7rjQpLvQLThyx9ePiTWKMSleqg",
-     "w": 1080,
-     "h": 1350
+     "url": "https://media.licdn.com/dms/image/v2/D4E22AQGD9-hQLgVNxQ/feedshare-shrink_800/B4EaISzGFIKAAg-/0/1795611714100?e=1797465600&v=beta&t=DELUEJGiRXlSlieK0Rx6ncVKVXvU39EbSkQUd0lcROg",
+     "w": 800,
+     "h": 362
     }
    ],
    "doc_pages": [],
    "video": null,
    "photo": {
-    "url": "https://media.licdn.com/dms/image/v2/D4E22AQEZPgWsfLC3HQ/feedshare-image-high-res/B4EaHvxAMxGwAQ-/0/1795023963194?e=1796860800&v=beta&t=VoHHyelhBOenKmCYjuSHjItnhgWxtLUIku81I5U4kD8"
+    "url": "https://media.licdn.com/dms/image/v2/D4E22AQGD9-hQLgVNxQ/feedshare-shrink_800/B4EaISzGFIKAAg-/0/1795611714100?e=1797465600&v=beta&t=DELUEJGiRXlSlieK0Rx6ncVKVXvU39EbSkQUd0lcROg"
    }
   },
   {
-   "n": 10,
+   "n": 6,
    "page": "Polimmo Promotion Aménagement",
    "groupe": "Procivis Bretagne (Polimmo)",
    "page_url": "https://www.linkedin.com/company/polimmo-promotion-amenagement/",
-   "urn": "urn:li:activity:7528857092363829248",
-   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7528857092363829248",
-   "date": "2 j",
-   "texte": "🚧 Travaux - Lotissement Les Coteaux de la Montagne - Inzinzac-Lochrist\n\nLes travaux de première phase sont terminés au lotissement Les Coteaux de la Montagne ! Les acquéreurs poursuivent leur construction sur leur terrain.\n\n🌳 8 terrains à bâtir de 280 à 405 m² sont encore disponibles dans ce lotissement ! C'est un charmant lotissement au calme, entouré de verdure, tout en étant proche des commodités de la ville. Situé proche de la rivière du Blavet, cela séduit les acquéreurs !\n\nPlus de renseignements sur ce lotissement :\n☎️ 02 98 95 99 92\n👉 https://bit.ly/3UVXa4H\n\n#travaux #lotissement #terrainsàbâtir #inzinzaclochrist",
+   "urn": "urn:li:activity:7531748702277779456",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7531748702277779456",
+   "date": "16 h",
+   "texte": "🚧 Travaux - Résidence Hestia à Briec de l'Odet\n\nLe chantier avance bien ! À l'intérieur, les sols sont en cours de pose dans les appartements. À l'extérieur, les aménagements ont démarré pour dessiner les futurs espaces verts et abords de la résidence.\n\nEncore quelques temps à patienter ! Les futurs résidents pourront bientôt découvrir leur nouveau chez-soi !\n\nIl reste 2 appartements T3 à la vente :\n☎️ 02 98 95 99 92\n👉 https://bit.ly/4zQkiBe\n\n#appartement #travaux #neuf #briec",
    "auteur": "Polimmo Promotion Aménagement",
    "entete": "",
    "reprise": null,
@@ -340,26 +165,395 @@
    ],
    "images": [
     {
-     "url": "https://media.licdn.com/dms/image/v2/D4E22AQH7SUI2OnFSxg/feedshare-image-high-res/B4EaHPRqvpKQAQ-/0/1794478878694?e=1796860800&v=beta&t=1YhKfq63qBXgePeMiWInKOnd9w3rdHIRm9dQhzOf61o",
-     "w": 2048,
-     "h": 1365
+     "url": "https://media.licdn.com/dms/image/v2/D4E22AQE9rCcWJ3EE7w/feedshare-image-high-res/B4EaISVDiEIIAU-/0/1795603839895?e=1797465600&v=beta&t=MGTRiFmxChJtEMH5Se2Xgk_QrcKow3ViG_cLKiN6-FA",
+     "w": 1536,
+     "h": 1536
     }
    ],
    "doc_pages": [],
    "video": null,
    "photo": {
-    "url": "https://media.licdn.com/dms/image/v2/D4E22AQH7SUI2OnFSxg/feedshare-image-high-res/B4EaHPRqvpKQAQ-/0/1794478878694?e=1796860800&v=beta&t=1YhKfq63qBXgePeMiWInKOnd9w3rdHIRm9dQhzOf61o"
+    "url": "https://media.licdn.com/dms/image/v2/D4E22AQE9rCcWJ3EE7w/feedshare-image-high-res/B4EaISVDiEIIAU-/0/1795603839895?e=1797465600&v=beta&t=MGTRiFmxChJtEMH5Se2Xgk_QrcKow3ViG_cLKiN6-FA"
+   }
+  },
+  {
+   "n": 7,
+   "page": "Construction horizontale",
+   "groupe": "Procivis Nouvelle Aquitaine",
+   "page_url": "https://www.linkedin.com/company/constructionhorizontale/",
+   "urn": "urn:li:activity:7530978604353183744",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7530978604353183744",
+   "date": "3 j",
+   "texte": "Avec son plan en L et son architecture contemporaine, le modèle Kiwano associe esthétique, luminosité et fonctionnalité. Sa configuration permet notamment de créer un espace extérieur plus intimiste, tout en s’adaptant à différents types de terrains. \n\nÀ l’intérieur, tout est pensé pour le confort de la famille :\n-Un séjour spacieux et lumineux, véritable cœur de la maison\n- 3 ou 4 chambres selon vos besoins\n- Plusieurs surfaces disponibles, de 90 à 115 m²\n- Des configurations avec ou sans garage\n- Un plan en L qui permet de profiter pleinement de son extérieur \n\nAvec ses différentes configurations, Kiwano peut ainsi évoluer selon votre projet et la composition de votre foyer.\n\nVous imaginez déjà votre quotidien dans cette maison ? 💭\n\nContactez nos équipes pour découvrir les différents plans du modèle Kiwano et étudier votre projet de construction.\n\nhttps://lnkd.in/eeT_6bT7\n\n🏡 Construction Horizontale, l’accessible de qualité.",
+   "auteur": "CONSTRUCTION HORIZONTALE - Acteur de PROCIVIS Nouvelle Aquitaine",
+   "entete": "",
+   "reprise": null,
+   "kind": [
+    "documentComponent"
+   ],
+   "images": [],
+   "doc_pages": [
+    "https://media.licdn.com/dms/image/v2/D4E1FAQFMjTVfI_wyLQ/feedshare-document-cover-images_1920/B4EaINYtvjHQBQ-/0/1795520913811?e=1796374800&v=beta&t=weLSp0iFy3ckY4oRliJJtQyyKtX_hhGaHbqs8P6RejU",
+    "https://media.licdn.com/dms/image/v2/D4E1FAQFMjTVfI_wyLQ/feedshare-document-cover-images_1920/B4EaINYtvjHQBQ-/1/1795520913811?e=1796374800&v=beta&t=EtAivOadXx7c51bHEVofs4X7JuWn5aRi9K15vquB_j8",
+    "https://media.licdn.com/dms/image/v2/D4E1FAQFMjTVfI_wyLQ/feedshare-document-cover-images_1920/B4EaINYtvjHQBQ-/2/1795520913811?e=1796374800&v=beta&t=k6ZoBMb1cEXFT-SuaMproijLRGhY3IME87Ac24hcDGU"
+   ],
+   "video": null,
+   "photo": {
+    "url": "https://media.licdn.com/dms/image/v2/D4E1FAQFMjTVfI_wyLQ/feedshare-document-cover-images_1920/B4EaINYtvjHQBQ-/0/1795520913811?e=1796374800&v=beta&t=weLSp0iFy3ckY4oRliJJtQyyKtX_hhGaHbqs8P6RejU"
+   }
+  },
+  {
+   "n": 8,
+   "page": "SOVI",
+   "groupe": "Procivis Nouvelle Aquitaine",
+   "page_url": "https://www.linkedin.com/company/sudouestvillages-sovi/",
+   "urn": "urn:li:activity:7531391571674726401",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7531391571674726401",
+   "date": "2 j",
+   "texte": "Vous rêvez de construire une maison qui vous ressemble, dans un cadre de vie agréable aux portes de Bordeaux ?\n\nDécouvrez Le Clos du Châtaignier, un lotissement intimiste de 9 terrains à bâtir, situé au centre de Saint-Aubin-de-Médoc, au cœur de Bordeaux Métropole.\n\n- Un emplacement privilégié pour votre projet de construction :\n- Des terrains de 468 à 585 m² pour imaginer votre future maison\n- Des parcelles viabilisées et libres de constructeur\n- Un environnement résidentiel verdoyant\n- Des commerces, écoles et services et pistes cyclables à proximité\n-Un accès facilité à Bordeaux grâce à la ligne G du Bus Express \n\nDes terrains à partir de 222 000 € et jusqu’au 20 décembre profitez de notre offre de lancement, 10 000 € offerts pour les 5 premières réservations.\n\nUn jardin pour profiter des beaux jours, des espaces pensés pour votre quotidien et la liberté de choisir votre constructeur : donnez vie à votre projet au Clos du Châtaignier ! \n\nPrix du terrain seul, hors construction et frais annexes, sous réserve de disponibilité.",
+   "auteur": "SOVI - Acteur de PROCIVIS Nouvelle Aquitaine",
+   "entete": "",
+   "reprise": null,
+   "kind": [
+    "imageComponent"
+   ],
+   "images": [
+    {
+     "url": "https://media.licdn.com/dms/image/v2/D4E22AQGamCpe-2OE3g/feedshare-image-high-res/B4EaITgumwI8AQ-/0/1795623676634?e=1797465600&v=beta&t=J9LY39PrlHl6vrM0UxpZAjT_PBPCoUa03V7rN1Z5-SQ",
+     "w": 1080,
+     "h": 1350
+    }
+   ],
+   "doc_pages": [],
+   "video": null,
+   "photo": {
+    "url": "https://media.licdn.com/dms/image/v2/D4E22AQGamCpe-2OE3g/feedshare-image-high-res/B4EaITgumwI8AQ-/0/1795623676634?e=1797465600&v=beta&t=J9LY39PrlHl6vrM0UxpZAjT_PBPCoUa03V7rN1Z5-SQ"
+   }
+  },
+  {
+   "n": 9,
+   "page": "L'abri familial",
+   "groupe": "Procivis Nouvelle Aquitaine",
+   "page_url": "https://www.linkedin.com/company/l-abri-familial/",
+   "urn": "urn:li:activity:7530951100447911937",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7530951100447911937",
+   "date": "3 j",
+   "texte": "Nouveauté à Talence : devenez propriétaire à partir de 145 000 € soit 619 €/mois* !\n\nVous rêvez de devenir propriétaire à Talence, à proximité de Bordeaux, des commerces et des transports ?\n\nDécouvrez HARMONIA, notre nouveau programme immobilier en Bail Réel Solidaire (BRS), dont la commercialisation vient de débuter !\n\n📍 Située au 554-556 cours de la Libération à Talence, cette résidence neuve à l'architecture contemporaine vous propose un cadre de vie idéal, entre dynamisme urbain et tranquillité résidentielle.\n\nSeulement 5 appartements du T2 au T4, pensés pour votre confort au quotidien :\n- Un balcon pour profiter de l'extérieur\n- Un séjour lumineux avec cuisine ouverte\n- 1 à 2 places de stationnement\n- Un abri vélo\n\nUn emplacement privilégié :\n- Tram B, arrêt Peixotto, à 5 minutes à pied\n- Universités, écoles et commerces à proximité\n- Centre-ville de Bordeaux à environ 15 minutes\n\n💰 Des appartements à partir de 619 €/mois grâce au BRS !*\nCe dispositif permet d'accéder à la propriété à un prix plus abordable, avec la possibilité de bénéficier d'une TVA réduite et du Prêt à Taux Zéro (PTZ), sous conditions.\n\nLivraison prévisionnelle : 4ᵉ trimestre 2028. La commercialisation est lancée : ne tardez pas à vous renseigner !\n\n📞 05 56 01 64 96\n📩 commercial@abri-familial.fr\n\n(*) Mensualités de 619 € (hors assurances) pour l’achat de l’appartement n° 1304 au R+3, d’une surface habitable de 47,05 m², avec un balcon et une place de stationnement, dont le prix de vente est de 145 000 € TTC (TVA à 5,5%), vendu en bail réel solidaire (BRS), en zone A. Mensualité de 619 €, pour un exemple de financement d’un couple sans enfant, primo-accédants, dont le revenu fiscal de référence N-2 est de 23 000 € avec un apport de 14 500 €, des frais d’actes estimés à 4 500 €, un prêt à taux zéro (PTZ) de 72 500 €, prêt amortissable à taux fixe d’une durée de 25 ans, un prêt bancaire de 62 500 €, prêt amortissable à taux fixe au taux de 4,5% hors assurances, d’une durée de 25 ans et une redevance mensuelle de 81 € au titre du BRS. Cette simulation est communiquée à titre informatif. Elle est établie sur la base de taux moyens du marché constatés au 21/10/2026 pour diverses situations comparables. Cette simulation indicative ne constitue en aucune façon une offre commerciale ou publicitaire de financement et n’a aucune valeur contractuelle. Vente sous conditions de ressources et sous réserves de disponibilités. Voir conditions et disponibilités auprès de L’ABRI-FAMILIAL, siège social : ZA Landrieu – RN89 - sortie 5 – 33750 BEYCHAC ET CAILLAU",
+   "auteur": "L'Abri Familial - Acteur de PROCIVIS Nouvelle Aquitaine",
+   "entete": "",
+   "reprise": null,
+   "kind": [
+    "linkedInVideoComponent"
+   ],
+   "images": [
+    {
+     "url": "https://media.licdn.com/dms/image/v2/D4E05AQEeBzVFn2RmIQ/videocover-high/B4EaINQECzIUBQ-/0/1795518647048?e=1796374800&v=beta&t=BR4XEw1iMSYHckE3xiVVQuNpg1zYR2HqrzCvsjfM-BU",
+     "w": 720,
+     "h": 1280
+    }
+   ],
+   "doc_pages": [],
+   "video": {
+    "url": "https://dms.licdn.com/playlist/vid/v2/D4E05AQEeBzVFn2RmIQ/mp4-720p-30fp-crf28/B4EaINQECzIUCA-/0/1795518654422?e=1796374800&v=beta&t=AimVh9quBlmjUvcAGKF5QauqxM4JweGB8JBw-tCtFcQ",
+    "w": 720,
+    "h": 1280,
+    "duree_ms": 37933
+   },
+   "photo": {
+    "video": "https://dms.licdn.com/playlist/vid/v2/D4E05AQEeBzVFn2RmIQ/mp4-720p-30fp-crf28/B4EaINQECzIUCA-/0/1795518654422?e=1796374800&v=beta&t=AimVh9quBlmjUvcAGKF5QauqxM4JweGB8JBw-tCtFcQ",
+    "t": 16.9
+   }
+  },
+  {
+   "n": 10,
+   "page": "Groupe CISN",
+   "groupe": "Groupe CISN",
+   "page_url": "https://www.linkedin.com/company/groupecisn/",
+   "urn": "urn:li:activity:7531679091301720064",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7531679091301720064",
+   "date": "21 h",
+   "texte": "Biodiversité : une micro-forêt prend racine aux Cirrus à #SaintNazaire 🌳🪏\n \n🏘️ L’espace vert de la résidence, jusqu'ici peu exploité, peinait à se végétaliser et subissait régulièrement des incivilités.\n\nL'objectif 👉 lui redonner une véritable fonction paysagère et environnementale\n\n🌱 Les locataires, l’association Cœur et Canopée, les jeunes accompagnés par TAPAJ France et collaborateurs du Groupe CISN se sont retrouvés à la résidence Les Cirrus pour une plantation participative.\n\nCette micro-forêt va apporter :\n✔️ Un refuge pour la faune & la flore locales\n✔️ Un ilot de fraicheur en centre-ville\n✔️ Un cadre de vie plus agréable pour les habitants\n✔️ Du lien entre locataires et leur bailleur CISN Résidences locatives\n\n💬 \"Faisons en sorte que nous ne remettions pas que les clés d'un logement mais aussi celles d'un environnement vivant, durable et agréable à vivre.\", nous rappelle Nathalie Garces, référente biodiversité du #CISN.\n \n🤝 Né d'une rencontre entre Lise Anne LE HAY et Cœur et Canopée lors du #CongrèsHLM, ce projet illustre concrètement la double ambition, environnementale & sociale, de notre #Stratégie2050 🧭🌍\n \nMerci à tous pour votre participation ! 🤩\n\nCœur et Canopée TAPAJ France Saint-Nazaire Ville & Agglo Oramo\nProcivis USH des Pays de la Loire L'Union sociale pour l'habitat\nMatthieu Nédonchelle Lise Anne LE HAY laurent Caffin Pauline DAVID Severine MARCHAND Estelle MERCIER Jessé Nathan Helijaona Aurélie Jarnet Jade MICHAUD\nChristelle BARBEREAU\n\n#BailleurSocial #Biodiversité #MicroForêt #SaintNazaire #LogementSocial #RSE",
+   "auteur": "Groupe CISN",
+   "entete": "",
+   "reprise": null,
+   "kind": [
+    "imageComponent"
+   ],
+   "images": [
+    {
+     "url": "https://media.licdn.com/dms/image/v2/D4E22AQGzrj5tFEdzbA/feedshare-image-high-res/B4EaIXmMvsJAAQ-/0/1795692220732?e=1797465600&v=beta&t=emZKBx9Q6CSNOumHbqBTG4iOROrHLuLoyx8IfNkaBb0",
+     "w": 2048,
+     "h": 1536
+    },
+    {
+     "url": "https://media.licdn.com/dms/image/v2/D4E22AQEoun0XqKJQ4w/feedshare-image-high-res/B4EaIXmNeRKAAQ-/0/1795692224825?e=1797465600&v=beta&t=GgDZ36iM4I34JvJVH57YPc35kXadmZgFqVNyTL8l6jo",
+     "w": 2048,
+     "h": 1536
+    },
+    {
+     "url": "https://media.licdn.com/dms/image/v2/D4E22AQGWSj0G9AV1zA/feedshare-image-high-res/B4EaIXmM39HQAU-/0/1795692221119?e=1797465600&v=beta&t=wdVkuUZfcKEnLzZwA75MWmCRVfL1Dl2HrTn26RLoGu0",
+     "w": 2048,
+     "h": 1536
+    },
+    {
+     "url": "https://media.licdn.com/dms/image/v2/D4E22AQHlHlg2Dl6t6g/feedshare-image-high-res/B4EaIXmLnKGoAQ-/0/1795692215015?e=1797465600&v=beta&t=bv2YNd3x50XbkWzzMV6Sz06De43SwEmpNk-XZ0f6VOM",
+     "w": 960,
+     "h": 807
+    }
+   ],
+   "doc_pages": [],
+   "video": null,
+   "photo": {
+    "url": "https://media.licdn.com/dms/image/v2/D4E22AQGWSj0G9AV1zA/feedshare-image-high-res/B4EaIXmM39HQAU-/0/1795692221119?e=1797465600&v=beta&t=wdVkuUZfcKEnLzZwA75MWmCRVfL1Dl2HrTn26RLoGu0"
    }
   },
   {
    "n": 11,
+   "page": "Régie Simonneau",
+   "groupe": "SLCI (Procivis Rhône)",
+   "page_url": "https://www.linkedin.com/company/r%C3%A9gie-simonneau-lyon/",
+   "urn": "urn:li:activity:7531354077331390465",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7531354077331390465",
+   "date": "2 j",
+   "texte": "🏛️ La Régie Simonneau invitée par l'Anah aux Rencontres nationales de l'habitat privé\n\nLe 4 novembre, l'Agence nationale de l'habitat (Anah) réunissait les acteurs du logement pour ses Rencontres nationales de l'habitat privé.\n\nÀ l'invitation de l'Anah, Sylvain RICHERD, Directeur de la Régie Simonneau, a participé à la table ronde « Le syndic de copropriété : un acteur essentiel de la prévention au redressement ».\n\nCette invitation n'est pas un hasard. Simonneau est :\n✅ certifiée QualiSR, une qualification réservée aux syndics engagés auprès des copropriétés fragiles ou en difficulté ;\n✅ reconnue syndic d'intérêt collectif, un statut récent qui identifie les syndics capables de redresser des copropriétés en grande difficulté, notamment sous administration provisoire.\n\nDevant les élus, les opérateurs et les professionnels présents, Sylvain Richerd a montré qu'un syndic bien outillé peut agir tôt, avant que la situation ne se dégrade.\n\n👏 Félicitations à notre Directeur et aux équipes Simonneau, qui font vivre cette expertise au quotidien.\n\n#Copropriété #HabitatPrivé #Syndic #Anah #Logement",
+   "auteur": "Régie Simonneau",
+   "entete": "",
+   "reprise": null,
+   "kind": [
+    "imageComponent"
+   ],
+   "images": [
+    {
+     "url": "https://media.licdn.com/dms/image/v2/D4E10AQEttrbWQbHluA/image-shrink_1280/B4EaIS.kAOIgAY-/0/1795614721308?e=1796374800&v=beta&t=Gqs-CnM2XX_E2WP7o5YrLRfoUchwSkMVzv6aHZM_RrM",
+     "w": 1280,
+     "h": 853
+    }
+   ],
+   "doc_pages": [],
+   "video": null,
+   "photo": {
+    "url": "https://media.licdn.com/dms/image/v2/D4E10AQEttrbWQbHluA/image-shrink_1280/B4EaIS.kAOIgAY-/0/1795614721308?e=1796374800&v=beta&t=Gqs-CnM2XX_E2WP7o5YrLRfoUchwSkMVzv6aHZM_RrM"
+   }
+  },
+  {
+   "n": 12,
+   "page": "Maisons Axial",
+   "groupe": "SLCI (Procivis Rhône)",
+   "page_url": "https://www.linkedin.com/company/maisons-axial/",
+   "urn": "urn:li:activity:7530645424462798848",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7530645424462798848",
+   "date": "4 j",
+   "texte": "🍷 Le Beaujolais nouveau a donné le ton d'une soirée conviviale à Villefranche-sur-Saône !\n\nJeudi 19 novembre, l'équipe de Maisons Axial Villefranche avait deux bonnes raisons de faire la fête : l'arrivée du Beaujolais nouveau et la rénovation de son agence ✨\n\nClients, partenaires et collaborateurs sont venus découvrir nos nouveaux locaux autour d'un verre. Merci à tous d'avoir été là pour ce beau moment de partage, au cœur du Beaujolais 🍇\n\nBravo à toute l'équipe pour cette soirée réussie 👏\n\n📍Au plaisir de vous accueillir : 661 Rue Benoît Mulsant, 69400 Villefranche-sur-Saône\n\nSébastien Segaud, Grégory CERQUA, Emmanuel Humblot, Mathis Blanc\n\n#MaisonsAxial #Villefranche #BeaujolaisNouveau #Beaujolais #ConstructeurDeMaisons #MaisonIndividuelle",
+   "auteur": "MAISONS AXIAL SAS",
+   "entete": "",
+   "reprise": null,
+   "kind": [
+    "imageComponent"
+   ],
+   "images": [
+    {
+     "url": "https://media.licdn.com/dms/image/v2/D4E10AQGVcQxiuMLkYA/image-shrink_1280/B4EaII6DYSJwAc-/0/1795445765982?e=1796374800&v=beta&t=znpfIchOEOI4RbWTLBiavvSWri9GWlBYGmVWpHh-BPM",
+     "w": 1280,
+     "h": 591
+    },
+    {
+     "url": "https://media.licdn.com/dms/image/v2/D4E10AQHSaHTJsO-tMw/image-shrink_1280/B4EaII6DUMI0AY-/0/1795445765604?e=1796374800&v=beta&t=sgHb7lCC8_lN38xK35nJmnyNA15-Lp2xyJlBUfi2ces",
+     "w": 1280,
+     "h": 591
+    },
+    {
+     "url": "https://media.licdn.com/dms/image/v2/D4E10AQHnBAqliqGrNw/image-shrink_1280/B4EaII6DZcIgAY-/0/1795445766123?e=1796374800&v=beta&t=UW8e052clv57Tsae4D4RKHiveKnn_RNRPnrhJmdAL1U",
+     "w": 1280,
+     "h": 853
+    },
+    {
+     "url": "https://media.licdn.com/dms/image/v2/D4E10AQFaJeis0eJoqQ/image-shrink_1280/B4EaII6DXAJwAg-/0/1795445766052?e=1796374800&v=beta&t=hg9_Jqtwx7e3Wps1pONhmI2sTTi2etclrC62hS5b1GI",
+     "w": 1280,
+     "h": 853
+    },
+    {
+     "url": "https://media.licdn.com/dms/image/v2/D4E10AQH3byEMmZ5soA/image-shrink_1280/B4EaII6DV5KQAY-/0/1795445765812?e=1796374800&v=beta&t=XiizHZ-p8JSkW-s2Kozf9gav9aSHnQpR57JMeJIm1-I",
+     "w": 1280,
+     "h": 853
+    }
+   ],
+   "doc_pages": [],
+   "video": null,
+   "photo": {
+    "url": "https://media.licdn.com/dms/image/v2/D4E10AQHnBAqliqGrNw/image-shrink_1280/B4EaII6DZcIgAY-/0/1795445766123?e=1796374800&v=beta&t=UW8e052clv57Tsae4D4RKHiveKnn_RNRPnrhJmdAL1U"
+   }
+  },
+  {
+   "n": 13,
+   "page": "CIFP promotion immobilière",
+   "groupe": "Procivis PACA (CIFP)",
+   "page_url": "https://www.linkedin.com/company/cifp-promotion-immobiliere/",
+   "urn": "urn:li:activity:7531295750593646592",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7531295750593646592",
+   "date": "2 j",
+   "texte": "Villa Sunset, à Six-Fours-les-Plages : une résidence d'exception avec vue mer.\nDu T3 au T5, Villa Sunset propose des logements aux prestations soignées — larges terrasses, jardins et vue mer selon les logements — à proximité immédiate de la plage, sur l'une des plus belles portions du littoral varois.\nSur cette résidence, Civinova (marque de CIFP) consent un avantage significatif aux trois premiers réservataires de chaque résidence : une remise pouvant atteindre 25 000 € (5 000 € par pièce principale), complétée par la prise en charge des frais d'acte notarié. Une opportunité à considérer jusqu'au 31 janvier 2027.\nNotre équipe commerciale reste à votre disposition pour toute information. \nRenseignements & visites :\nRonald Bordelais — 04 90 16 52 75 — r.bordelais@civinova.fr\nwww.civinova.fr\n \n#VillaSunset #immobilierneuf #Var #SixFoursLesPlages #Civinova #CIFP\n\n— Mentions légales —\nOffre valable jusqu'au 31 janvier 2027 inclus, réservée aux trois premiers réservataires de chacune des résidences Villa Sunset et Fort Gabriel, soit six bénéficiaires au maximum, dans la limite des logements disponibles. Remise de 5 000 € TTC par pièce principale (séjour et chambres), soit 15 000 € pour un T3, 20 000 € pour un T4 et 25 000 € pour un T5, déduite du prix de vente TTC. Frais d'acte notarié pris en charge par le vendeur, hors frais liés au financement et aux garanties bancaires. Livraison prévisionnelle au 4e trimestre 2027. Visuels non contractuels. Vue mer selon les logements.\nLes informations sur les risques auxquels ces biens sont exposés sont disponibles sur le site Géorisques : www.georisques.gouv.fr",
+   "auteur": "CIVINOVA Promotion Immobilière, marque de CIFP",
+   "entete": "",
+   "reprise": null,
+   "kind": [
+    "imageComponent"
+   ],
+   "images": [
+    {
+     "url": "https://media.licdn.com/dms/image/v2/D4E22AQHVnynqoGpVQw/feedshare-image-high-res/B4EaH0F2hWIUAQ-/0/1795096537544?e=1797465600&v=beta&t=Zd5HRD0htoI81QOuZyjjhXp3veH90Dhuelx_o8vY2ao",
+     "w": 2048,
+     "h": 1070
+    }
+   ],
+   "doc_pages": [],
+   "video": null,
+   "photo": {
+    "url": "https://media.licdn.com/dms/image/v2/D4E22AQHVnynqoGpVQw/feedshare-image-high-res/B4EaH0F2hWIUAQ-/0/1795096537544?e=1797465600&v=beta&t=Zd5HRD0htoI81QOuZyjjhXp3veH90Dhuelx_o8vY2ao"
+   }
+  },
+  {
+   "n": 14,
+   "page": "SECIB",
+   "groupe": "Coopérative Immobilière de Bretagne (CIB)",
+   "page_url": "https://www.linkedin.com/company/secib-immobilier/",
+   "urn": "urn:li:activity:7530990935086641153",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7530990935086641153",
+   "date": "3 j",
+   "texte": "♻️ 𝐃𝐞𝐫𝐫𝐢𝐞̀𝐫𝐞 𝐜𝐡𝐚𝐪𝐮𝐞 𝐫𝐞́𝐬𝐢𝐝𝐞𝐧𝐜𝐞, 𝐢𝐥 𝐲 𝐚 𝐚𝐮𝐬𝐬𝐢 𝐝𝐞𝐬 𝐞𝐧𝐠𝐚𝐠𝐞𝐦𝐞𝐧𝐭𝐬 𝐪𝐮𝐢 𝐧𝐞 𝐬𝐞 𝐯𝐨𝐢𝐞𝐧𝐭 𝐩𝐚𝐬.\nDepuis mars 2023, nous collaborons avec Tri'n'Collect pour optimiser le tri, le recyclage et la valorisation des déchets issus de nos chantiers. Notre ambition : préserver les ressources naturelles, limiter notre impact environnemental et contribuer au développement de l’économie circulaire.\n🔎 𝗭𝗼𝗼𝗺 𝘀𝘂𝗿 𝗻𝗼𝘁𝗿𝗲 𝗿𝗲́𝘀𝗶𝗱𝗲𝗻𝗰𝗲 𝗖𝗮𝘀𝘀𝗶𝗼𝗽𝗲́𝗲 𝗱𝗮𝗻𝘀 𝗹𝗮 Ville de Châteaugiron, 𝗮𝘂𝗷𝗼𝘂𝗿𝗱’𝗵𝘂𝗶 𝗹𝗶𝘃𝗿𝗲́𝗲.\nAu-delà de son architecture contemporaine et de ses 84 logements, cette réalisation témoigne de notre engagement en faveur d’une construction plus responsable.\n🌱 𝑳𝒆 𝒃𝒊𝒍𝒂𝒏 𝒆𝒏𝒗𝒊𝒓𝒐𝒏𝒏𝒆𝒎𝒆𝒏𝒕𝒂𝒍 𝒅𝒆 𝒄𝒆𝒕𝒕𝒆 𝒅𝒆́𝒎𝒂𝒓𝒄𝒉𝒆 𝒔𝒖𝒓 𝒍𝒆 𝒄𝒉𝒂𝒏𝒕𝒊𝒆𝒓 :\n🚮  23,3 tonnes de déchets collectés : bois, plâtre, carton, plastiques, métaux…\n🔃  97 % des déchets collectés valorisés, dont 82 % en valorisation matière et 15 % en valorisation énergétique.\n☁️ 14,5 tonnes de CO₂ économisées.\n💡  Près de 84 000 kWh d’énergie économisés.\nDes résultats concrets qui illustrent l’importance de faire évoluer collectivement nos pratiques.\n👏 Un grand merci à nos équipes, aux entreprises et à Tri'n'Collect pour leur mobilisation et leur engagement à nos côtés.\n\n🏡 𝗘𝘁 𝘀𝗶 𝗖𝗮𝘀𝘀𝗶𝗼𝗽𝗲́𝗲 𝗱𝗲𝘃𝗲𝗻𝗮𝗶𝘁 𝘃𝗼𝘁𝗿𝗲 𝗻𝗼𝘂𝘃𝗲𝗹𝗹𝗲 𝗮𝗱𝗿𝗲𝘀𝘀𝗲 ?\nLa résidence accueille désormais ses habitants et deux derniers appartements T4 de 88 m² sont encore disponibles, prêts à vous accueillir !\n👉 Découvrez la résidence et venez visiter notre logement témoin 🛋️ : https://lnkd.in/eRPDafzU\n\nAdrien FRANGEUL, Anne-Sophie Nouvel, IMOEX, CNR Construction\n📸 Photos: Jean-Christophe Mahé | ARTGOS 3D\n✏️ Architecte : SELARL D ARCHITECTURE CLENET BROSSET BNR\n\n#SECIBImmobilier #RSE #Engagementenvironnemental #Economiecirculaire #Constructionresponsable #Recyclage #TriNCollect #Chateaugiron #Immobilierneuf",
+   "auteur": "SECIB IMMOBILIER",
+   "entete": "",
+   "reprise": null,
+   "kind": [
+    "imageComponent"
+   ],
+   "images": [
+    {
+     "url": "https://media.licdn.com/dms/image/v2/D4E22AQFK7fRMLQ4Q6w/feedshare-shrink_1280/B4EaIN0WOSJwAI-/0/1795528156419?e=1797465600&v=beta&t=WImwPNxQCy-QOyqqymj-PjY81CblSgwBBwMckcLnsWg",
+     "w": 1280,
+     "h": 799
+    },
+    {
+     "url": "https://media.licdn.com/dms/image/v2/D4E22AQHnsM8effGx5g/feedshare-shrink_1280/B4EaIN0WIUI0AI-/0/1795528156019?e=1797465600&v=beta&t=ZBbIl9HI4al6i5BkqijAJ11T_j0sSaqsxoRoEbxC37U",
+     "w": 1280,
+     "h": 853
+    },
+    {
+     "url": "https://media.licdn.com/dms/image/v2/D4E22AQHEbUzEyZEPKA/feedshare-shrink_1280/B4EaIN0WJFGkAI-/0/1795528155990?e=1797465600&v=beta&t=BZ71IGZJBrLjCwDMdMzTOQys3-F9LEd7NUMT54MgsNo",
+     "w": 1280,
+     "h": 853
+    },
+    {
+     "url": "https://media.licdn.com/dms/image/v2/D4E22AQEo1o_HwxvZwA/feedshare-image-high-res/B4EaIN0WI0IYAQ-/0/1795528155969?e=1797465600&v=beta&t=hRe0KYov2WUz_nKtVztZ2rd_IqmbqzhWNhgWCJEZJg8",
+     "w": 1280,
+     "h": 853
+    }
+   ],
+   "doc_pages": [],
+   "video": null,
+   "photo": {
+    "url": "https://media.licdn.com/dms/image/v2/D4E22AQHnsM8effGx5g/feedshare-shrink_1280/B4EaIN0WIUI0AI-/0/1795528156019?e=1797465600&v=beta&t=ZBbIl9HI4al6i5BkqijAJ11T_j0sSaqsxoRoEbxC37U"
+   }
+  },
+  {
+   "n": 15,
+   "page": "Eclisse promotion",
+   "groupe": "Procivis Sud Massif Central Toulouse Pyrénées",
+   "page_url": "https://www.linkedin.com/company/eclisse-promotion/",
+   "urn": "urn:li:activity:7531006447908765697",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7531006447908765697",
+   "date": "3 j",
+   "texte": "🌹 Ce matin, nos partenaires ont découvert 𝐑𝐎𝐒𝐄 𝐃𝐄𝐒 𝐌𝐈𝐍𝐈𝐌𝐄𝐒 en avant-première!\n \nNous avons eu le plaisir d'accueillir nos partenaires pour leur présenter ROSE DES MINIMES, notre résidence étudiante en coliving meublé, réalisée en co-promotion avec AFC Promotion, au cœur de l' emblématique 𝐪𝐮𝐚𝐫𝐭𝐢𝐞𝐫 𝐝𝐞𝐬 𝐌𝐢𝐧𝐢𝐦𝐞𝐬 à Toulouse.\n \nUne élégante résidence à la brique rouge, pensée comme un 𝐩𝐥𝐚𝐜𝐞𝐦𝐞𝐧𝐭 𝐩𝐚𝐭𝐫𝐢𝐦𝐨𝐧𝐢𝐚𝐥 𝐫𝐚𝐫𝐞 et à fort potentiel locatif :\n▪️  À deux pas du centre historique et du métro ligne B, 𝐬𝐭𝐚𝐭𝐢𝐨𝐧 𝐂𝐚𝐧𝐚𝐥 𝐝𝐮 𝐌𝐢𝐝𝐢\n▪️ Des commerces de proximité au pied de la résidence\n▪️ Une forte demande locative étudiante, renforcée par la proximité des établissements scolaires, notamment TBS Education, le Lycée Saint Eloi et le site d'Airbus Saint-Éloi.\n \nAu programme de cette matinée :\n🏢 La présentation de la résidence et de ses prestations\n📊 Un focus sur le 𝐝𝐢𝐬𝐩𝐨𝐬𝐢𝐭𝐢𝐟 𝐋𝐌𝐍𝐏, ses avantages et son fonctionnement pour les investisseurs\n📍 Une visite du foncier sur place pour se projeter dans l'environnement du futur programme\n \nMerci à tous pour votre présence et la qualité de nos échanges. Nous sommes ravis de pouvoir compter sur vous pour faire connaître ce nouveau projet !\n \nVous souhaitez en savoir plus sur la résidence ROSE DES MINIMES ? 👉 lien en 1er commentaire \n\nMathilde TARROUX, Nicolas FRUGNAC, Bouchra BENMERIEM, Procivis Sud Massif Central Toulouse Pyrénées, OFS STON, Sud Massif Central Habitat, Immo de France Toulouse, Immo de France SMC",
+   "auteur": "Eclisse Promotion",
+   "entete": "",
+   "reprise": null,
+   "kind": [
+    "imageComponent"
+   ],
+   "images": [
+    {
+     "url": "https://media.licdn.com/dms/image/v2/D4E22AQG0bcRXDTvoHw/feedshare-shrink_1280/B4EaIOCbTgK0AI-/0/1795531847198?e=1797465600&v=beta&t=zxYPdL0lu3537BEMaQEcePi-eiOHOa9lU9cMVPJ7q5Y",
+     "w": 1280,
+     "h": 1706
+    },
+    {
+     "url": "https://media.licdn.com/dms/image/v2/D4E22AQEq7sg9yJRZ_A/feedshare-shrink_1280/B4EaIOCbE0LAAI-/0/1795531846303?e=1797465600&v=beta&t=mzK-LwyHDeZ3bpIMKCMOx_jQGiBOP0eHBDKM297A8tA",
+     "w": 1280,
+     "h": 1706
+    },
+    {
+     "url": "https://media.licdn.com/dms/image/v2/D4E22AQGnDJbM_lb6Kw/feedshare-shrink_1280/B4EaIOCblfKAAM-/0/1795531848431?e=1797465600&v=beta&t=jPeo16CdIGWDonAVq55997wo-6nVDPI38-qjogZU4as",
+     "w": 1280,
+     "h": 1706
+    },
+    {
+     "url": "https://media.licdn.com/dms/image/v2/D4E22AQGi610fAlnr7A/feedshare-shrink_1280/B4EaIOCc23KAAI-/0/1795531854977?e=1797465600&v=beta&t=mIqbhX03yvW5_7MAXQSVwKB0LG33iVIFCIFojNucVJs",
+     "w": 1280,
+     "h": 1707
+    },
+    {
+     "url": "https://media.licdn.com/dms/image/v2/D4E22AQEs7WKYSQ-2nw/feedshare-image-high-res/B4EaIOCc2MHoAQ-/0/1795531853670?e=1797465600&v=beta&t=24tv9q1OJcMR5y_zj_NtI_vwYCuoUz1UaUYgfexDCwE",
+     "w": 1344,
+     "h": 1536
+    }
+   ],
+   "doc_pages": [],
+   "video": null,
+   "photo": {
+    "url": "https://media.licdn.com/dms/image/v2/D4E22AQEs7WKYSQ-2nw/feedshare-image-high-res/B4EaIOCc2MHoAQ-/0/1795531853670?e=1797465600&v=beta&t=24tv9q1OJcMR5y_zj_NtI_vwYCuoUz1UaUYgfexDCwE"
+   }
+  },
+  {
+   "n": 16,
+   "page": "Groupe CIF",
+   "groupe": "Groupe CIF",
+   "page_url": "https://www.linkedin.com/company/groupe-cif/",
+   "urn": "urn:li:activity:7531031380714070016",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7531031380714070016",
+   "date": "3 j",
+   "texte": "Une belle journée à la Cité des Congrès de Nantes ! 🏡\n\nSamedi, nous étions présents à la 4ème journée de l'Habitat Participatif, organisée par Nantes Métropole, L'Echo-habitants et la Maison de l'Habitant \n\nUne occasion idéale de présenter notre nouveau projet situé sur l'ancienne citée communale de Port Durand, à deux pas de l'arrêt de tram Ranzay et des bords de l'Erdre. \n\nA terme, ce projet comprendra une quinzaine de logements en habitat participatif proposés en accession abordable (dispositif du BRS) et en locatif social.\n\nCette journée a également été marquée par l'intervention d'Agnès Bourgeais, Maire de la Ville de Rezé et 2ème Vice-présidente de Nantes Métropole en charge de l'habitat et de la santé. Étaient également présents Valérie Coussinet-Ndiaye, élue en charge du logement et des nouveaux modes d'habiter, et Guillaume Benet, élu en charge de l'habitat participatif.\n\nMerci à toutes les personnes qui sont venues à notre rencontre pour cet agréable moment d'échanges autour de l'habitat participatif.\n\nProchaines étapes : sélection de l'équipe de maitrise d'oeuvre vendredi, puis première réunion publique en janvier 2027 avec toutes les personnes intéressées pour intégrer le projet.\n\n📸 Retour en images sur cette journée !\n\nBarbara Lallemand Philippe PIEDNOIR Emilie SOL\n\n#HabitatParticipatif #PaysdelaLoire #Nantes #Immobilier #Immo #JournéeHabitatParticipatif",
+   "auteur": "Groupe Cif",
+   "entete": "",
+   "reprise": null,
+   "kind": [
+    "imageComponent"
+   ],
+   "images": [
+    {
+     "url": "https://media.licdn.com/dms/image/v2/D4E22AQFSKMuNnsmvYA/feedshare-shrink_1280/B4EaIOZIX2IYAI-/0/1795537799050?e=1797465600&v=beta&t=zUz_gVvXRul7LWlQXtRX7jXYnTjdD7Bg_s-TE4Tq90k",
+     "w": 1080,
+     "h": 1350
+    },
+    {
+     "url": "https://media.licdn.com/dms/image/v2/D4E22AQEkJUtyAZou2w/feedshare-image-high-res/B4EaIOZIIMGsAQ-/0/1795537798100?e=1797465600&v=beta&t=xxCYHdOpDKCaUv76xKSmLLAhWM-ik1Kku2LbdlJA0GQ",
+     "w": 1080,
+     "h": 1350
+    },
+    {
+     "url": "https://media.licdn.com/dms/image/v2/D4E22AQE7Ujl2hjkTvA/feedshare-shrink_1280/B4EaIOZIGXGsAI-/0/1795537797986?e=1797465600&v=beta&t=OITYizZyIqGZ0hKIyh3vWCrx9h4I6yWsPaF2GBLM_B8",
+     "w": 1080,
+     "h": 1350
+    },
+    {
+     "url": "https://media.licdn.com/dms/image/v2/D4E22AQH2hyVwJYh3lQ/feedshare-image-high-res/B4EaIOZILTGsAQ-/0/1795537798274?e=1797465600&v=beta&t=9D-tp6C-UpfuDeAAeb_AxA25EepaSwGodK8IdXLJy-o",
+     "w": 1080,
+     "h": 1350
+    }
+   ],
+   "doc_pages": [],
+   "video": null,
+   "photo": {
+    "url": "https://media.licdn.com/dms/image/v2/D4E22AQH2hyVwJYh3lQ/feedshare-image-high-res/B4EaIOZILTGsAQ-/0/1795537798274?e=1797465600&v=beta&t=9D-tp6C-UpfuDeAAeb_AxA25EepaSwGodK8IdXLJy-o"
+   }
+  },
+  {
+   "n": 17,
    "page": "L'Immobilière Valrim",
    "groupe": "Procivis Vallée du Rhône (Valrim)",
    "page_url": "https://www.linkedin.com/company/l'immobili%C3%A8re-valrim/",
-   "urn": "urn:li:activity:7528849744664756224",
-   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7528849744664756224",
-   "date": "2 j",
-   "texte": "🏡 VIA VERCORS À ALIXAN (26) : C'EST PARTI !\n\nUn nouveau projet immobilier voit le jour au cœur d'Alixan !\nDepuis lundi, Habitat Dauphinois - Groupe Valrim et L'Immobilière Valrim ont lancé la commercialisation de Via Vercors, une résidence intimiste de seulement 16 appartements, du T2 au T4.\n\n🎯 Notre ambition commune ? Proposer des logements qui s'adaptent aux différents parcours de vie.\n✨ Des appartements avec jardins privatifs en rez-de-jardin ou de belles terrasses pour profiter de l'extérieur.\n🔑 Une accession à la propriété facilitée grâce au PSLA et à la TVA réduite à 5,5 %, sous conditions de ressources et d'éligibilité.\n📍 Un emplacement privilégié, à 6 min de la gare Valence TGV et 16 min de Valence, idéal pour habiter ou investir.\n🌱 Le tout dans une résidence conforme à la RE2020, qui conjugue confort, qualité de vie et performance énergétique.\n\nAvec Via Vercors, nous poursuivons ensemble notre engagement : proposer des logements accessibles et adaptés aux besoins de notre territoire.\n\n📞 Envie d'en savoir plus ? Contactez-nous au 04 75 44 04 77.\n\n#ViaVercors #Alixan #ImmobilierNeuf #HabitatDauphinois #ImmobilièreValrim",
+   "urn": "urn:li:activity:7531027343352434689",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7531027343352434689",
+   "date": "3 j",
+   "texte": "Nouvelle résidence à Chabeuil : la commercialisation d'Hylia est ouverte.\n\nAu cœur du lotissement La Ripisylve, L'Immobilière Valrim lance Hylia, une résidence de 9 logements du T2 au T3.\n\nChabeuil fait partie des communes les plus recherchées de l'agglomération valentinoise. Elle allie une vraie vie de village, des services complets et un accès rapide à Valence, à la gare TGV et aux grands axes. Une demande forte, pour une offre de logements neufs encore rare.\n\nAvec Hylia, nous avons voulu proposer une résidence à taille humaine, aux prestations soignées : terrasses ou jardins privatifs, plancher chauffant et rafraîchissant.\n\nLe programme est accessible en VEFA et en PSLA. Ce dernier permet à des ménages aux revenus modestes de devenir propriétaires de leur résidence principale dans de bonnes conditions*.\n\nPour plus d'informations, contactez-nous : \n📞 04 75 44 04 77\n ✉️ contact@groupe-valrim.com\n 👉 valrim-immobilier.com\n\n#ImmobilierNeuf #AccessionALaPropriete #appartementneuf",
    "auteur": "L'Immobilière Valrim",
    "entete": "",
    "reprise": null,
@@ -368,54 +562,33 @@
    ],
    "images": [
     {
-     "url": "https://media.licdn.com/dms/image/v2/D4E05AQEON1dGd1529g/videocover-high/B4EaHvWSX4GoBU-/0/1795016961785?e=1795770000&v=beta&t=4vpMAKQOkVMrxy-BK1aW3Pr4tpaHpykc4aRGXbmQKno",
+     "url": "https://media.licdn.com/dms/image/v2/D4E05AQEI1YaeLkFZBA/videocover-high/B4EaIOVaJdGoBM-/0/1795536824751?e=1796374800&v=beta&t=eExYV4An9KbJOTqt2ha8k4C-DvUS14c9VEMn1jb7LWM",
      "w": 720,
      "h": 900
     }
    ],
    "doc_pages": [],
    "video": {
-    "url": "https://dms.licdn.com/playlist/vid/v2/D4E05AQEON1dGd1529g/mp4-720p-30fp-crf28/B4EaHvWSX4GoCE-/0/1795016963327?e=1795770000&v=beta&t=PNz0_W2rD7QlPdSrWeYOVeg8X3FgEJVg_XRGfGDs5gY",
+    "url": "https://dms.licdn.com/playlist/vid/v2/D4E05AQEI1YaeLkFZBA/mp4-720p-30fp-crf28/B4EaIOVaJdGoB8-/0/1795536827335?e=1796374800&v=beta&t=Sy20tLzZCrW1l1KF8irZ4QGAQEU1bP7dv_3V1yTMB98",
     "w": 720,
     "h": 900,
-    "duree_ms": 35200
+    "duree_ms": 38200
    },
    "photo": {
-    "video": "https://dms.licdn.com/playlist/vid/v2/D4E05AQEON1dGd1529g/mp4-720p-30fp-crf28/B4EaHvWSX4GoCE-/0/1795016963327?e=1795770000&v=beta&t=PNz0_W2rD7QlPdSrWeYOVeg8X3FgEJVg_XRGfGDs5gY",
-    "t": 2
+    "video": "https://dms.licdn.com/playlist/vid/v2/D4E05AQEI1YaeLkFZBA/mp4-720p-30fp-crf28/B4EaIOVaJdGoB8-/0/1795536827335?e=1796374800&v=beta&t=Sy20tLzZCrW1l1KF8irZ4QGAQEU1bP7dv_3V1yTMB98",
+    "t": 20
    }
   },
   {
-   "n": 12,
-   "page": "Pierre Passion",
-   "groupe": "Midi Habitat",
-   "page_url": "https://www.linkedin.com/company/procivis-midi-pyr%C3%A9n%C3%A9es/",
-   "urn": "urn:li:activity:7528822424319213568",
-   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7528822424319213568",
-   "date": "2 j",
-   "texte": "🏡 800 logements certifiés : une étape dont nous sommes fiers !  \n✨ Chez Pierre Passion, nous pensons que devenir propriétaire à prix maîtrisé ne doit jamais se faire au détriment de la qualité. En tant qu'entreprise à #mission engagée pour l'accession sociale, nous voulons offrir à chaque ménage un logement durable, confortable et bien conçu. \n\nLa certification #NFHabitat, délivrée et contrôlée par Cerqual (Groupe QUALITEL), un organisme indépendant, en apporte la preuve concrète.  \n\n👏 Bravo à nos équipes, dont l'exigence de chaque jour rend cette qualité possible, et merci à nos clients pour leur confiance ! 🔑  \n\n#Mission #AccessionSociale #QualitéDuLogement  \n\nGroupe MIDI HABITAT Procivis EVEL Toulouse – Mairie et Métropole",
-   "auteur": "Pierre Passion",
-   "entete": "",
-   "reprise": {
-    "auteur": "Laetitia Vidal",
-    "texte": "🆕 800 logements certifiés NF Habitat ou NF Habitat HQE, une vraie fierté pour Pierre Passion et une garantie de qualité pour tous nos clients !👍\n\nGroupe MIDI HABITAT Procivis Quadral Oppidea Europolia Toulouse – Mairie et Métropole Groupe QUALITEL"
-   },
-   "kind": [],
-   "images": [],
-   "doc_pages": [],
-   "video": null,
-   "photo": null
-  },
-  {
-   "n": 13,
-   "page": "Polylogis - LogiH",
-   "groupe": "Polylogis (Logicap)",
-   "page_url": "https://www.linkedin.com/company/logih-logicap/",
-   "urn": "urn:li:activity:7528377012441219072",
-   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7528377012441219072",
-   "date": "3 j",
-   "texte": "[surélévation] Au 213 rue de Tolbiac, dans le 13e, un immeuble d’angle du début du XXe siècle s’apprête à prendre de la hauteur. Deux nouveaux étages, et seulement 5 appartements neufs, du 2 au 3 pièces.\n\nC’est le second programme de la gamme \"Une Adresse UP\" - la nouvelle offre de LogiH : des logements neufs créés par surélévation, au cœur de la ville.\n\n✨ Le neuf, au cœur de l’ancien\n → Aux 5e et 6e étages : lumière, vues sur les toits et balcons au dernier niveau\n → Des finitions haut de gamme et des logements RE2020 / PLU bioclimatique\n → Un immeuble et des parties communes rénovés, un ascenseur ajouté \n\n🌱 Construire la ville sur la ville\n Zéro terrain consommé : la surélévation crée des logements là où la ville est déjà vivante, et contribue à rénover un immeuble existant.\n\n📍 Maison-Blanche, le 13e côté village\n La Butte-aux-Cailles à deux pas, les commerces au pied de l’immeuble, les métros 6, 7 et 14 à quelques minutes.\n\nAppartement 2 et 3 pièces. Les inscriptions sont ouvertes pour recevoir en avant-première les plans et la grille de prix 👇\n 🔗 https://lnkd.in/gKEJN_mm\n\nUne réalisation LogiH et UPFACTOR - Une offre LogiRén'Up Groupe Polylogis\n\nBruno MOSCARDINI - Didier MIGNERY - Sophie Joret - Garry Le Moel\n\n#Paris13 #ImmobilierNeuf #Surélévation #VilleDurable #AdresseUP #LogiH #GroupePolylogis",
-   "auteur": "LogiH",
+   "n": 18,
+   "page": "Maisons Liberté",
+   "groupe": "Procivis Vallée du Rhône (Valrim)",
+   "page_url": "https://www.linkedin.com/showcase/maisons-libert%C3%A9---groupe-valrim/",
+   "urn": "urn:li:activity:7530661762195484672",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7530661762195484672",
+   "date": "4 j",
+   "texte": "🏗️ Suivi de chantier – Les dernières avancées 🚧\n\nPetit tour d’horizon de nos chantiers Maisons Liberté, qui continuent de prendre forme semaine après semaine !\n\n🔹 Guilherand-Granges\nLa charpente est en cours de réalisation.\n\n🔹 L’Albenc\nLes travaux de maçonnerie se poursuivent et le projet prend progressivement forme.\n\n🔹 Valence\nPlace à la pose des menuiseries !\n\n🔹 Voissant\nLe placo est en cours de réalisation.\n\n👏 Bravo à l’ensemble de nos équipes et partenaires pour leur travail et leur engagement sur le terrain !\n\n🏡 Vous avez, vous aussi, un projet de construction ?\nContactez Maisons Liberté pour imaginer ensemble votre future maison.\n\n📞 04 75 82 77 20",
+   "auteur": "Maisons Liberté - Groupe Valrim",
    "entete": "",
    "reprise": null,
    "kind": [
@@ -423,47 +596,107 @@
    ],
    "images": [],
    "doc_pages": [
-    "https://media.licdn.com/dms/image/v2/D561FAQGIWh_igtfUgA/feedshare-document-cover-images_1920/B56aHoqznFGUBU-/0/1794904899283?e=1795770000&v=beta&t=HExW9e9vklhEWC9nPRLhhsuMx-c8W6iKKzLy4AfoZE0",
-    "https://media.licdn.com/dms/image/v2/D561FAQGIWh_igtfUgA/feedshare-document-cover-images_1920/B56aHoqznFGUBU-/1/1794904899283?e=1795770000&v=beta&t=6qVMLdIy3Bpkkq9Uo5w9XOen1pzd3ccS3KheL0JJQRs",
-    "https://media.licdn.com/dms/image/v2/D561FAQGIWh_igtfUgA/feedshare-document-cover-images_1920/B56aHoqznFGUBU-/2/1794904899283?e=1795770000&v=beta&t=uRoKQQgdaF_t5uyNNtmcV_YMFfWdhMVyVJGoqY0hPko"
+    "https://media.licdn.com/dms/image/v2/D4D10AQHTES6m5InvnQ/ads-document-cover-images_1920/B4DaIJI79cJABA-/0/1795449672835?e=1796374800&v=beta&t=3aXPOtkdkBGQqIkY0Cx8v5qPtKe7lO-tVCFaXs2OHxA",
+    "https://media.licdn.com/dms/image/v2/D4D10AQHTES6m5InvnQ/ads-document-cover-images_1920/B4DaIJI79cJABA-/1/1795449672835?e=1796374800&v=beta&t=0eJn4H_nLLvibJJHRq5HOUSJjEQMdV5TQApdGaOWdcs",
+    "https://media.licdn.com/dms/image/v2/D4D10AQHTES6m5InvnQ/ads-document-cover-images_1920/B4DaIJI79cJABA-/2/1795449672835?e=1796374800&v=beta&t=vQgYT44tSBNZS3fCH0gQJWelhf--VIB1n1isEEcurEk"
    ],
    "video": null,
    "photo": {
-    "url": "https://media.licdn.com/dms/image/v2/D561FAQGIWh_igtfUgA/feedshare-document-cover-images_1920/B56aHoqznFGUBU-/1/1794904899283?e=1795770000&v=beta&t=6qVMLdIy3Bpkkq9Uo5w9XOen1pzd3ccS3KheL0JJQRs"
+    "url": "https://media.licdn.com/dms/image/v2/D4D10AQHTES6m5InvnQ/ads-document-cover-images_1920/B4DaIJI79cJABA-/0/1795449672835?e=1796374800&v=beta&t=3aXPOtkdkBGQqIkY0Cx8v5qPtKe7lO-tVCFaXs2OHxA"
    }
   },
   {
-   "n": 14,
-   "page": "Groupe FDI",
-   "groupe": "FDI Procivis",
-   "page_url": "https://www.linkedin.com/company/fdi-groupe/",
-   "urn": "urn:li:activity:7528410811925577728",
-   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7528410811925577728",
-   "date": "3 j",
-   "texte": "[📢 LE GROUPE FDI LANCE SA NOUVELLE MARQUE : FDI MA RÉSIDENCE]\nBien se loger, c'est aussi se donner les moyens de réussir ses études, de s'épanouir et d'aborder sereinement ses premiers pas dans la vie professionnelle.\n\nParce que les étudiants et les jeunes actifs ont des besoins spécifiques en matière de logement, le Groupe FDI élargit son offre avec le lancement de FDI MA RESIDENCE, sa nouvelle marque dédiée à la gestion de résidences-services à vocation sociale en faveur des jeunes et des étudiants.\n\n🎯 Notre ambition ? Aller au-delà du simple logement pour proposer de véritables lieux de vie, favorisant le bien-être et la convivialité.\n\nUne philosophie qui repose sur 3 piliers : \n🏡 𝗛𝗔𝗕𝗜𝗧𝗘𝗥 : disposer d'un cadre de vie agréable et adapté à son quotidien, pour se concentrer sur l'essentiel\n🏃 𝗕𝗢𝗨𝗚𝗘𝗥 : encourager un mode de vie dynamique, où chacun peut trouver son équilibre entre études, travail et vie personnelle\n🤝 𝗣𝗔𝗥𝗧𝗔𝗚𝗘𝗥 : favoriser les rencontres, les échanges et le lien social pour développer un véritable esprit de communauté entre résidents\n\n📍 Le Campus de Bissy, situé à Saint-Clément-de-Rivière, est le premier campus à rejoindre FDI Ma Résidence, donnant ainsi une première traduction concrète à cette ambition.\n\n💻 Pour découvrir FDI Ma Résidence et en savoir plus sur le Campus de Bissy, rendez-vous sur notre site internet :\n👉 https://fdi-maresidence.fr\n\nParce qu'un logement ne se résume pas à 4 murs : c'est aussi un lieu où l'on construit son avenir.\n\nFDI – L'immobilier en commun\n\nMathieu Massot - Richard Bertiau - Sandy CEREZO - Bertrand GUYOT - Dikore Désirée Bah",
-   "auteur": "Groupe FDI",
+   "n": 19,
+   "page": "Habitat dauphinois",
+   "groupe": "Procivis Vallée du Rhône (Valrim)",
+   "page_url": "https://www.linkedin.com/showcase/habitat-dauphinois---groupe-valrim/",
+   "urn": "urn:li:activity:7530661654368489472",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7530661654368489472",
+   "date": "4 j",
+   "texte": "🏡 ET SI VOTRE NOUVELLE VIE COMMENÇAIT À DONZÈRE ?\n\nVous rêvez de devenir propriétaire d’une villa neuve ? ✨\n\nDécouvrez Le Clos des Orchidées III, un programme immobilier idéalement situé entre Montélimar et Pierrelatte, qui vous offre un cadre de vie agréable.\n\n🏡 4 villas disponibles, du T4 au T5, conçues pour allier confort et bien-être au quotidien.\n\n💡 Bonne nouvelle : le programme est également éligible au dispositif de Location-Accession, une solution pour faciliter l’accession à la propriété.\n\nNe laissez pas passer cette occasion de donner vie à votre projet immobilier !\n\n🔎 Découvrez le programme :\nhttps://hubs.li/Q04Bw_l20\n\n📞 Pour plus d’informations : 04 75 44 92 20",
+   "auteur": "Habitat Dauphinois - Groupe Valrim",
    "entete": "",
    "reprise": null,
    "kind": [
-    "linkedInVideoComponent"
+    "imageComponent"
    ],
    "images": [
     {
-     "url": "https://media.licdn.com/dms/image/v2/D5610AQEO5JstFrtbZA/videocover-high/B56aHpJt_mG4Ao-/0/1794913005134?e=1795770000&v=beta&t=y7IhpkJ1FkKNLp469j9snf2DPrAUT7lVZyhHLFOme3Q",
-     "w": 1280,
-     "h": 720
+     "url": "https://media.licdn.com/dms/image/v2/D4D10AQF715du2rG4OQ/image-shrink_1280/B4DaIJI2oHGcAY-/0/1795449645983?e=1796374800&v=beta&t=JaA4-uY167rMlOLB2FVqphk79OTDrrxdP6hVlPIrW3w",
+     "w": 1200,
+     "h": 1200
     }
    ],
    "doc_pages": [],
-   "video": {
-    "url": "https://dms.licdn.com/playlist/vid/v2/D5610AQEO5JstFrtbZA/mp4-720p-30fp-crf28/B56aHpJt_mG4Bk-/0/1794913006548?e=1795770000&v=beta&t=aZa5dxl96dyszAOvJlcm-DtDfCNTjV18xnWXO3ZdWqo",
-    "w": 1280,
-    "h": 720,
-    "duree_ms": 25000
-   },
+   "video": null,
    "photo": {
-    "video": "https://dms.licdn.com/playlist/vid/v2/D5610AQEO5JstFrtbZA/mp4-720p-30fp-crf28/B56aHpJt_mG4Bk-/0/1794913006548?e=1795770000&v=beta&t=aZa5dxl96dyszAOvJlcm-DtDfCNTjV18xnWXO3ZdWqo",
-    "t": 0
+    "url": "https://media.licdn.com/dms/image/v2/D4D10AQF715du2rG4OQ/image-shrink_1280/B4DaIJI2oHGcAY-/0/1795449645983?e=1796374800&v=beta&t=JaA4-uY167rMlOLB2FVqphk79OTDrrxdP6hVlPIrW3w"
+   }
+  },
+  {
+   "n": 20,
+   "page": "Groupe Procivis Ouest",
+   "groupe": "Procivis Ouest",
+   "page_url": "https://www.linkedin.com/company/groupeprocivisouest/",
+   "urn": "urn:li:activity:7530895607511601152",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7530895607511601152",
+   "date": "3 j",
+   "texte": "Cymo, Saint-Jean-de-Monts : lancement des travaux\n\nLe chantier de la résidence Cymo a démarré à Saint-Jean-de-Monts. Implantée à cinq minutes de la plage des Demoiselles, cette résidence de 23 appartements, du T1 au T4, reprend les codes de l'architecture balnéaire : loggias, couleurs en façade, frontons à charpente apparente.\n\nLe démarrage des travaux marque une étape importante pour les futurs acquéreurs. Acheter en VEFA à ce stade permet de bénéficier du plus large choix de logements, de personnaliser certaines prestations et de suivre concrètement l'avancement de la construction, avec des appels de fonds échelonnés au rythme du chantier.\n\nSur le littoral vendéen, la demande reste soutenue, aussi bien pour une résidence principale que pour un investissement locatif. Cymo est éligible au PTZ, au dispositif Jeanbrun et à une TVA 5,5% et exonération de taxe foncière, sous conditions. Les T2 sont proposés à partir de 179 500 € TTC et les T3 à partir de 229 000 € TTC.\n\nEn savoir plus : https://lnkd.in/e3BK3wnn",
+   "auteur": "Groupe Procivis Ouest",
+   "entete": "",
+   "reprise": null,
+   "kind": [
+    "imageComponent"
+   ],
+   "images": [
+    {
+     "url": "https://media.licdn.com/dms/image/v2/D4E22AQF_5HPtEyfz-A/feedshare-image-high-res/B4EaHPqFAAIEAU-/0/1794485277014?e=1797465600&v=beta&t=_2AhieGfLYGNseLFJ2nCS2YLTvvHmv75PbkHKHFEOp0",
+     "w": 1080,
+     "h": 1350
+    },
+    {
+     "url": "https://media.licdn.com/dms/image/v2/D4E22AQEFVk-yZitpDg/feedshare-image-high-res/B4EaHPqE.eG8AU-/0/1794485276932?e=1797465600&v=beta&t=OiGR7Bszjjw74FNtTXrNcPesVUM01GdpKqeCKLa_O94",
+     "w": 1080,
+     "h": 1350
+    }
+   ],
+   "doc_pages": [],
+   "video": null,
+   "photo": {
+    "url": "https://media.licdn.com/dms/image/v2/D4E22AQF_5HPtEyfz-A/feedshare-image-high-res/B4EaHPqFAAIEAU-/0/1794485277014?e=1797465600&v=beta&t=_2AhieGfLYGNseLFJ2nCS2YLTvvHmv75PbkHKHFEOp0"
+   }
+  },
+  {
+   "n": 21,
+   "page": "Gambetta Promotion",
+   "groupe": "Groupe Gambetta",
+   "page_url": "https://www.linkedin.com/company/groupe-gambetta/",
+   "urn": "urn:li:activity:7529595654839500800",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7529595654839500800",
+   "date": "7 j",
+   "texte": "🏗️ Les travaux avancent à Eaunes !\n\n🏢 La résidence Sonate prend progressivement forme route de Villate, à proximité du centre-ville d'Eaunes. Elle porte une ambition forte : favoriser la mixité et le bien-vivre ensemble grâce à une offre associant notamment habitat inclusif pour les seniors et logements adaptés aux personnes à mobilité réduite.\n\n👏🏻 Les équipes toulousaines du Groupe Gambetta et leurs partenaires sont pleinement mobilisés pour faire avancer ce beau projet et donner vie à un lieu pensé pour répondre aux besoins de chacun.\n\n✨ Dernières opportunités dans la résidence !\nQuelques appartements 2 pièces sont encore disponibles ! En rez-de-jardin, ils proposent un cadre de vie agréable avec une belle pièce de vie lumineuse, une cuisine ouverte et un espace extérieur privatif avec terrasse et jardin. Ils sont proposés en location-accession (PSLA), avec une TVA réduite à 5,5 % et des conditions avantageuses pour devenir propriétaire (sous conditions d'éligibilité).\n\n🔑 Pour découvrir les dernières opportunités et devenir propriétaire à  Eaunes : https://lnkd.in/e4nZguGB\n\nArchitecte : AD Architecture, Guy JULIEN\n\nNorbert FANCHON Cécilia KHALFALLAH Sophie Mignard Sebastien Vincent Agathe LEFEBVRE FLORENTIN Benjamin Blain Pierre RONZANI Domani Ville d'Eaunes Procivis Midi Pyrénées",
+   "auteur": "Groupe Gambetta",
+   "entete": "",
+   "reprise": null,
+   "kind": [
+    "imageComponent"
+   ],
+   "images": [
+    {
+     "url": "https://media.licdn.com/dms/image/v2/D4E22AQGjM7W-7jfe8Q/feedshare-image-high-res/B4EaH5_WA2IIAQ-/0/1795195495784?e=1797465600&v=beta&t=0X8IDBm8v8zgBQhqMkw2XLmzqGSrGXPbmcdWrXpJviI",
+     "w": 2048,
+     "h": 1536
+    },
+    {
+     "url": "https://media.licdn.com/dms/image/v2/D4E22AQHCS-wql6FpCw/feedshare-image-high-res/B4EaH5_V_DKQAU-/0/1795195495628?e=1797465600&v=beta&t=3o8jrY9iIRWV6tTWEUMRG4TlvEvRHNLa0Dpj368C_uY",
+     "w": 2048,
+     "h": 1536
+    }
+   ],
+   "doc_pages": [],
+   "video": null,
+   "photo": {
+    "url": "https://media.licdn.com/dms/image/v2/D4E22AQGjM7W-7jfe8Q/feedshare-image-high-res/B4EaH5_WA2IIAQ-/0/1795195495784?e=1797465600&v=beta&t=0X8IDBm8v8zgBQhqMkw2XLmzqGSrGXPbmcdWrXpJviI"
    }
   }
  ]
