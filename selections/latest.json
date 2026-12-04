@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "valide": "2026-12-04T12:55:30.089Z",
+ "valide": "2026-12-04T13:05:06.909Z",
  "temps_forts": [
   {
    "n": 1,
@@ -595,6 +595,37 @@
    ],
    "doc_pages": [],
    "video": null,
+   "photo": null
+  },
+  {
+   "n": 21,
+   "page": "SACICAP TOULOUSE-PYRENEES",
+   "groupe": "Procivis Sud Massif Central Toulouse Pyrénées",
+   "page_url": "https://www.linkedin.com/company/procivis-sud-massif-central-toulouse-pyrenees/",
+   "urn": "urn:li:activity:7533084394748596224",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7533084394748596224",
+   "date": "4 j",
+   "texte": "DuoDay 2026 : découvrir nos métiers autrement.\n\nÀ l’occasion de la Semaine européenne pour l’emploi des personnes handicapées, nos équipes de Rodez ont participé à l’opération DuoDay France le 19 novembre dernier.\n\nLe principe ? Accueillir des personnes en situation de handicap et leur permettre de découvrir nos métiers en partageant le quotidien de nos collaborateurs.\nCette immersion est aussi l’occasion pour nos équipes de partager leur savoir-faire, de découvrir de nouveaux parcours professionnels et de faire évoluer leur regard sur le handicap au travail.\n\nMerci aux participants et aux collaborateurs qui se sont mobilisés pour cette expérience, ainsi qu’à l’ALGEEI pour le pilotage de cette initiative et à l’ensemble des partenaires : France Travail, Cap Emploi, MISSION LOCALE AVEYRON, LADAPT et l’Agefiph.\n\nRetour en images sur cette journée !\n\n#DuoDay2026 #SEEPH2026 #Handicap #Inclusion #Emploi #RSE\nMathilde COUDERC, Hermine R.\nEclisse Promotion, Sud Massif Central Habitat, OFS STON, Immo de France SMC",
+   "auteur": "Procivis Sud Massif Central",
+   "entete": "",
+   "reprise": null,
+   "kind": [
+    "linkedInVideoComponent"
+   ],
+   "images": [
+    {
+     "url": "https://media.licdn.com/dms/image/v2/D4E05AQEIfs_APyBWLQ/videocover-high/B4EaIrkS7TIIBM-/0/1796027268148?e=1796994000&v=beta&t=8YK320Tey_UPb2NF8UkUHF7Uv0dQBorMfbP7heH8uf0",
+     "w": 720,
+     "h": 1280
+    }
+   ],
+   "doc_pages": [],
+   "video": {
+    "url": "https://dms.licdn.com/playlist/vid/v2/D4E05AQEIfs_APyBWLQ/mp4-720p-30fp-crf28/B4EaIrkS7TIIB8-/0/1796027269659?e=1796994000&v=beta&t=8yKttdbpHGeqq-ldN_HBnWEqjX63_jU1kUAae1KP_Nw",
+    "w": 720,
+    "h": 1280,
+    "duree_ms": 25866
+   },
    "photo": null
   }
  ]
