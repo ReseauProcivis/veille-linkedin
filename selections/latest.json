@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "valide": "2026-12-04T12:26:23.005Z",
+ "valide": "2026-12-04T12:55:30.089Z",
  "temps_forts": [
   {
    "n": 1,
@@ -540,6 +540,57 @@
      "url": "https://media.licdn.com/dms/image/v2/D4E22AQHP4HcmzVSzng/feedshare-shrink_1280/B4EaIiJO9XJMAI-/0/1795869178780?e=1798070400&v=beta&t=E8llkEVADSJS-o1GpPjXGaQudLOKPplpB1yRXWbT5Mc",
      "w": 1280,
      "h": 1707
+    }
+   ],
+   "doc_pages": [],
+   "video": null,
+   "photo": null
+  },
+  {
+   "n": 20,
+   "page": "Edifides",
+   "groupe": "Procivis Calvados (Edifidès)",
+   "page_url": "https://www.linkedin.com/company/edifides/",
+   "urn": "urn:li:activity:7534223857650700288",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7534223857650700288",
+   "date": "1 j",
+   "texte": "🔑🔑🔑 LIVRAISON🔑🔑🔑\n\nC'est parti : les livraisons de la résidence Elysium ont débuté !\n\nNous sommes heureux d'accueillir nos acquéreurs pour la remise des clés et la prise de possession de leur logement 🏠\n\n📍 À deux pas du port de plaisance de Caen\n🚤 Vues exceptionnelles sur le canal\n🏢 46 appartements neufs, du 2 au 5 pièces\n🌿 Tous dotés d'un agréable espace extérieur (balcon, jardin ou vaste terrasse)\n🌞 Un rooftop partagé pour l'ensemble des résidents\n\nIl nous reste encore quelques lots à saisir... pour une livraison immédiate !\nVous rêvez d'un logement neuf avec une adresse d'exception, dans un cadre agréable, à proximité de tout ? Contactez-nous !\n\nDécouvrez le programme ici 👉 https://lnkd.in/eCNA2Rm6",
+   "auteur": "EDIFIDES",
+   "entete": "",
+   "reprise": null,
+   "kind": [
+    "imageComponent"
+   ],
+   "images": [
+    {
+     "url": "https://media.licdn.com/dms/image/v2/D4E22AQGayVYW4ERgrA/feedshare-image-high-res/B4EaI7wmm_GkAQ-/0/1796298927517?e=1798070400&v=beta&t=0spSOhctcrRRCBJpDAhG02DUlcJtPyRK5GLMwdvUZhc",
+     "w": 1536,
+     "h": 1536
+    },
+    {
+     "url": "https://media.licdn.com/dms/image/v2/D4E22AQEZLEvjr_3Oww/feedshare-image-high-res/B4EaI7wqBZIYAQ-/0/1796298941585?e=1798070400&v=beta&t=nhUrMotII-7-4epFpzwrwlTUmsxY39LaFkZ8X8IyaYA",
+     "w": 1536,
+     "h": 1536
+    },
+    {
+     "url": "https://media.licdn.com/dms/image/v2/D4E22AQE5o04DsNgTVw/feedshare-image-high-res/B4EaI7wmbRHAAU-/0/1796298926337?e=1798070400&v=beta&t=rDnZWY9Mp58yBI2dxY3Gr-Ohv7pGl-fT-U28GqxydCc",
+     "w": 1536,
+     "h": 1536
+    },
+    {
+     "url": "https://media.licdn.com/dms/image/v2/D4E22AQE9ZWAkW8VNNg/feedshare-image-high-res/B4EaI7wm7GJwAQ-/0/1796298928270?e=1798070400&v=beta&t=4otElHqN_LTr_gxGJ5g64E8JeUnazGoVc41HQh5FwFw",
+     "w": 1536,
+     "h": 1536
+    },
+    {
+     "url": "https://media.licdn.com/dms/image/v2/D4E22AQEyThhIjKuJSQ/feedshare-image-high-res/B4EaI7wq1WLEAQ-/0/1796298945446?e=1798070400&v=beta&t=q0eQq_dLgZkT6L6P0QyI5D7ACMOaPLwePFHJ1MI5CG8",
+     "w": 1536,
+     "h": 1536
+    },
+    {
+     "url": "https://media.licdn.com/dms/image/v2/D4E22AQGQikQDDKgedQ/feedshare-image-high-res/B4EaI7wms3GsAQ-/0/1796298927994?e=1798070400&v=beta&t=n_YP8B4GE6iwJ7KGU2ATCbWMMFE_8Hm4GaxEvH-ojrU",
+     "w": 1536,
+     "h": 1536
     }
    ],
    "doc_pages": [],
