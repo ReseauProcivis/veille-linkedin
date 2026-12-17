@@ -1,8 +1,3247 @@
 {
- "purge": true,
- "purge_le": "2026-12-11 05:30",
- "date": "2026-12-10",
- "genere": "2026-12-11T19:56:27.238Z",
- "dormantes_scannees": false,
- "resultats": []
+ "date": "2026-12-17",
+ "genere": "2026-12-17T19:06:36.141Z",
+ "duree_ms": 267335,
+ "dormantes_scannees": true,
+ "resultats": [
+  {
+   "id": 1,
+   "nom": "Maisons d'en France Bourgogne",
+   "url": "https://www.linkedin.com/company/maisonsdenfrance-bourgogne/",
+   "statut": "suivie",
+   "company_id": "11208965",
+   "nom_linkedin": "Maisons d'en France Bourgogne",
+   "n_trouves": 9,
+   "dernier_ts": 1797524505085,
+   "dernier_post": "3 h",
+   "actif": "OUI",
+   "n_7j": 1,
+   "posts": [
+    {
+     "urn": "urn:li:activity:7539364221776621568",
+     "ts": 1797524505085,
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7539364221776621568",
+     "texte": "🔑 Remise des clés à Arceau !\n\nAujourd'hui, nous avons remis les clés de ce beau projet à nos clients, à Arceau (21), à une vingtaine de minutes de Dijon 🏡\n\nCette maison de 140 m² habitables est construite sur un terrain de 857 m². Elle a été pensée pour toute la famille.\n\n🔹 À l'étage : 3 chambres, un dressing, une salle de bains et un WC\n🔹 Au rez-de-chaussée : un très grand espace de vie avec cuisine ouverte, 2 chambres dont une avec salle d'eau, un WC et une buanderie\n🔹 En plus : un local technique qui accueille le système de chauffage réversible RIBO, pour le confort en hiver comme en été 🌡️\n\nFélicitations à nos clients pour leur nouvelle maison. Nous leur souhaitons d'y être très heureux ! 🥂\n\n👏 Un grand bravo à toute l'équipe qui a porté ce projet :\nVéronique, notre commerciale, Philippe, notre conducteur de travaux, et Badia, notre assistante d'agence.\nMerci aussi à tous nos artisans partenaires pour la qualité de leur travail 🛠️\n\n👉 Vous avez vous aussi un projet de construction ? \n💻 https://lnkd.in/dqe_ypx5\n📞 03 80 50 81 14\n\n#MaisonsDenFrance #Bourgogne #CoteDOr #Arceau #Dijon #ConstructionMaison #RemiseDesClés #MaisonNeuve #ArtisansPartenaires #RE2020",
+     "entete": "",
+     "auteur": "Maisons d'en France Bourgogne",
+     "reprise": null,
+     "date": "3 h",
+     "kind": [
+      "imageComponent"
+     ],
+     "images": [
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4E22AQF_PDJYJfFpBg/feedshare-shrink_800/B4EaKEzznYGkAk-/0/1797524503271?e=1799280000&v=beta&t=kFrUXUKR7R1CUcscfcOUXppLvSZURnKGORk5tGGpCcM",
+       "w": 800,
+       "h": 600
+      },
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4E22AQElRVp7fpxaiw/feedshare-shrink_800/B4EaKEzzvTKEAg-/0/1797524503781?e=1799280000&v=beta&t=BJCJSM5uF1RfqEVAHqhuaGW_CyJj3ifhKalRDfAQgU0",
+       "w": 800,
+       "h": 600
+      },
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4E22AQG-xxYslJyGUw/feedshare-shrink_1280/B4EaKEzznbIkAI-/0/1797524503231?e=1799280000&v=beta&t=LmQ1wc43Ra9Ng4Qy5MEzWAaBytHVCz_mJLSxvn4BWdo",
+       "w": 800,
+       "h": 600
+      }
+     ],
+     "doc_pages": [],
+     "video": null
+    },
+    {
+     "urn": "urn:li:activity:7536841845558149120",
+     "ts": 1796923123731,
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7536841845558149120",
+     "texte": "🏆 Maisons d'en France, Meilleure Enseigne Qualité de service 2027 !\n\nPour la 9ème fois en 10 ans, la marque Maisons d'en France figure au palmarès Capital des Meilleures Enseignes, dans la catégorie « Constructeurs de maisons individuelles », où elle se classe 5e.\n\nRéalisé avec Statista auprès de 15 000 consommateurs, ce palmarès distingue l'ensemble du réseau Maisons d'en France et de ses constructeurs régionaux partout en France. Membre de ce réseau, Maisons d'en France Bourgogne est fière de porter ce label en Côte-d'Or et en Saône-et-Loire 💙\n\n🏡 Un projet de maison ? Contactez-nous au 03 80 50 81 14 ou passez nous voir dans notre agence de Dijon.\n\nGrégory CERQUA, benoit lazare, Badia Lachhab, Philippe Hautier, Beatrice Avrillon, Virginie THOLLON - BAYEUL, Franck PETIT\n\n#MaisonsdEnFrance #MeilleuresEnseignes2027 #Capital #ConstructeurMaison #Dijon #Bourgogne",
+     "entete": "",
+     "auteur": "Maisons d'en France Bourgogne",
+     "reprise": null,
+     "date": "1 sem.",
+     "kind": [
+      "imageComponent"
+     ],
+     "images": [
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4E22AQFet8xlCsTd6g/feedshare-image-high-res/B4EaJg9uGqGgAU-/0/1796923122349?e=1799280000&v=beta&t=s-xgz396UQeQRbEk-oPp7a860lXFk9p-9t8N1hQYnNI",
+       "w": 1080,
+       "h": 1350
+      }
+     ],
+     "doc_pages": [],
+     "video": null
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "nom": "Cabinet Cartallier",
+   "url": "https://www.linkedin.com/company/cabinet-cartallier/",
+   "statut": "suivie",
+   "company_id": "98325721",
+   "nom_linkedin": "Cabinet Cartallier - Chalon sur Saône",
+   "n_trouves": 9,
+   "dernier_ts": 1796640301827,
+   "dernier_post": "1 sem.",
+   "actif": "NON",
+   "n_7j": 0,
+   "posts": []
+  },
+  {
+   "id": 3,
+   "nom": "Immo de France CABINET EVEN DU FOU",
+   "url": "https://www.linkedin.com/company/even-du-fou/",
+   "statut": "suivie",
+   "company_id": "105695451",
+   "nom_linkedin": "Cabinet Even du Fou",
+   "n_trouves": 10,
+   "dernier_ts": 1797231662594,
+   "dernier_post": "4 j",
+   "actif": "OUI",
+   "n_7j": 2,
+   "posts": [
+    {
+     "urn": "urn:li:activity:7538135951345258496",
+     "ts": 1797231662594,
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538135951345258496",
+     "texte": "[À VENDRE] MAISON AVEC GARAGE 🏘️\n\nEntièrement rénovée avec des matériaux de qualité, elle séduira par ses prestations soignées et sa luminosité.\n\n💰395 000 €\n📍Dijon 21000 - Référence 47443",
+     "entete": "",
+     "auteur": "Cabinet Even du Fou",
+     "reprise": null,
+     "date": "4 j",
+     "kind": [
+      "imageComponent"
+     ],
+     "images": [
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4D10AQH5SsUgr55Uow/image-shrink_1280/B4DaJzWffUJcAY-/0/1797231605934?e=1798142400&v=beta&t=gGPTWXUancxhpD_Zyid2IhBFct6FCiuviriXJSjcJxY",
+       "w": 1280,
+       "h": 961
+      },
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4D10AQHb-FDrA2nxbA/image-shrink_1280/B4DaJzWgL3HYAY-/0/1797231608954?e=1798142400&v=beta&t=2foCzcg_IB_8SYqxOLmlDEi3Z8VYkhLIFQvj05y6vmQ",
+       "w": 1280,
+       "h": 853
+      },
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4D10AQHvA82nLvbPBg/image-shrink_1280/B4DaJzWnAaHcAY-/0/1797231636786?e=1798142400&v=beta&t=RgUah356J_Mr8G5I2LUKnsrWvO6Jeo8XCiwbHD4Rf80",
+       "w": 1280,
+       "h": 961
+      }
+     ],
+     "doc_pages": [],
+     "video": null
+    },
+    {
+     "urn": "urn:li:activity:7537139217261367296",
+     "ts": 1796994022670,
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7537139217261367296",
+     "texte": "Gestion locative : vaut-il mieux gérer seul ou faire appel à\n un professionnel ? 🏡\n\nLorsqu'on met un bien en location, deux possibilités s'offrent à nous : gérer soi-même son logement ou confier cette mission à un professionnel.\n\nLa gestion en direct permet d'économiser les frais d'agence, mais demande du temps et une bonne connaissance des obligations légales.\n\nLa gestion déléguée, quant à elle, permet de bénéficier d'un accompagnement pour le suivi des loyers, les démarches administratives, les échanges avec les locataires et la gestion des imprévus. 🔑\n\nLe choix dépend avant tout de votre disponibilité, du nombre de biens possédés et de votre budget.\n\nVous êtes propriétaire bailleur ? Faites-vous accompagner pour trouver la solution la plus adaptée à votre situation. 🤝\n\n#immobilier #gestionlocative #proprietairebailleur #investissementlocatif #locationimmobiliere #conseilimmobilier",
+     "entete": "",
+     "auteur": "Cabinet Even du Fou",
+     "reprise": null,
+     "date": "6 j",
+     "kind": [
+      "imageComponent"
+     ],
+     "images": [
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4D10AQHDyosrPfvTAQ/image-shrink_1280/B4DaJlMFaJJ4AY-/0/1796993997161?e=1798142400&v=beta&t=Ugn5gkvN53YClT5oCdsppYxIBk1AByk_A2TuhaYmD1w",
+       "w": 1080,
+       "h": 1080
+      }
+     ],
+     "doc_pages": [],
+     "video": null
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "nom": "COOPERATIVE IMMOBILIERE DE BRETAGNE",
+   "url": "https://www.linkedin.com/company/groupecib/",
+   "statut": "suivie",
+   "company_id": "11008347",
+   "nom_linkedin": "CIB - Coopérative Immobilière de Bretagne",
+   "n_trouves": 9,
+   "dernier_ts": 1797239982444,
+   "dernier_post": "3 j",
+   "actif": "OUI",
+   "n_7j": 1,
+   "posts": [
+    {
+     "urn": "urn:li:activity:7538170847325376513",
+     "ts": 1797239982444,
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538170847325376513",
+     "texte": "🙌 Faire de nos collaborateurs des acteurs engagés en faveur de l’habitat pour tous, c’est aussi notre vocation. Comment ? En donnant de leur temps de travail au service d’organisations d’intérêt général ! \n \n📅 Mardi dernier, notre Fonds de dotation Kernae organisait sa première matinée dédiée uniquement au mécénat de compétences au sein de notre coopérative. L’occasion pour les salariés de BSB - LES FOYERS et SECIB IMMOBILIER d’animer des ateliers auprès de sept lauréats : Solidarité Paysans Bretagne, La Tribu de tachenn, Soutien Migrants Redon, RESF Pays de Pontivy, Modulhab, Saint-Vincent-de-Paul 22 et La ferme de Tobie-Initiatives. \n \nAu programme : des échanges afin de trouver des leviers pour les aider à avancer — RH et paie, intelligence artificielle et systèmes d'information, maîtrise d'ouvrage, finances, ou encore juridique. \n \n❤️ Nos expertises ne servent pas seulement notre activité, elles peuvent aussi épauler ces structures qui manquent de moyens et de temps. Résultat ? Chaque participant a pu bénéficier gratuitement de conseils de professionnels de l’habitat. \n \nDepuis 2022, nous sommes mobilisés à l’échelle de la région Bretagne pour soutenir différentes initiatives solidaires. Concrètement : \n➡️ 60 porteurs de projets soutenus \n➡️ 583 000 € attribués \n➡️ 128 emplois créés ou confortés dans le secteur de l'Économie sociale et solidaire \n➡️ près de 5 400 bénéficiaires directs et indirects (employés, bénévoles, adhérents) \n \n💪 Dans la même veine, d’autres temps forts auront lieu courant 2027. De quoi faire rimer engagement citoyen avec responsabilité sociétale. On vous en reparlera prochainement !",
+     "entete": "",
+     "auteur": "CIB - Coopérative Immobilière de Bretagne",
+     "reprise": null,
+     "date": "3 j",
+     "kind": [
+      "imageComponent"
+     ],
+     "images": [
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4E22AQFD0I--87DKPw/feedshare-image-high-res/B4EaJz2anAJsAY-/0/1797239975674?e=1799280000&v=beta&t=iIu-U_m4YvPRyupgo0eMdeLNcvFDBcT-oPoGTI2rqU8",
+       "w": 2045,
+       "h": 1536
+      },
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4E22AQEyfEg1yB-uWw/feedshare-image-high-res/B4EaJz2aoFHUAU-/0/1797239975632?e=1799280000&v=beta&t=dULJbQpBrcVHvAZa0fh3aIEEcrKVhcu6-WxFoEu_Xwg",
+       "w": 2045,
+       "h": 1536
+      },
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4E22AQHTmdz4xJohOw/feedshare-image-high-res/B4EaJz2bYdKgAU-/0/1797239978634?e=1799280000&v=beta&t=M8C8YUJGTPHu-tusKJXGP6CWxBUGHK1mTRTROql2X9M",
+       "w": 2045,
+       "h": 1536
+      },
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4E22AQH4lim51g7Juw/feedshare-image-high-res/B4EaJz2b6YHEAU-/0/1797239980426?e=1799280000&v=beta&t=uVrdf_6fDGzhftCF7t_q3c4o3ZH6RVjDjF1PT8O5ZW0",
+       "w": 2045,
+       "h": 1536
+      },
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4E22AQGlGvqFmZEEvw/feedshare-image-high-res/B4EaJz2aoOIAAY-/0/1797239975270?e=1799280000&v=beta&t=B_wCDaI-E09H4CxgAIMnQLOQ_MFNQfZoZZBwP4g3fCY",
+       "w": 2045,
+       "h": 1536
+      }
+     ],
+     "doc_pages": [],
+     "video": null
+    },
+    {
+     "urn": "urn:li:activity:7536703841074053120",
+     "ts": 1796890220898,
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7536703841074053120",
+     "texte": "Et si, pour comprendre un métier, le mieux était encore de le vivre ? 👟\n \nLa semaine dernière, deux de nos collaborateurs ont quitté leur bureau pour nos résidences. Leur mission : passer une matinée aux côtés d'Elisabeth Levallois, gestionnaire de site, pour découvrir son métier de l'intérieur.\n \nGestionnaire de site, c'est le métier qui fait le lien direct avec nos locataires. Présence dans les résidences, écoute, réactivité : c'est grâce à lui que la proximité n'est pas qu'un mot.\n \nAu programme 👇\n - Les coulisses de ses missions et de sa journée type\n - Un échange avec une locataire, pour entendre ses attentes de vive voix\n - La visite d'une résidence, pour voir concrètement son environnement de travail\n \n💬 « On mesure vraiment tout ce qui se joue au quotidien pour nos locataires et l’importance de notre présence sur le terrain. »\nC'est ce qu'a confié Anne Clément à l'issue de cette journée d'immersion.\n \nCes immersions nous permettent de mieux connaître nos métiers respectifs, de croiser les regards et de renforcer ce qui fait notre force : le collectif.\n \n#Logement #MarqueEmployeur #RelationLocataire #Immersion",
+     "entete": "CIB - Coopérative Immobilière de Bretagne reposted this",
+     "auteur": "BSB - LES FOYERS",
+     "reprise": null,
+     "date": "1 sem.",
+     "kind": [
+      "imageComponent"
+     ],
+     "images": [
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4E22AQHPEnZRcog96w/feedshare-shrink_1280/B4EaJU5e1xIkAM-/0/1796720689276?e=1799280000&v=beta&t=KNn7QUYYvufavwHapTjYLTeMn5dnAlauqx03OfFfrqw",
+       "w": 1280,
+       "h": 1707
+      },
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4E22AQH9vsMmVqgY3Q/feedshare-shrink_1280/B4EaJU5e5THgAI-/0/1796720688983?e=1799280000&v=beta&t=SEue5kecu6tDUqPeQMyvFkR39xGaPr2QnBPzmTn0-Xk",
+       "w": 1280,
+       "h": 1707
+      }
+     ],
+     "doc_pages": [],
+     "video": null
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "nom": "SECIB",
+   "url": "https://www.linkedin.com/company/secib-immobilier/",
+   "statut": "suivie",
+   "company_id": "11182984",
+   "nom_linkedin": "SECIB IMMOBILIER",
+   "n_trouves": 9,
+   "dernier_ts": 1797506113547,
+   "dernier_post": "8 h",
+   "actif": "OUI",
+   "n_7j": 2,
+   "posts": [
+    {
+     "urn": "urn:li:activity:7539287082075148289",
+     "ts": 1797506113547,
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7539287082075148289",
+     "texte": "𝐂𝐨𝐧𝐬𝐭𝐫𝐮𝐢𝐫𝐞 𝐚𝐮𝐭𝐫𝐞𝐦𝐞𝐧𝐭, 𝐚𝐯𝐚𝐧𝐜𝐞𝐫 𝐜𝐨𝐥𝐥𝐞𝐜𝐭𝐢𝐯𝐞𝐦𝐞𝐧𝐭\n𝗡𝗼𝘁𝗿𝗲 𝗮𝗺𝗯𝗶𝘁𝗶𝗼𝗻 𝗽𝗼𝘂𝗿 𝟮𝟬𝟯𝟬 𝗻𝗲 𝘀𝗲 𝗺𝗲𝘀𝘂𝗿𝗲𝗿𝗮 𝗽𝗮𝘀 𝘂𝗻𝗶𝗾𝘂𝗲𝗺𝗲𝗻𝘁 𝗮𝘂 𝗻𝗼𝗺𝗯𝗿𝗲 𝗱𝗲 𝗹𝗼𝗴𝗲𝗺𝗲𝗻𝘁𝘀 𝗿𝗲́𝗮𝗹𝗶𝘀𝗲́𝘀.\nElle se mesurera aussi à la manière dont nous les aurons imaginés, conçus et construits.\nCar répondre aux besoins en logement tout en réduisant notre impact environnemental constitue aujourd’hui l’un des grands défis de notre métier.\nAvec 𝐀𝐦𝐛𝐢𝐭𝐢𝐨𝐧 𝟐𝟎𝟑𝟎, nous voulons donc poursuivre la transformation de nos pratiques :\n🌱 intégrer davantage les enjeux environnementaux dans la conception de nos opérations ;\n🏗️ faire évoluer nos façons de construire ;\n🌍 rechercher des solutions plus durables et adaptées aux territoires ;\n🏘️ concilier production de logements, qualité de vie et responsabilité environnementale.\nMais une stratégie ne se résume jamais à des objectifs écrits sur une feuille.\nElle repose avant tout sur celles et ceux qui la font vivre au quotidien.\nDéveloppement, programmes, travaux, commerce, gestion, fonctions transverses…\n𝗖𝗵𝗮𝗾𝘂𝗲 𝗺𝗲́𝘁𝗶𝗲𝗿 𝗮 𝘂𝗻 𝗿𝗼̂𝗹𝗲 𝗮̀ 𝗷𝗼𝘂𝗲𝗿.\nFaire de chaque collaborateur un moteur du projet, c’est permettre à chacun de comprendre le cap fixé, de contribuer à son échelle et de faire évoluer collectivement nos pratiques.\n🔜 𝗘𝘁 𝗱𝗲𝗺𝗮𝗶𝗻, 𝗰𝗲𝗹𝗮 𝗽𝗼𝘂𝗿𝗿𝗮𝗶𝘁 𝗮𝘂𝘀𝘀𝗶 𝘀𝗶𝗴𝗻𝗶𝗳𝗶𝗲𝗿 𝗮𝗹𝗹𝗲𝗿 𝗲𝗻𝗰𝗼𝗿𝗲 𝗽𝗹𝘂𝘀 𝗹𝗼𝗶𝗻 𝗱𝗮𝗻𝘀 𝗹𝗮 𝗺𝗮𝗻𝗶𝗲̀𝗿𝗲 𝗱’𝗮𝘀𝘀𝗼𝗰𝗶𝗲𝗿 𝗹𝗲𝘀 𝗰𝗼𝗹𝗹𝗮𝗯𝗼𝗿𝗮𝘁𝗲𝘂𝗿𝘀 𝗮̀ 𝗹𝗮 𝘃𝗶𝗲, 𝗮𝘂𝘅 𝗱𝗲́𝗰𝗶𝘀𝗶𝗼𝗻𝘀 𝗲𝘁 𝗮̀ 𝗹’𝗮𝘃𝗲𝗻𝗶𝗿 𝗱𝗲 𝗻𝗼𝘁𝗿𝗲 𝗲𝗻𝘁𝗿𝗲𝗽𝗿𝗶𝘀𝗲.\nUne nouvelle étape se prépare. Une façon différente de penser le collectif, l’engagement et la place de chacun dans le projet commun.\nC’est peut-être cela, finalement, 𝐀𝐦𝐛𝐢𝐭𝐢𝐨𝐧 𝟐𝟎𝟑𝟎 : une trajectoire plutôt qu’une destination.\nUne ambition qui se construit projet après projet, territoire après territoire, décision après décision.\n𝗨𝗻𝗲 𝗮𝗺𝗯𝗶𝘁𝗶𝗼𝗻 𝗯𝗿𝗲𝘁𝗼𝗻𝗻𝗲, 𝗰𝗼𝗹𝗹𝗲𝗰𝘁𝗶𝘃𝗲 𝗲𝘁 𝘁𝗼𝘂𝗿𝗻𝗲́𝗲 𝘃𝗲𝗿𝘀 𝘂𝗻 𝗶𝗺𝗺𝗼𝗯𝗶𝗹𝗶𝗲𝗿 𝗽𝗹𝘂𝘀 𝗱𝘂𝗿𝗮𝗯𝗹𝗲.\n\nCIB - Coopérative Immobilière de Bretagne\n\n#Ambition2030 #SECIBImmobilier #Bretagne #Immobilierdurable #Engagement #Collectif #RSE",
+     "entete": "",
+     "auteur": "SECIB IMMOBILIER",
+     "reprise": null,
+     "date": "8 h",
+     "kind": [
+      "imageComponent"
+     ],
+     "images": [
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4E22AQHYlriHTTuMPQ/feedshare-image-high-res/B4EaJ.MS03KkAU-/0/1797413482528?e=1799280000&v=beta&t=Eye0Qgs20aoZ3t6NxMmDTfiRRzPvfId2PstDdaBIKWY",
+       "w": 1536,
+       "h": 1536
+      }
+     ],
+     "doc_pages": [],
+     "video": null
+    },
+    {
+     "urn": "urn:li:activity:7538532516710903808",
+     "ts": 1797326211145,
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538532516710903808",
+     "texte": "🤝 𝐏𝐚𝐫𝐭𝐚𝐠𝐞𝐫 𝐜𝐞 𝐪𝐮𝐞 𝐥'𝐨𝐧 𝐬𝐚𝐢𝐭 𝐟𝐚𝐢𝐫𝐞, 𝐚𝐮 𝐬𝐞𝐫𝐯𝐢𝐜𝐞 𝐝𝐞 𝐜𝐞𝐮𝐱 𝐪𝐮𝐢 𝐞𝐧 𝐨𝐧𝐭 𝐛𝐞𝐬𝐨𝐢𝐧.\nLa semaine dernière, à Saint-Brieuc, le Fonds de dotation Kernae organisait sa première matinée dédiée au mécénat de compétences au sein de la CIB - Coopérative Immobilière de Bretagne. Des collaborateurs de BSB - LES FOYERS et de SECIB Immobilier étaient présents pour accompagner sept associations lauréates.🏆 \nChez SECIB Immobilier, trois de nos collaborateurs y ont animé des échanges avec les associations. Ils ont abordé le juridique, la gestion des données et les systèmes d'information, ainsi que l'arrivée de l'IA dans les organisations. \n🎯 𝗟'𝗼𝗯𝗷𝗲𝗰𝘁𝗶𝗳 : répondre aux interrogations, partager nos savoir-faire, en nous adaptant aux réalités de ces structures qui manquent souvent de temps et de moyens.\n🔎 𝗖𝗲 𝗾𝘂𝗲 𝗻𝗼𝘂𝘀 𝗲𝗻 𝗿𝗲𝘁𝗲𝗻𝗼𝗻𝘀 ? Nous avons des métiers différents, mais un même but : le logement, sous toutes ses formes. Un toit, un parcours, un accompagnement… Ces enjeux sont pluriels, et nous gagnons tous à les aborder ensemble.\nCet engagement nous ressemble. Il prolonge ce que nous défendons au quotidien : 𝐡𝐚𝐛𝐢𝐭𝐞𝐫 𝐞𝐧𝐬𝐞𝐦𝐛𝐥𝐞.\nMerci aux collaborateurs pour leur engagement, et aux associations pour la qualité de ces échanges. 🙏 \n\nNathalie Pacot - Maël Solard - Nicolas Bourdet 👏\n\n#Habiterensemble #Mécénatdecompétences #ESS #Bretagne #partage #solidarité",
+     "entete": "",
+     "auteur": "SECIB IMMOBILIER",
+     "reprise": {
+      "auteur": "CIB - Coopérative Immobilière de Bretagne",
+      "texte": "🙌 Faire de nos collaborateurs des acteurs engagés en faveur de l’habitat pour tous, c’est aussi notre vocation. Comment ? En donnant de leur temps de travail au service d’organisations d’intérêt général ! \n \n📅 Mardi dernier, notre Fonds de dotation Kernae organisait sa première matinée dédiée uniquement au mécénat de compétences au sein de notre coopérative. L’occasion pour les salariés de BSB - LES FOYERS et SECIB IMMOBILIER d’animer des ateliers auprès de sept lauréats : Solidarité Paysans Bretagne, La Tribu de tachenn, Soutien Migrants Redon, RESF Pays de Pontivy, Modulhab, Saint-Vincent-de-Paul 22 et La ferme de Tobie-Initiatives. \n \nAu programme : des échanges afin de trouver des leviers pour les aider à avancer — RH et paie, intelligence artificielle et systèmes d'information, maîtrise d'ouvrage, finances, ou encore juridique. \n \n❤️ Nos expertises ne servent pas seulement notre activité, elles peuvent aussi épauler ces structures qui manquent de moyens et de temps. Résultat ? Chaque participant a pu bénéficier gratuitement de conseils de professionnels de l’habitat. \n \nDepuis 2022, nous sommes mobilisés à l’échelle de la région Bretagne pour soutenir différentes initiatives solidaires. Concrètement : \n➡️ 60 porteurs de projets soutenus \n➡️ 583 000 € attribués \n➡️ 128 emplois créés ou confortés dans le secteur de l'Économie sociale et solidaire \n➡️ près de 5 400 bénéficiaires directs et indirects (employés, bénévoles, adhérents) \n \n💪 Dans la même veine, d’autres temps forts auront lieu courant 2027. De quoi faire rimer engagement citoyen avec responsabilité sociétale. On vous en reparlera prochainement !"
+     },
+     "date": "2 j",
+     "kind": [
+      "imageComponent"
+     ],
+     "images": [
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4E22AQFD0I--87DKPw/feedshare-image-high-res/B4EaJz2anAJsAY-/0/1797239975674?e=1799280000&v=beta&t=iIu-U_m4YvPRyupgo0eMdeLNcvFDBcT-oPoGTI2rqU8",
+       "w": 2045,
+       "h": 1536
+      },
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4E22AQEyfEg1yB-uWw/feedshare-image-high-res/B4EaJz2aoFHUAU-/0/1797239975632?e=1799280000&v=beta&t=dULJbQpBrcVHvAZa0fh3aIEEcrKVhcu6-WxFoEu_Xwg",
+       "w": 2045,
+       "h": 1536
+      },
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4E22AQHTmdz4xJohOw/feedshare-image-high-res/B4EaJz2bYdKgAU-/0/1797239978634?e=1799280000&v=beta&t=M8C8YUJGTPHu-tusKJXGP6CWxBUGHK1mTRTROql2X9M",
+       "w": 2045,
+       "h": 1536
+      },
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4E22AQH4lim51g7Juw/feedshare-image-high-res/B4EaJz2b6YHEAU-/0/1797239980426?e=1799280000&v=beta&t=uVrdf_6fDGzhftCF7t_q3c4o3ZH6RVjDjF1PT8O5ZW0",
+       "w": 2045,
+       "h": 1536
+      },
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4E22AQGlGvqFmZEEvw/feedshare-image-high-res/B4EaJz2aoOIAAY-/0/1797239975270?e=1799280000&v=beta&t=B_wCDaI-E09H4CxgAIMnQLOQ_MFNQfZoZZBwP4g3fCY",
+       "w": 2045,
+       "h": 1536
+      }
+     ],
+     "doc_pages": [],
+     "video": null
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "nom": "Groupe CIF",
+   "url": "https://www.linkedin.com/company/groupe-cif/",
+   "statut": "suivie",
+   "company_id": "8547733",
+   "nom_linkedin": "Groupe Cif",
+   "n_trouves": 9,
+   "dernier_ts": 1797442205222,
+   "dernier_post": "1 j",
+   "actif": "OUI",
+   "n_7j": 1,
+   "posts": [
+    {
+     "urn": "urn:li:activity:7539019031132061696",
+     "ts": 1797442205222,
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7539019031132061696",
+     "texte": "🔔𝗜𝗻𝘃𝗲𝘀𝘁𝗶𝘀𝘀𝗲𝘂𝗿𝘀 : 𝗰𝘂𝗺𝘂𝗹𝗲𝘇 𝗹𝗲𝘀 𝗱𝗶𝘀𝗽𝗼𝘀𝗶𝘁𝗶𝗳𝘀 𝗟𝗟𝗜 𝗲𝘁 𝗝𝗲𝗮𝗻𝗯𝗿𝘂𝗻 𝗽𝗼𝘂𝗿 𝗶𝗻𝘃𝗲𝘀𝘁𝗶𝗿 𝗱𝗮𝗻𝘀 𝘂𝗻𝗲 𝗿𝗲́𝘀𝗶𝗱𝗲𝗻𝗰𝗲 𝗱’𝗲𝘅𝗰𝗲𝗽𝘁𝗶𝗼𝗻 𝗮𝘂𝘅 𝗯𝗼𝗿𝗱𝘀 𝗱𝗲 𝗹’𝗘𝗿𝗱𝗿𝗲 𝗮̀ 𝗡𝗮𝗻𝘁𝗲𝘀. \n\nLes avantages du cumul Jeanbrun + LLI : \n✅Prix d'achat réduit grâce à une 𝗧𝗩𝗔 𝗮̀ 𝟭𝟬 %\n✅Exonération de taxe foncière pendant 𝟭𝟱 𝗮𝗻𝘀 \n✅Amortissement annuel sur 𝟴𝟬 %  de la valeur du bien \n✅Imputation du déficit foncier sur le revenu global \n\n𝗟𝗲𝘀 𝘁𝗿𝗮𝘃𝗮𝘂𝘅 𝗼𝗻𝘁 𝗱𝗲́𝗺𝗮𝗿𝗿𝗲́ 𝗾𝘂𝗮𝗶 𝗛𝗲𝗻𝗿𝗶 𝗕𝗮𝗿𝗯𝘂𝘀𝘀𝗲 !\n\n🔔 Découvrez un produit d’investissement qui présente un 𝗴𝗮𝗶𝗻 𝗻𝗲𝘁 𝗱’𝗶𝗺𝗽𝗼̂𝘁 𝗱𝗲 𝟭𝟬𝟮 𝟰𝟬𝟱 €. \nUn programme immobilier idéal pour se constituer un patrimoine durable et haut de gamme afin de financer l'avenir de vos enfants ou anticiper votre retraite par exemple. \n\nDécouvrez la simulation financière sur un logement neuf de Type 2 de 42m² : \n📊 Exemple de simulation : \n- Prix d'acquisition (TVA 10 %) : 236 500€ \n- Frais de notaire : 5 910 € \n- Frais de garantie et de dossier : 494 € \n- Apport personnel : 50 000 € \n- Prêt : 192 904 € à 4 % sur 15 ans \n- Loyer de départ : 697 € par mois (+ revalorisation annuelle 1.50 %) \n\n💰Résultat à 15 ans, après revente : \n𝗚𝗮𝗶𝗻 𝗻𝗲𝘁 𝗮𝗽𝗿𝗲̀𝘀 𝗶𝗺𝗽𝗼̂𝘁 : 𝟭𝟬𝟮 𝟰𝟬𝟱 € \n𝗥𝗲𝗻𝗱𝗲𝗺𝗲𝗻𝘁 𝗻𝗲𝘁 𝗱'𝗶𝗺𝗽𝗼̂𝘁 : 𝟰,𝟲𝟴 % \n\n🔑 Un accompagnement clé en main avec le Groupe CIF : \n- Aide à la création de votre SCI \n- Gestion locative de votre bien \n- Assistance pour votre déclaration d'impôts \n\n📞 02 40 99 40 90 \n📩Lien pour prendre rendez-vous : https://lnkd.in/ecPpZ9At\n🌐 www.groupecif.com \n\nSimulation du 16.12.2026, non contractuelle, selon les dispositifs fiscaux en vigueur. Hypothèses : TMI 30 %, loyer revalorisé de 1.50 % par an, bien revalorisé de 1,58 %, détention de 15 ans. Le résultat tient compte d'un reversement de TVA de 21 500 €. Achat via une SCI à l'IR. \n\n#InvestissementLocatif #ImmobilierNeuf #LLI #Jeanbrun #nantes\nNantes Métropole",
+     "entete": "",
+     "auteur": "Groupe Cif",
+     "reprise": null,
+     "date": "1 j",
+     "kind": [
+      "imageComponent"
+     ],
+     "images": [
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4E22AQFuQx6VFOwWsQ/feedshare-image-high-res/B4EaJ_0V.II8AU-/0/1797440757960?e=1799280000&v=beta&t=P5uK0-tv_B6Um7WiaAjV6XoAW_JPG80EKvhBL9tCPZ4",
+       "w": 1080,
+       "h": 1350
+      },
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4E22AQEBiIeffZZ5UA/feedshare-shrink_1280/B4EaJ_0V7HJQAM-/0/1797440757782?e=1799280000&v=beta&t=q626G2XH_9Ha0WfqfQuhmoot6gWRx2UR5vcV-ipCdzk",
+       "w": 1080,
+       "h": 1350
+      },
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4E22AQGGxzX7u4TUWA/feedshare-shrink_1280/B4EaJ_0V9HKoAI-/0/1797440757863?e=1799280000&v=beta&t=NyCCh_xfH_u4f12CL6LqFdCBaJ--Ls4ZJIZL81xZcEM",
+       "w": 1080,
+       "h": 1350
+      },
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4E22AQHkThvfMj8o-Q/feedshare-shrink_1280/B4EaJ_0WGyHgAI-/0/1797440758534?e=1799280000&v=beta&t=CUlUt3qmoi4nQTeZ-um2jbQ433mFjcXMhD48mCwwEa4",
+       "w": 1080,
+       "h": 1350
+      },
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4E22AQGqbLJPBvwWEw/feedshare-image-high-res/B4EaJ_0WALJoAY-/0/1797440758069?e=1799280000&v=beta&t=Oy5u1XojYDfsT98GtU5etxBb5mN--4jCNG9G7QO6bog",
+       "w": 1080,
+       "h": 1350
+      },
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4E22AQFpRprraLepoQ/feedshare-image-high-res/B4EaJ_0V6tIoAY-/0/1797440757686?e=1799280000&v=beta&t=lrInG4horNZcfaF_V7Ijwf9hJclkIYvjoEWId7yt0JQ",
+       "w": 1080,
+       "h": 1350
+      }
+     ],
+     "doc_pages": [],
+     "video": null
+    },
+    {
+     "urn": "urn:li:activity:7534245500028489728",
+     "ts": 1796304106719,
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7534245500028489728",
+     "texte": "La règlementation incendie évolue : quelles conséquences pour la construction bois ?\n\nMardi 8 décembre à Nantes, FIBOIS PAYS DE LA LOIRE réunit les professionnels de la construction bois pour une journée en deux temps :\n\n ✔️ Le matin, la commission Construction Bois s’ouvre exceptionnellement à tous pour celles et ceux qui souhaitent échanger sur la conjoncture du secteur et sur les actions menées en région.\n ✔️ L’après-midi, une émulation constructive fait le point sur la réglementation incendie, entre décryptage des textes, retours de chantiers et programmes de recherche.\n\nAu programme de la rencontre technique de l'après-midi autour de la réglementation incendie :\n\n 1️⃣ Décryptage réglementaire des nouveaux textes (ERP, bâtiments d’Habitations, BUP) :\n🔸Yves-Marie LIGOT, dirigeant BET Ligot et membre IBC-Ingénierie Bois Construction\n\n2️⃣ Retours d'expériences de projets :\n🔸 Campus santé Franceline Ribard à Nantes : Laurent Pierrat-Bonneval, responsable du pôle bois chez AIA Life Designers\n🔸Logements collectifs \" L'Angélique\" - ZAC Pirmil les Isles à Nantes : Barbara Lallemand, directrice programmes chez Groupe Cif et Ana Guillen Lobo, responsable de projet chez SOGEA ATLANTIQUE BTP avec Emmanuel ROBLES - MCPA et mathieu cabot - XYLO STRUCTURES\n\n3️⃣ Programmes de recherche en cours :\n🔸SEIFBois (Institut technologique FCBA, Efectis, CSTB, Elioth, by Egis, IBC-Ingénierie Bois Construction) : Gildas AUGUIN, directeur technique chez Efectis\n🔸SAFETI (CERIB, CRUARD CHARPENTE ET CONSTRUCTIONS BOIS, i2M, GFTI, AIA Ingénierie, Bouygues Immobilier, France Assureurs, Groupe Qualiconsult, SIMONIN Wood Solutions, SNIP, VID FIREKILL, GROUPE WOOD&CO) : Fabienne Robert, directrice adjointe du centre d'essai au feu du CSTB\n🔸BOISZIF : Claire Harmand, prescriptrice bois construction chez FIBOIS SUD\n🔸 MEGA-FEU (Fondation MAIF, Université de Poitiers, Institut Pprime, Efectis, SCOP Bois et Paille Charpente) : Franck Richard, enseignant-chercheur et maître de conférences à l'Université de Poitiers\n\nInscription gratuite et programme complet sur : https://lnkd.in/etbV6esW",
+     "entete": "Groupe Cif reposted this",
+     "auteur": "Atlanbois",
+     "reprise": null,
+     "date": "2 sem.",
+     "kind": [
+      "imageComponent"
+     ],
+     "images": [
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4E22AQF6FFnawsCEXA/feedshare-image-high-res/B4EaItE8m9HQAQ-/0/1796052601707?e=1799280000&v=beta&t=idcycNhY1ivyLxw7TsHPjZqI2qifBp9PvHulT2_M304",
+       "w": 2048,
+       "h": 1299
+      }
+     ],
+     "doc_pages": [],
+     "video": null
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "nom": "CIFP promotion immobilière",
+   "url": "https://www.linkedin.com/company/cifp-promotion-immobiliere/",
+   "statut": "suivie",
+   "company_id": "35684365",
+   "nom_linkedin": "CIVINOVA Promotion Immobilière, marque de CIFP",
+   "n_trouves": 9,
+   "dernier_ts": 1797501653211,
+   "dernier_post": "9 h",
+   "actif": "OUI",
+   "n_7j": 6,
+   "posts": [
+    {
+     "urn": "urn:li:activity:7539268374070022144",
+     "ts": 1797501653211,
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7539268374070022144",
+     "texte": "Hameau Côté Sud, notre futur programme de La Seyne-sur-Mer (8 maisons du T3 au T4, 3 appartements du T2 au T4) poursuit sa préparation.\nUn projet qui reflète la confiance que nous accordent nos partenaires dans le Var, fidèle à notre devise : « Votre confiance, notre fondation ».\nLes informations commerciales seront communiquées prochainement.\n\n📞 Votre contact : Ronald BORDELAIS — 04 90 16 52 75\n✉️ r.bordelais@civinova.fr\n🌐 www.civinova.fr\n\nCIVINOVA, marque de CIFP · Perspective non contractuelle.\n\n#CIVINOVA #CIFP #HameauCoteSud",
+     "entete": "",
+     "auteur": "CIVINOVA Promotion Immobilière, marque de CIFP",
+     "reprise": null,
+     "date": "9 h",
+     "kind": [
+      "imageComponent"
+     ],
+     "images": [
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4E22AQHuLNKXsg44mg/feedshare-shrink_1280/B4EaJlYI6WIQAI-/0/1796997156768?e=1799280000&v=beta&t=bpr4NhKlmVi2C7H4xaJtGRDPCi3Le_Y8CWhu4iHVTsE",
+       "w": 1200,
+       "h": 1200
+      }
+     ],
+     "doc_pages": [],
+     "video": null
+    },
+    {
+     "urn": "urn:li:activity:7538905788556177408",
+     "ts": 1797415206088,
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538905788556177408",
+     "texte": "Sur Villa Sunset et Fort Gabriel, à Six-Fours-les-Plages, les frais de notaire sont offerts.\nEn complément de la remise de 5 000 € par pièce principale (jusqu'à 25 000 €), Civinova (marque de CIFP) prend en charge l'intégralité des frais d'acte notarié — un avantage qui représente plusieurs milliers d'euros pour l'acquéreur.\nRéservé aux trois premiers réservataires de chaque résidence, à considérer jusqu'au 31 janvier 2027.\n \nNotre équipe commerciale reste à votre disposition pour toute information.\nRenseignements & visites :\nRonald Bordelais — 04 90 16 52 75 — r.bordelais@civinova.fr\nwww.civinova.fr\n \n#immobilierneuf #Var #SixFoursLesPlages #investissement #Civinova #CIFP\n \n— Mentions légales —\nOffre valable jusqu'au 31 janvier 2027 inclus, réservée aux trois premiers réservataires de chacune des résidences Villa Sunset et Fort Gabriel, soit six bénéficiaires au maximum, dans la limite des logements disponibles. Remise de 5 000 € TTC par pièce principale (séjour et chambres), soit 15 000 € pour un T3, 20 000 € pour un T4 et 25 000 € pour un T5, déduite du prix de vente TTC. Frais d'acte notarié pris en charge par le vendeur, hors frais liés au financement et aux garanties bancaires. Livraison prévisionnelle au 4e trimestre 2027. Visuels non contractuels. Vue mer selon les logements.\nLes informations sur les risques auxquels ces biens sont exposés sont disponibles sur le site Géorisques : www.georisques.gouv.fr",
+     "entete": "",
+     "auteur": "CIVINOVA Promotion Immobilière, marque de CIFP",
+     "reprise": null,
+     "date": "1 j",
+     "kind": [
+      "documentComponent"
+     ],
+     "images": [],
+     "doc_pages": [
+      "https://media.licdn.com/dms/image/v2/D4E1FAQEEMRmk-9UddA/feedshare-document-cover-images_1920/B4EaH4mievGoBQ-/0/1795172216118?e=1798142400&v=beta&t=Y_4Q0_K3uOVhKh6F5keOh4pFkouf4YjuCoiTIbWZCRs",
+      "https://media.licdn.com/dms/image/v2/D4E1FAQEEMRmk-9UddA/feedshare-document-cover-images_1920/B4EaH4mievGoBQ-/1/1795172216118?e=1798142400&v=beta&t=AW4V8gD1mSOQIydpYTdDY2hQGVnwmP_aOtJ6pEcDlbY"
+     ],
+     "video": null
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "nom": "CIFV",
+   "url": "https://www.linkedin.com/company/compagnie-immobilière-cifv/",
+   "statut": "suivie",
+   "company_id": "76532676",
+   "nom_linkedin": "Compagnie Immobilière CIFV",
+   "n_trouves": 9,
+   "dernier_ts": 1796727386323,
+   "dernier_post": "1 sem.",
+   "actif": "NON",
+   "n_7j": 0,
+   "posts": []
+  },
+  {
+   "id": 9,
+   "nom": "Forézienne de Promotion",
+   "url": "https://www.linkedin.com/company/forezienne-de-promotion/",
+   "statut": "suivie",
+   "company_id": "25661473",
+   "nom_linkedin": "FOREZIENNE DE PROMOTION",
+   "n_trouves": 9,
+   "dernier_ts": 1796727636204,
+   "dernier_post": "1 sem.",
+   "actif": "NON",
+   "n_7j": 0,
+   "posts": []
+  },
+  {
+   "id": 10,
+   "nom": "JBM Maisons Individuelles",
+   "url": "https://www.linkedin.com/company/maisons-jbm/",
+   "statut": "suivie",
+   "company_id": "28993607",
+   "nom_linkedin": "MAISONS JBM",
+   "n_trouves": 9,
+   "dernier_ts": 1796727690893,
+   "dernier_post": "1 sem.",
+   "actif": "NON",
+   "n_7j": 0,
+   "posts": []
+  },
+  {
+   "id": 12,
+   "nom": "IDF Forez Velay",
+   "url": "https://www.linkedin.com/company/immo-de-france-cifv/",
+   "statut": "suivie",
+   "company_id": "76566414",
+   "nom_linkedin": "IMMO de France - CIFV",
+   "n_trouves": 9,
+   "dernier_ts": 1796727591120,
+   "dernier_post": "1 sem.",
+   "actif": "NON",
+   "n_7j": 0,
+   "posts": []
+  },
+  {
+   "id": 13,
+   "nom": "Bâtir et Loger",
+   "url": "https://www.linkedin.com/company/batir-et-loger/",
+   "statut": "suivie",
+   "company_id": "26908271",
+   "nom_linkedin": "BATIR ET LOGER",
+   "n_trouves": 9,
+   "dernier_ts": 1796727657249,
+   "dernier_post": "1 sem.",
+   "actif": "NON",
+   "n_7j": 0,
+   "posts": []
+  },
+  {
+   "id": 14,
+   "nom": "Procivis Nouvelle Aquitaine",
+   "url": "https://www.linkedin.com/company/procivis-nouvelle-aquitaine/",
+   "statut": "suivie",
+   "company_id": "18912234",
+   "nom_linkedin": "Procivis Nouvelle Aquitaine",
+   "n_trouves": 9,
+   "dernier_ts": 1797346235927,
+   "dernier_post": "2 j",
+   "actif": "OUI",
+   "n_7j": 1,
+   "posts": [
+    {
+     "urn": "urn:li:activity:7538616506734194692",
+     "ts": 1797346235927,
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538616506734194692",
+     "texte": "Le nouveau statut du bailleur privé parviendra-t-il à relancer l’investissement locatif en France ?\n\nDix mois après le lancement du dispositif Jeanbrun, Sud Ouest dresse un premier bilan et donne la parole à Jean-François Moser, directeur général délégué de PROCIVIS Nouvelle-Aquitaine.\n\nDestiné à encourager les particuliers à investir dans l’immobilier locatif, le dispositif #Jeanbrun repose sur un mécanisme d’amortissement permettant de déduire une partie du prix d’acquisition d’un logement des revenus fonciers imposables, sous certaines conditions.\n\nAvec 400 à 500 réservations mensuelles, contre 4 000 à 5 000 espérées selon la FPI FRANCE - Fédération des Promoteurs Immobiliers de France, les premiers résultats restent très en deçà des attentes.\n\nUn constat que partage Jean-François Moser. Si notre coopérative immobilière prévoit de livrer 700 logements neufs en Nouvelle-Aquitaine en 2026, elle ne compte à ce jour aucun acquéreur sous le régime Jeanbrun.\n\nUne situation qui s’inscrit dans un recul plus profond de l’investissement locatif privé.\n\n« Depuis quatre ans, les clients investisseurs ont été progressivement sortis du marché du logement neuf », souligne Jean-François Moser.\n\nPour lui, la suppression des dispositifs d’incitation fiscale a rompu le lien entre l’épargne des ménages et la construction de logements.\n\nSi le dispositif Jeanbrun constitue à ses yeux un signal positif envoyé par le gouvernement surtout dans le contexte budgétaire actuel, il demeure trop complexe, trop encadré et insuffisamment rentable pour renouer avec les investisseurs particuliers et entraîner une reprise vigoureuse de construction de logements neufs dont notre pays a besoin.\n\nRetrouvez l’analyse de Jean-François Moser dans l’article de Céline Lanusse, « Jeanbrun : le statut du bailleur privé à l’épreuve du marché », paru dans Sud Ouest le 15 décembre 2026.\n\n#bailleurprivé #Jeanbrun #procivis",
+     "entete": "",
+     "auteur": "Procivis Nouvelle Aquitaine",
+     "reprise": null,
+     "date": "2 j",
+     "kind": [
+      "imageComponent"
+     ],
+     "images": [
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4E22AQGnCPMkkRcc0Q/feedshare-image-high-res/B4EaJ6Lw40JQAc-/0/1797346234474?e=1799280000&v=beta&t=8idvjZCI471XfzAd9wc38EzOolcavXuxK1_TmHzRGig",
+       "w": 1734,
+       "h": 564
+      }
+     ],
+     "doc_pages": [],
+     "video": null
+    },
+    {
+     "urn": "urn:li:activity:7531310499754442752",
+     "ts": 1795604348124,
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7531310499754442752",
+     "texte": "Où aller ce soir quand on est en danger chez soi ?\n\nEn ce 25 novembre, Journée internationale pour l’élimination de la violence à l’égard des femmes, la Fondation d’entreprise Procivis Nouvelle Aquitaine met à l’honneur trois associations qu’elle accompagne. Leurs actions se rejoignent autour d’une même préoccupation : permettre aux femmes de se mettre en sécurité et de retrouver un logement où elles pourront envisager la suite, à leur rythme.\n\nEn Haute Gironde, Le Palais des Louves a rénové, avec les Compagnons Bâtisseurs, un appartement mis à disposition par une commune pour accueillir des femmes victimes de violences, seules ou avec leurs enfants. Notre Fondation a soutenu cette rénovation en 2024. Au-delà de la mise à l’abri, l’équipe assure des visites régulières et prépare avec chaque femme son accès à un logement durable.\n\nAu Bouscat, LA MAISON DE MARTHE ET MARIE réunit sous un même toit des femmes enceintes en situation de précarité et de jeunes volontaires. Nous avons contribué à la réhabilitation de cette maison de onze places. Les futures mères y trouvent une présence au quotidien pendant leur grossesse. Après la naissance, des studios leur permettent de préparer leur installation dans leur propre logement.\n\nAvec sa pièce « COUPABLE(S) »,  Mots et Maux de femmes invitera le public à prendre place parmi les jurés d’un procès fictif pour violences conjugales. Nous avons financé l’écriture de cette pièce. Une partie des recettes des représentations en Nouvelle-Aquitaine sera reversée au Palais des Louves et à La Maison de Marthe et Marie pour soutenir leur travail d’hébergement et d’accompagnement.\n\nMerci aux équipes et aux bénévoles de ces trois associations. Leur engagement se poursuit bien après la première nuit à l’abri.\n\n#25Novembre #ViolencesFaitesAuxFemmes #LogementSolidaire",
+     "entete": "Procivis Nouvelle Aquitaine reposted this",
+     "auteur": "Fondation d'Entreprise Procivis en Nouvelle Aquitaine",
+     "reprise": null,
+     "date": "3 sem.",
+     "kind": [
+      "linkedInVideoComponent"
+     ],
+     "images": [
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4E05AQEtK-1cwmc0AA/videocover-high/B4EaISWybtI0Bc-/0/1795604295375?e=1798142400&v=beta&t=eyF-gOlxQXGlmE9BDlM3TlO7vpWmqiiWdAR1c-lIvPI",
+       "w": 720,
+       "h": 900
+      }
+     ],
+     "doc_pages": [],
+     "video": {
+      "url": "https://dms.licdn.com/playlist/vid/v2/D4E05AQEtK-1cwmc0AA/mp4-720p-30fp-crf28/B4EaISWybtI0CM-/0/1795604297128?e=1798142400&v=beta&t=ws1iyxCW5_-3sft-bhRBtDo1_-SEoRvVHKRHOa9sOe8",
+      "w": 720,
+      "h": 900,
+      "duree_ms": 64800
+     }
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "nom": "OFS PNA",
+   "url": "https://www.linkedin.com/company/ofs-procivis-en-nouvelle-aquitaine/",
+   "statut": "suivie",
+   "company_id": "85398757",
+   "nom_linkedin": "OFS Procivis en Nouvelle Aquitaine",
+   "n_trouves": 9,
+   "dernier_ts": 1797519438844,
+   "dernier_post": "4 h",
+   "actif": "OUI",
+   "n_7j": 5,
+   "posts": [
+    {
+     "urn": "urn:li:activity:7539342972421718016",
+     "ts": 1797519438844,
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7539342972421718016",
+     "texte": "À Saint-Jean-de-Marsacq, la réalisation de notre programme en Bail Réel Solidaire (BRS) s’est appuyée sur un dialogue étroit et une relation de confiance entre L’Abri Familial et les élus locaux.\n\nRéunion publique, accompagnement dans la communication, participation des élus aux commissions d’attribution : cette démarche collaborative a permis de construire un projet en accord avec les attentes de la commune.\nMais au-delà des logements, ce sont surtout de nouvelles opportunités qui s’offrent aux couples et aux familles pour lesquels l’achat immobilier semblait difficilement accessible.\n\nLe BRS leur permet de devenir propriétaires de leur logement à un prix maîtrisé et de franchir une première étape dans leur parcours résidentiel.\nDans ce deuxième volet de notre interview, Mickael Wallyn, Maire de Saint-Jean-de-Marsacq partage son retour d’expérience sur sa collaboration avec L’Abri Familial et sa conviction quant à l’intérêt du BRS pour les futurs propriétaires.\n\nMerci à l’équipe municipale pour sa confiance et son engagement à nos côtés.\n\nEnsemble, continuons à rendre l’accession à la propriété accessible au plus grand nombre.\n\n📞 05 56 01 64 96\n📩 commercial@abri-familial.fr",
+     "entete": "OFS Procivis en Nouvelle Aquitaine reposted this",
+     "auteur": "L'Abri Familial - Acteur de PROCIVIS Nouvelle Aquitaine",
+     "reprise": null,
+     "date": "4 h",
+     "kind": [
+      "linkedInVideoComponent"
+     ],
+     "images": [
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4E05AQGi-rQtvJWuzQ/videocover-high/B4EaJ_Pg9SHgBQ-/0/1797431114802?e=1798142400&v=beta&t=Y2W_K-lkflt2satHM7s2Au3hUJL31L8JrHk1jjGmPB8",
+       "w": 720,
+       "h": 1280
+      }
+     ],
+     "doc_pages": [],
+     "video": {
+      "url": "https://dms.licdn.com/playlist/vid/v2/D4E05AQGi-rQtvJWuzQ/mp4-720p-30fp-crf28/B4EaJ_Pg9SHgCA-/0/1797431130155?e=1798142400&v=beta&t=oti8h6OHR2yHECtWQv2hkQQWmfPP_bdHWilbfrQzRY4",
+      "w": 720,
+      "h": 1280,
+      "duree_ms": 88833
+     }
+    },
+    {
+     "urn": "urn:li:activity:7539048135210209280",
+     "ts": 1797449144175,
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7539048135210209280",
+     "texte": "Face à la hausse des prix de l’immobilier et à la raréfaction des logements disponibles à la location, les collectivités doivent trouver de nouvelles solutions pour permettre aux familles de s’installer sur leur territoire.\n\nÀ Saint-Jean-de-Marsacq, l’équipe municipale a choisi d’expérimenter le Bail Réel Solidaire (BRS) aux côtés de L’Abri Familial.\n\nDe cette démarche sont nées cinq maisons 4 pièces avec jardin privatif, à proximité du cœur de bourg et des commerces. Un programme à taille humaine, pensé pour s’intégrer harmonieusement dans son environnement et préserver l’identité rurale de la commune.\n\nAujourd’hui, ces logements sont livrés et de nouveaux propriétaires concrétisent leur projet de vie.\n\nDans ce premier volet de notre interview, Mickael Wallyn, Maire de Saint-Jean-de-Marsacq revient sur les enjeux de sa commune, sa découverte du BRS et les raisons qui ont motivé ce choix.\n\nChez L’Abri Familial, nous avons à cœur de développer des projets immobiliers qui répondent aux besoins des habitants autant qu’aux ambitions des collectivités.\n\n📞 05 56 01 64 96\n📩 commercial@abri-familial.fr",
+     "entete": "OFS Procivis en Nouvelle Aquitaine reposted this",
+     "auteur": "L'Abri Familial - Acteur de PROCIVIS Nouvelle Aquitaine",
+     "reprise": null,
+     "date": "24 h",
+     "kind": [
+      "linkedInVideoComponent"
+     ],
+     "images": [
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4E05AQFy7FxATYpkPA/videocover-high/B4EaJ_ORB1I0BM-/0/1797430791927?e=1798142400&v=beta&t=QqR8Q0j2bSZxgWnvorGJo3PB-HZ7QtTOYq1R1cDU9Kg",
+       "w": 720,
+       "h": 1280
+      }
+     ],
+     "doc_pages": [],
+     "video": {
+      "url": "https://dms.licdn.com/playlist/vid/v2/D4E05AQFy7FxATYpkPA/mp4-720p-30fp-crf28/B4EaJ_ORB1I0B8-/0/1797430805820?e=1798142400&v=beta&t=eVKT-WQzKv4fne7HxyLi3GToPwxHXztVfFqbUM3wCQ8",
+      "w": 720,
+      "h": 1280,
+      "duree_ms": 115300
+     }
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "nom": "L'abri familial",
+   "url": "https://www.linkedin.com/company/l-abri-familial/",
+   "statut": "suivie",
+   "company_id": "19114253",
+   "nom_linkedin": "L'Abri Familial - Acteur de PROCIVIS Nouvelle Aquitaine",
+   "n_trouves": 9,
+   "dernier_ts": 1797498085410,
+   "dernier_post": "10 h",
+   "actif": "OUI",
+   "n_7j": 5,
+   "posts": [
+    {
+     "urn": "urn:li:activity:7539253409627951104",
+     "ts": 1797498085410,
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7539253409627951104",
+     "texte": "À Saint-Jean-de-Marsacq, la réalisation de notre programme en Bail Réel Solidaire (BRS) s’est appuyée sur un dialogue étroit et une relation de confiance entre L’Abri Familial et les élus locaux.\n\nRéunion publique, accompagnement dans la communication, participation des élus aux commissions d’attribution : cette démarche collaborative a permis de construire un projet en accord avec les attentes de la commune.\nMais au-delà des logements, ce sont surtout de nouvelles opportunités qui s’offrent aux couples et aux familles pour lesquels l’achat immobilier semblait difficilement accessible.\n\nLe BRS leur permet de devenir propriétaires de leur logement à un prix maîtrisé et de franchir une première étape dans leur parcours résidentiel.\nDans ce deuxième volet de notre interview, Mickael Wallyn, Maire de Saint-Jean-de-Marsacq partage son retour d’expérience sur sa collaboration avec L’Abri Familial et sa conviction quant à l’intérêt du BRS pour les futurs propriétaires.\n\nMerci à l’équipe municipale pour sa confiance et son engagement à nos côtés.\n\nEnsemble, continuons à rendre l’accession à la propriété accessible au plus grand nombre.\n\n📞 05 56 01 64 96\n📩 commercial@abri-familial.fr",
+     "entete": "",
+     "auteur": "L'Abri Familial - Acteur de PROCIVIS Nouvelle Aquitaine",
+     "reprise": null,
+     "date": "10 h",
+     "kind": [
+      "linkedInVideoComponent"
+     ],
+     "images": [
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4E05AQGi-rQtvJWuzQ/videocover-high/B4EaJ_Pg9SHgBQ-/0/1797431114802?e=1798142400&v=beta&t=Y2W_K-lkflt2satHM7s2Au3hUJL31L8JrHk1jjGmPB8",
+       "w": 720,
+       "h": 1280
+      }
+     ],
+     "doc_pages": [],
+     "video": {
+      "url": "https://dms.licdn.com/playlist/vid/v2/D4E05AQGi-rQtvJWuzQ/mp4-720p-30fp-crf28/B4EaJ_Pg9SHgCA-/0/1797431130155?e=1798142400&v=beta&t=oti8h6OHR2yHECtWQv2hkQQWmfPP_bdHWilbfrQzRY4",
+      "w": 720,
+      "h": 1280,
+      "duree_ms": 88833
+     }
+    },
+    {
+     "urn": "urn:li:activity:7538971256612888578",
+     "ts": 1797430814889,
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538971256612888578",
+     "texte": "Face à la hausse des prix de l’immobilier et à la raréfaction des logements disponibles à la location, les collectivités doivent trouver de nouvelles solutions pour permettre aux familles de s’installer sur leur territoire.\n\nÀ Saint-Jean-de-Marsacq, l’équipe municipale a choisi d’expérimenter le Bail Réel Solidaire (BRS) aux côtés de L’Abri Familial.\n\nDe cette démarche sont nées cinq maisons 4 pièces avec jardin privatif, à proximité du cœur de bourg et des commerces. Un programme à taille humaine, pensé pour s’intégrer harmonieusement dans son environnement et préserver l’identité rurale de la commune.\n\nAujourd’hui, ces logements sont livrés et de nouveaux propriétaires concrétisent leur projet de vie.\n\nDans ce premier volet de notre interview, Mickael Wallyn, Maire de Saint-Jean-de-Marsacq revient sur les enjeux de sa commune, sa découverte du BRS et les raisons qui ont motivé ce choix.\n\nChez L’Abri Familial, nous avons à cœur de développer des projets immobiliers qui répondent aux besoins des habitants autant qu’aux ambitions des collectivités.\n\n📞 05 56 01 64 96\n📩 commercial@abri-familial.fr",
+     "entete": "",
+     "auteur": "L'Abri Familial - Acteur de PROCIVIS Nouvelle Aquitaine",
+     "reprise": null,
+     "date": "1 j",
+     "kind": [
+      "linkedInVideoComponent"
+     ],
+     "images": [
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4E05AQFy7FxATYpkPA/videocover-high/B4EaJ_ORB1I0BM-/0/1797430791927?e=1798142400&v=beta&t=QqR8Q0j2bSZxgWnvorGJo3PB-HZ7QtTOYq1R1cDU9Kg",
+       "w": 720,
+       "h": 1280
+      }
+     ],
+     "doc_pages": [],
+     "video": {
+      "url": "https://dms.licdn.com/playlist/vid/v2/D4E05AQFy7FxATYpkPA/mp4-720p-30fp-crf28/B4EaJ_ORB1I0B8-/0/1797430805820?e=1798142400&v=beta&t=eVKT-WQzKv4fne7HxyLi3GToPwxHXztVfFqbUM3wCQ8",
+      "w": 720,
+      "h": 1280,
+      "duree_ms": 115300
+     }
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "nom": "Construction horizontale",
+   "url": "https://www.linkedin.com/company/constructionhorizontale/",
+   "statut": "suivie",
+   "company_id": "70887581",
+   "nom_linkedin": "CONSTRUCTION HORIZONTALE - Acteur de PROCIVIS Nouvelle Aquitaine",
+   "n_trouves": 9,
+   "dernier_ts": 1797012668690,
+   "dernier_post": "6 j",
+   "actif": "OUI",
+   "n_7j": 1,
+   "posts": [
+    {
+     "urn": "urn:li:activity:7537217424337727488",
+     "ts": 1797012668690,
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7537217424337727488",
+     "texte": "Votre future maison au Pian-sur-Garonne à 163 000 €\n\nDevenez propriétaire dans un environnement calme et verdoyant, avec une jolie vue sur les coteaux. Au sein d'un lotissement récent, Construction Horizontale vous propose un projet de construction d'une maison de 90 m² sur un beau terrain de 779 m².\n\nDécouvrez les atouts de votre future maison :\n- 3 chambres confortables\n- Un séjour spacieux et lumineux\n- Une cuisine ouverte aménagée et offerte\n- Une salle d'eau et un WC séparé\n- Un généreux jardin pour profiter des beaux jours\n\nUn cadre de vie privilégié pour concrétiser votre projet immobilier, que ce soit pour votre résidence principale ou secondaire.\n\n💰 Prix du projet maison + terrain : 163 000 €\nN'attendez plus pour donner vie à votre projet de construction !\n\n📞 L’Agence de Langon au 05 19 99 34 33 pour en savoir plus.\nhttps://lnkd.in/ePXtd7Sn\n\nConstruction Horizontale, l'accessible de qualité.",
+     "entete": "",
+     "auteur": "CONSTRUCTION HORIZONTALE - Acteur de PROCIVIS Nouvelle Aquitaine",
+     "reprise": null,
+     "date": "6 j",
+     "kind": [
+      "documentComponent"
+     ],
+     "images": [],
+     "doc_pages": [
+      "https://media.licdn.com/dms/image/v2/D4E1FAQGM3ye5107vGg/feedshare-document-cover-images_1920/B4EaJmTPNgI0BY-/0/1797012650111?e=1798142400&v=beta&t=EyzTuhOvNF2Dftcuk0Kk7Pwb97mcBrI1R8aSMHHZ_rU",
+      "https://media.licdn.com/dms/image/v2/D4E1FAQGM3ye5107vGg/feedshare-document-cover-images_1920/B4EaJmTPNgI0BY-/1/1797012650111?e=1798142400&v=beta&t=Ua3wo6vkIdHdpAMVncsqhPygBBfbhfqyAbbATONxheQ",
+      "https://media.licdn.com/dms/image/v2/D4E1FAQGM3ye5107vGg/feedshare-document-cover-images_1920/B4EaJmTPNgI0BY-/2/1797012650111?e=1798142400&v=beta&t=lZzSbbGhRIL4RCUI09CaWwGuV9hdMq3ODR32cqvO7fc"
+     ],
+     "video": null
+    },
+    {
+     "urn": "urn:li:activity:7532360174792036352",
+     "ts": 1795854610155,
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7532360174792036352",
+     "texte": "🏡 5 bonnes raisons de choisir notre modèle PITAYA !\n\nAvec son architecture contemporaine en L et ses 100 m², PITAYA allie modernité, fonctionnalité et confort. Une maison pensée pour répondre aux besoins de toute la famille !\n\nUne maison moderne, fonctionnelle et agréable à vivre : c'est aussi ça, l'accessible de qualité !\n\n👉 Découvrez le modèle PITAYA : https://lnkd.in/ey_WJ-9N",
+     "entete": "",
+     "auteur": "CONSTRUCTION HORIZONTALE - Acteur de PROCIVIS Nouvelle Aquitaine",
+     "reprise": null,
+     "date": "3 sem.",
+     "kind": [
+      "documentComponent"
+     ],
+     "images": [],
+     "doc_pages": [
+      "https://media.licdn.com/dms/image/v2/D4E1FAQE_ur_FGNhz2w/feedshare-document-cover-images_1920/B4EaINZHPAJgBQ-/0/1795521018180?e=1798142400&v=beta&t=Xw2MwmGUup3lJmlD3h4QGgH7sGFJgO75n1pMcT5ZIDM",
+      "https://media.licdn.com/dms/image/v2/D4E1FAQE_ur_FGNhz2w/feedshare-document-cover-images_1920/B4EaINZHPAJgBQ-/1/1795521018180?e=1798142400&v=beta&t=fQ6wn5YNDlF8hv9VddgXMbx2smHpXC4rZaa9EOeAXjk",
+      "https://media.licdn.com/dms/image/v2/D4E1FAQE_ur_FGNhz2w/feedshare-document-cover-images_1920/B4EaINZHPAJgBQ-/2/1795521018180?e=1798142400&v=beta&t=VFCKGinzl-es7wr-tx8-MbjUzkrmjm2PbJQf9Nn4wUs"
+     ],
+     "video": null
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "nom": "IGC",
+   "url": "https://www.linkedin.com/company/igc-construction/",
+   "statut": "suivie",
+   "company_id": "10461974",
+   "nom_linkedin": "IGC CONSTRUCTION - Acteur de PROCIVIS Nouvelle Aquitaine",
+   "n_trouves": 9,
+   "dernier_ts": 1797345448871,
+   "dernier_post": "2 j",
+   "actif": "OUI",
+   "n_7j": 2,
+   "posts": [
+    {
+     "urn": "urn:li:activity:7538613205581942784",
+     "ts": 1797345448871,
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538613205581942784",
+     "texte": "La confiance de nos clients : la plus belle reconnaissance de notre savoir-faire.\n\nNous remercions Olivier V. pour son témoignage et la confiance accordée à notre agence IGC de Dax.\n\nConstruire une maison, c'est avant tout concrétiser un projet de vie. Chez IGC, nous accordons une attention particulière à l'écoute, à la compréhension des attentes de nos clients et à la qualité de notre accompagnement.\n\nChaque projet est unique et mérite des réponses personnalisées, dans le respect des aspirations et des impératifs de chacun.\n\nFélicitations à Jérôme Lassabe et Caroline Saint-Paul, ainsi qu'à toute notre équipe de Dax, pour leur professionnalisme et leur engagement auprès de nos clients.\n\nVotre satisfaction donne tout son sens à notre métier.\n\nIGC Construction\nBâtir au cœur de votre région.\n\n📞 Téléphone : 05 57 97 97 60",
+     "entete": "",
+     "auteur": "IGC CONSTRUCTION - Acteur de PROCIVIS Nouvelle Aquitaine",
+     "reprise": null,
+     "date": "2 j",
+     "kind": [
+      "documentComponent"
+     ],
+     "images": [],
+     "doc_pages": [
+      "https://media.licdn.com/dms/image/v2/D4E1FAQG--ywoN7KvLA/feedshare-document-cover-images_1920/B4EaJ6IttFLABQ-/0/1797345435670?e=1798142400&v=beta&t=KsppgfVqAaDnChDkJoKRd4LnidwLChZC04A7zeQ1wFs",
+      "https://media.licdn.com/dms/image/v2/D4E1FAQG--ywoN7KvLA/feedshare-document-cover-images_1920/B4EaJ6IttFLABQ-/1/1797345435670?e=1798142400&v=beta&t=6Ceofwx4K493k-TwnjtATCL1Bfaqdt_QHgHR9V5nizk"
+     ],
+     "video": null
+    },
+    {
+     "urn": "urn:li:activity:7537168144927375360",
+     "ts": 1797000919563,
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7537168144927375360",
+     "texte": "Plusieurs années après les travaux, comment vit-on dans une maison surélevée ?\n\nLa réussite d'un projet de rénovation s'apprécie aussi au fil des années, lorsque les habitants se sont pleinement approprié leurs nouveaux espaces.\nNos équipes IGC Rénov' sont retournées à la rencontre de deux familles que nous avions accompagnées dans leurs projets de surélévation.\n\nQuelques années auparavant, elles avaient fait le choix de transformer leur maison plutôt que de la quitter. Créer de nouvelles pièces, repenser les volumes, adapter leur lieu de vie à l'évolution de leurs besoins, tout en préservant leur attachement à leur maison et à son environnement.\n\nCes visites sont l'occasion de porter un autre regard sur nos réalisations, au-delà de leur dimension architecturale et technique : celui des usages, du confort et de la vie quotidienne.\n\nLa surélévation constitue une solution particulièrement intéressante pour gagner en surface habitable sans augmenter l'emprise au sol, sous réserve de la faisabilité technique et des règles d'urbanisme.\n\nElle offre surtout la possibilité de faire évoluer son habitat au rythme de sa vie, sans renoncer au cadre de vie auquel on est attaché.\n\nChez IGC Rénov', nous concevons chaque projet de transformation avec cette vision à long terme : créer des espaces durables, harmonieux et adaptés aux besoins de leurs occupants.\n\nLa réussite d'une rénovation ne se mesure pas uniquement à la réception des travaux, mais aussi au plaisir d'habiter sa maison, des années plus tard.\n\nIGC Construction\nBâtir au cœur de votre région.\n\n📞 Téléphone : 05 57 97 97 60",
+     "entete": "",
+     "auteur": "IGC CONSTRUCTION - Acteur de PROCIVIS Nouvelle Aquitaine",
+     "reprise": null,
+     "date": "6 j",
+     "kind": [
+      "linkedInVideoComponent"
+     ],
+     "images": [
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4E05AQECEoypVFsmxA/videocover-high/B4EaJlmcjeG0BQ-/0/1797000909499?e=1798142400&v=beta&t=wmDpe1PFm70EtDNrlOf_FpHrA3_tk69LS7xllxykFMs",
+       "w": 720,
+       "h": 1280
+      }
+     ],
+     "doc_pages": [],
+     "video": {
+      "url": "https://dms.licdn.com/playlist/vid/v2/D4E05AQECEoypVFsmxA/mp4-720p-30fp-crf28/B4EaJlmcjeG0CA-/0/1797000911751?e=1798142400&v=beta&t=YXow4n0Sl3R4kIXswpirwidJlLs6FlLUB69-E8UzYSo",
+      "w": 720,
+      "h": 1280,
+      "duree_ms": 25233
+     }
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "nom": "SOVI",
+   "url": "https://www.linkedin.com/company/sudouestvillages-sovi/",
+   "statut": "suivie",
+   "company_id": "11246200",
+   "nom_linkedin": "SOVI - Acteur de PROCIVIS Nouvelle Aquitaine",
+   "n_trouves": 9,
+   "dernier_ts": 1797521072767,
+   "dernier_post": "4 h",
+   "actif": "OUI",
+   "n_7j": 3,
+   "posts": [
+    {
+     "urn": "urn:li:activity:7539349825591353344",
+     "ts": 1797521072767,
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7539349825591353344",
+     "texte": "Prendre le temps d'aller chercher son pain à pied, faire ses courses chez les commerçants du quartier, retrouver des amis autour d'un café ou terminer sa journée par une promenade au bord de l'eau…\n\nÀ Andernos-les-Bains, ces petits plaisirs font partie du quotidien.\n\nSituée dans le quartier du Mauret, la résidence Amalda bénéficie d'un emplacement privilégié pour conjuguer douceur de vivre, confort et sérénité.\n\n- Des commerces de proximité pour faciliter votre quotidien.\n - Une offre de soins diversifiée à proximité : cabinets médicaux, médecins généralistes et spécialistes, pharmacies, kinésithérapeutes, centre médico légal et laboratoire d'analyses.\n - La plage du Mauret accessible à pied en quelques minutes.\n - Des pistes cyclables pour se déplacer au gré de ses envies.\n - Un centre-ville animé et convivial tout au long de l'année.\n\nAvec seulement 12 appartements neufs du T2 au T4, Amalda vous offre un cadre de vie intimiste et confortable, idéal pour aborder une nouvelle étape de votre vie en toute sérénité.\n\nMoins de contraintes, plus de liberté et davantage de temps pour profiter de la vie.\n\nSOVI, aménageur promoteur depuis 1975.\n📞 05 57 54 11 54",
+     "entete": "",
+     "auteur": "SOVI - Acteur de PROCIVIS Nouvelle Aquitaine",
+     "reprise": null,
+     "date": "4 h",
+     "kind": [
+      "imageComponent"
+     ],
+     "images": [
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D5622AQGjleykFe-WoQ/feedshare-shrink_1280/B56aKEmtvsIQAM-/0/1797521071327?e=1799280000&v=beta&t=9P92hwsrG67JBEz94wejPAdEMLQ1EvxDbGi5OI9taSU",
+       "w": 1080,
+       "h": 1350
+      }
+     ],
+     "doc_pages": [],
+     "video": null
+    },
+    {
+     "urn": "urn:li:activity:7538610522733232128",
+     "ts": 1797344809230,
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538610522733232128",
+     "texte": "5 bonnes raisons de poser ses valises à Tosse !\nAu cœur du Sud des Landes, Tosse conjugue l'authenticité d'un village landais, la proximité de l'océan et le confort d'un quotidien où il fait bon vivre.\nC'est dans ce cadre privilégié que SOVI vous propose Le Clos 1872, une résidence intimiste de 20 appartements du T2 au T4, associant le charme d'un ancien presbytère du XIXe siècle au confort de l'immobilier neuf.\n\nLe démarrage des travaux est prévu au printemps 2027 !\n\nPour concrétiser votre projet immobilier, profitez des frais de notaire offerts sur les 4 prochains lots, jusqu’au 19 février 2027.\n\nVotre nouvelle vie dans les Landes commence à Tosse !\n\nSOVI, aménageur promoteur depuis 1975.\n📞 05 57 54 11 54",
+     "entete": "",
+     "auteur": "SOVI - Acteur de PROCIVIS Nouvelle Aquitaine",
+     "reprise": null,
+     "date": "2 j",
+     "kind": [
+      "documentComponent"
+     ],
+     "images": [],
+     "doc_pages": [
+      "https://media.licdn.com/dms/image/v2/D4E1FAQEpEKj1VZ6OMQ/feedshare-document-cover-images_1920/B4EaJ6GAB3LABY-/0/1797344724524?e=1798142400&v=beta&t=b90zAXF7fDEH1l5wZ86aCiyMqrh9PfD-yyMUfFM3AVk",
+      "https://media.licdn.com/dms/image/v2/D4E1FAQEpEKj1VZ6OMQ/feedshare-document-cover-images_1920/B4EaJ6GAB3LABY-/1/1797344724524?e=1798142400&v=beta&t=ZXvJY_ZexXxttp78oZfJFQyhUkdZLedNS8uDqFvKwfQ",
+      "https://media.licdn.com/dms/image/v2/D4E1FAQEpEKj1VZ6OMQ/feedshare-document-cover-images_1920/B4EaJ6GAB3LABY-/2/1797344724524?e=1798142400&v=beta&t=EpujMW5j8atVbGeDptCWdMl_PT15PRYm7DuBxh0Kwbo"
+     ],
+     "video": null
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "nom": "Maisons d'en France Sud Pyrénées",
+   "url": "https://www.linkedin.com/company/maisonsdenfrance-sudpyrenees/",
+   "statut": "suivie",
+   "company_id": "6364336",
+   "nom_linkedin": "Maisons d’en France Sud Pyrénées - Acteur de PROCIVIS Nouvelle Aquitaine",
+   "n_trouves": 9,
+   "dernier_ts": 1795594992851,
+   "dernier_post": "3 sem.",
+   "actif": "NON",
+   "n_7j": 0,
+   "posts": []
+  },
+  {
+   "id": 21,
+   "nom": "Maisons d'en France Sud Ouest",
+   "url": "https://www.linkedin.com/company/maisons-den-france-sud-ouest/",
+   "statut": "suivie",
+   "company_id": "109551866",
+   "nom_linkedin": "Maisons d'en France Sud Ouest - Acteur de Procivis Nouvelle Aquitaine",
+   "n_trouves": 9,
+   "dernier_ts": 1797495311966,
+   "dernier_post": "11 h",
+   "actif": "OUI",
+   "n_7j": 1,
+   "posts": [
+    {
+     "urn": "urn:li:activity:7539241776960696321",
+     "ts": 1797495311966,
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7539241776960696321",
+     "texte": "Le CSTB a publié un baromètre de la RE2020, à partir des données de l'observatoire national, sur la période 2022-2025. Et pour la maison individuelle, on retient trois enseignements.\n\nD'abord, l'énergie n'est plus le point de tension. 94 % des maisons du baromètre sont chauffées par pompe à chaleur, et leur impact carbone lié aux consommations d'énergie se situe, en médiane, 64 % sous le seuil à respecter.\n\nEnsuite, l'enjeu se déplace vers la construction elle-même. Le CSTB rappelle qu'une part importante de l'impact d'un bâtiment se joue dès la conception : mode constructif, matériaux de l'enveloppe, type de toiture, choix du système de chauffage. D'où l'intérêt d'engager l'étude environnementale le plus en amont possible du projet.\n\nEnfin, la précision des données compte. Pour les maisons, une part significative de l'impact calculé repose sur des données par défaut, volontairement majorantes. Utiliser des données spécifiques aux produits mis en œuvre permet d'estimer l'empreinte réelle au plus juste.\n\nChez Maisons d'en France Sud-Ouest, nous suivons ces évolutions de près. Nous le savons déjà… la qualité d'une maison se joue de plus en plus en amont, dès la conception et le choix des matériaux.\n\nEnvie d’en apprendre plus sur notre démarche ? Contactez notre équipe au 05 58 56 30 40 !\n\n#MaisonsdenFranceSudOuest #RE2020 #CSTB #MaisonIndividuelle #ConstructionNeuve",
+     "entete": "",
+     "auteur": "Maisons d'en France Sud Ouest - Acteur de Procivis Nouvelle Aquitaine",
+     "reprise": null,
+     "date": "11 h",
+     "kind": [
+      "imageComponent"
+     ],
+     "images": [
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4E22AQHmYqSi-4iYgQ/feedshare-image-high-res/B4EaJk6BUCIkAU-/0/1796989261372?e=1799280000&v=beta&t=9AZ-Kw8uilwv3F13D2e9BzBaYusFbMLb-HwYUyapy4c",
+       "w": 1080,
+       "h": 1350
+      }
+     ],
+     "doc_pages": [],
+     "video": null
+    },
+    {
+     "urn": "urn:li:activity:7536836714833825792",
+     "ts": 1796921900471,
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7536836714833825792",
+     "texte": "Jean-Philippe Boutonnier, directeur général de Maisons d'en France Sud-Ouest, est l'invité du dernier numéro de Construire & Rénover sa Maison, où il évoque nos dernières créations et innovation !\n\nMa Première Maisons d’en France : des maisons à partir de 66 m², de deux à quatre chambres, optimisées par notre bureau d'études pour rendre l'accession à la propriété plus accessible, sans rien sacrifier au confort.\n\nÉvolution : une gamme pensée pour les familles qui n'ont pas besoin d'une grande surface tout de suite. Une maison compacte, complétée par un garage que l'on peut aménager plus tard, sans grands travaux, au rythme de leurs projets.\n\nDeux façons de répondre à une même idée : construire ce dont on a besoin aujourd'hui.\n\nEt une dernière création à découvrir bientôt : Maisons d'en France Bois. Mais on n'en dira pas plus pour l’instant.\n\nÀ retrouver dans le magazine.\n\n#MaisonsdenFranceSudOuest #MaPremièreMaison #MaisonEvolutive #MaisonBois #ConstructionNeuve",
+     "entete": "",
+     "auteur": "Maisons d'en France Sud Ouest - Acteur de Procivis Nouvelle Aquitaine",
+     "reprise": null,
+     "date": "1 sem.",
+     "kind": [
+      "imageComponent"
+     ],
+     "images": [
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4E22AQEfNDNf3EJecQ/feedshare-image-high-res/B4EaJg5DZ.JsAU-/0/1796921899037?e=1799280000&v=beta&t=m7wzou_XotslNAlvu6LnzMnFYNix39t8_f_VmDbqYq4",
+       "w": 1080,
+       "h": 1350
+      }
+     ],
+     "doc_pages": [],
+     "video": null
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "nom": "IMMO de FRANCE AQUITAINE",
+   "url": "https://www.linkedin.com/company/immo-de-france-aquitaine/",
+   "statut": "suivie",
+   "company_id": "51321769",
+   "nom_linkedin": "IMMO DE FRANCE Aquitaine - Acteur de PROCIVIS Nouvelle Aquitaine",
+   "n_trouves": 9,
+   "dernier_ts": 1790279192700,
+   "dernier_post": "3 mois",
+   "actif": "NON",
+   "n_7j": 0,
+   "posts": []
+  },
+  {
+   "id": 23,
+   "nom": "PROCIVIS ALSACE",
+   "url": "https://www.linkedin.com/company/procivis-alsace/",
+   "statut": "suivie",
+   "company_id": "25519064",
+   "nom_linkedin": "PROCIVIS Alsace",
+   "n_trouves": 8,
+   "dernier_ts": 1795598148991,
+   "dernier_post": "3 sem.",
+   "actif": "NON",
+   "n_7j": 0,
+   "posts": []
+  },
+  {
+   "id": 25,
+   "nom": "Gambetta Promotion",
+   "url": "https://www.linkedin.com/company/groupe-gambetta/",
+   "statut": "suivie",
+   "company_id": "10948978",
+   "nom_linkedin": "Groupe Gambetta",
+   "n_trouves": 9,
+   "dernier_ts": 1796808279058,
+   "dernier_post": "1 sem.",
+   "actif": "NON",
+   "n_7j": 0,
+   "posts": []
+  },
+  {
+   "id": 26,
+   "nom": "Groupe Habiter Alpes",
+   "url": "https://www.linkedin.com/company/groupe-cis-73/",
+   "statut": "suivie",
+   "company_id": "100212080",
+   "nom_linkedin": "Groupe CIS",
+   "n_trouves": 9,
+   "dernier_ts": 1797436823770,
+   "dernier_post": "1 j",
+   "actif": "OUI",
+   "n_7j": 1,
+   "posts": [
+    {
+     "urn": "urn:li:activity:7538996459686297601",
+     "ts": 1797436823770,
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538996459686297601",
+     "texte": "🎭 Un territoire vivant, c'est aussi un territoire qui cultive le partage et la créativité.\n\nAu-delà de ses métiers immobiliers, le Groupe CIS est convaincu que la vitalité d'un territoire repose aussi sur sa vie culturelle, sportive et associative.\nC'est dans cet esprit qu'il accompagne entre autres Malraux scène nationale Chambéry Savoie, en soutenant la création artistique et l'accès à la culture.\n\nParce que contribuer à la vie locale, c'est aussi soutenir celles et ceux qui font vivre le territoire autrement. 💙\nÊtre un acteur engagé en Savoie, c'est participer à son dynamisme sous toutes ses formes.\n\n#GroupeCIS #EngagementLocal #Mécénat #Culture #Malraux #Chambéry #Savoie #VieDuTerritoire #Partenariat",
+     "entete": "",
+     "auteur": "Groupe CIS",
+     "reprise": null,
+     "date": "1 j",
+     "kind": [
+      "imageComponent"
+     ],
+     "images": [
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4E22AQH96yd5I46Yeg/feedshare-shrink_1280/B4EaJ5L2bvKoAI-/0/1797329479666?e=1799280000&v=beta&t=ZgTCLbejDvOuYXxJ2_cEL3JWX-gO6ZJaboLB8pABUZY",
+       "w": 1080,
+       "h": 1080
+      }
+     ],
+     "doc_pages": [],
+     "video": null
+    },
+    {
+     "urn": "urn:li:activity:7536459762549428225",
+     "ts": 1796832028043,
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7536459762549428225",
+     "texte": "🔑 Un projet immobilier ne s'arrête pas à la remise des clés.\n\nUn logement, un immeuble, une copropriété vivent et évoluent au fil des années.\nGestion, entretien, accompagnement des copropriétaires, rénovation, amélioration de l'habitat… Autant d'étapes qui contribuent à préserver la valeur du patrimoine et à maintenir la qualité de vie de ses occupants.\n\nC'est aussi cela, la force du Groupe CIS : être présent à différents moments de la vie d'un bien immobilier, grâce à la complémentarité de ses expertises et à l'engagement de ses équipes.\n\n🏡 Parce que l'immobilier s'inscrit dans le temps long.\n\n#GroupeCIS #CISPromotion #CISImmobilier #CISHabitat #Immobilier #Habitat #Patrimoine #Engagement #Savoie",
+     "entete": "",
+     "auteur": "Groupe CIS",
+     "reprise": null,
+     "date": "1 sem.",
+     "kind": [
+      "imageComponent"
+     ],
+     "images": [
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4E22AQHhR4xxvWYIXw/feedshare-shrink_1280/B4EaJVyMONHQAI-/0/1796735550661?e=1799280000&v=beta&t=rnfepH4GwrdtZERcOPgUXrMQQtJzk4oU3DVHNqWKehw",
+       "w": 1012,
+       "h": 1350
+      },
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4E22AQEsjb90_N749w/feedshare-image-high-res/B4EaJVyMPEI0AU-/0/1796735550659?e=1799280000&v=beta&t=SVb3a-8PKWMiip-MBymYYVtnIkWmDSrcY_59v1mitO8",
+       "w": 1012,
+       "h": 1350
+      },
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4E22AQH5Hr-YfyLBfA/feedshare-shrink_1280/B4EaJVyMNqHAAI-/0/1796735550580?e=1799280000&v=beta&t=BVCXtcmDr4OiZTC2BxZ3znl9EnUHuUY1qkLj7pvsHhI",
+       "w": 1012,
+       "h": 1350
+      }
+     ],
+     "doc_pages": [],
+     "video": null
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "nom": "CIS Promotion",
+   "url": "https://www.linkedin.com/company/cis-promotion/",
+   "statut": "suivie",
+   "company_id": "26743689",
+   "nom_linkedin": "CIS PROMOTION",
+   "n_trouves": 9,
+   "dernier_ts": 1797350447964,
+   "dernier_post": "2 j",
+   "actif": "OUI",
+   "n_7j": 2,
+   "posts": [
+    {
+     "urn": "urn:li:activity:7538634173297655808",
+     "ts": 1797350447964,
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538634173297655808",
+     "texte": "🔑 HANAMI : PLUS QUE 2 APPARTEMENTS DISPONIBLES !\n\nLa résidence HANAMI à Tours-en-Savoie est livrée et deux dernières opportunités sont encore à saisir.\n\nC'est l'occasion de concrétiser votre projet immobilier neuf sans attendre la fin d'un chantier !\n🏡 Des appartements neufs avec terrasse dans une résidence achevée\n📍 Un emplacement à proximité d'Albertville\n📦 Une disponibilité immédiate\n\nVous recherchez un appartement neuf dans le secteur ? Venez visiter les logements encore disponibles et projetez-vous concrètement dans votre futur chez-vous.\n\n⏳ Deux appartements seulement : ne tardez pas à vous renseigner !\n👉 Contactez CIS PROMOTION pour connaître leurs caractéristiques et organiser une visite.\n\n#CISPromotion #Hanami #ToursEnSavoie #DernièresOpportunités #LivraisonImmédiate #AppartementNeuf #Albertville #Savoie",
+     "entete": "",
+     "auteur": "CIS PROMOTION",
+     "reprise": null,
+     "date": "2 j",
+     "kind": [
+      "linkedInVideoComponent"
+     ],
+     "images": [
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4E05AQFxbZbXSFlCag/videocover-high/B4EaJV4B7CGkBM-/0/1796737083099?e=1798142400&v=beta&t=89rMdr-uZssfk01B-AWkesD8Hw5aHuMdOFxpoGY1nIA",
+       "w": 720,
+       "h": 900
+      }
+     ],
+     "doc_pages": [],
+     "video": {
+      "url": "https://dms.licdn.com/playlist/vid/v2/D4E05AQFxbZbXSFlCag/mp4-720p-30fp-crf28/B4EaJV4B7CGkB8-/0/1796737083613?e=1798142400&v=beta&t=uD9kUzNYfWuAkK_mEhQ4gF2MX_EtDZJoJ51cXaMEjYg",
+      "w": 720,
+      "h": 900,
+      "duree_ms": 8000
+     }
+    },
+    {
+     "urn": "urn:li:activity:7538634128405991425",
+     "ts": 1797350437261,
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538634128405991425",
+     "texte": "⭐ 5 ÉTOILES POUR L'ACCOMPAGNEMENT DE NOS ÉQUIPES !\n\nChez CIS PROMOTION, chaque projet immobilier est une étape importante dans la vie de nos clients. Leur satisfaction est notre plus belle récompense.\n\nUn grand merci à Gabriel G. pour son avis et sa recommandation :\n👏 Merci pour cette confiance et bravo à nos équipes pour leur implication au quotidien !\n\n🏡 Vous avez un projet immobilier neuf ? Vous aussi, faites-vous accompagner par CIS PROMOTION.\n👉 Contactez-nous pour échanger sur votre projet.\n\n#CISPromotion #AvisClient #SatisfactionClient #Accompagnement #ImmobilierNeuf #RelationClient #Savoie",
+     "entete": "",
+     "auteur": "CIS PROMOTION",
+     "reprise": null,
+     "date": "2 j",
+     "kind": [
+      "imageComponent"
+     ],
+     "images": [
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4E22AQHELgm7FGEpOA/feedshare-image-high-res/B4EaJ5xFQtIwAU-/0/1797339239867?e=1799280000&v=beta&t=aWlC7UJQHe_D-Z__cB-rVdRCXOD4C8J_iWlUuc9beA4",
+       "w": 1536,
+       "h": 1536
+      }
+     ],
+     "doc_pages": [],
+     "video": null
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "nom": "CIS IMMOBILIER",
+   "url": "https://www.linkedin.com/company/cis-immobilier/",
+   "statut": "suivie",
+   "company_id": "5727119",
+   "nom_linkedin": "CIS Immobilier",
+   "n_trouves": 10,
+   "dernier_ts": 1797523201692,
+   "dernier_post": "3 h",
+   "actif": "OUI",
+   "n_7j": 2,
+   "posts": [
+    {
+     "urn": "urn:li:activity:7539358754950004736",
+     "ts": 1797523201692,
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7539358754950004736",
+     "texte": "🔑 Propriétaire bailleur : et si vous commenciez 2027 avec une charge mentale en moins ?\n\nSuivre les échéances, répondre aux sollicitations des locataires, gérer les imprévus, organiser les interventions…\n\nLa gestion d'un logement en location ne s'arrête pas à la signature du bail.\nConfier cette mission à un professionnel, c'est choisir un interlocuteur dédié, un suivi régulier et davantage de disponibilité pour vos propres projets.\n\nChez CIS Immobilier, nous accompagnons les propriétaires bailleurs au quotidien pour assurer la gestion de leur bien avec sérieux et proximité.\n🏡 Vous êtes propriétaire d'un appartement en Savoie ?\n💬 Contactez l'une de nos 14 agences pour découvrir nos solutions de gestion locative.\n\n#CISImmobilier #GestionLocative #PropriétaireBailleur #LocationAppartement #ImmobilierSavoie #GestionImmobilière",
+     "entete": "",
+     "auteur": "CIS Immobilier",
+     "reprise": null,
+     "date": "3 h",
+     "kind": [
+      "imageComponent"
+     ],
+     "images": [
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4E22AQE7wsvZ0wGqzQ/feedshare-image-high-res/B4EaJ5zeIbHAAU-/0/1797339865928?e=1799280000&v=beta&t=uVAeyi3u8TVUTH7jOR4llE3GJdKt3txzti36uMkCRX0",
+       "w": 1080,
+       "h": 1080
+      }
+     ],
+     "doc_pages": [],
+     "video": null
+    },
+    {
+     "urn": "urn:li:activity:7538634099067011073",
+     "ts": 1797350430266,
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538634099067011073",
+     "texte": "✨ Et si 2027 était l'année de votre nouveau projet immobilier ?\n\nUn changement professionnel, une envie de déménager, un logement devenu trop grand ou trop petit, un nouveau projet de vie…\n\nLes raisons de vendre ou d'acheter sont nombreuses. Mais une chose est certaine : les projets qui aboutissent sont souvent ceux que l'on prend le temps de préparer.\nNos conseillers vous accompagnent pour transformer vos envies en projet concret, avec une connaissance du marché local et un suivi à chaque étape.\n\n🏡 Vous envisagez de vendre ou d'acheter en 2027 ?\n💬 N'attendez pas le dernier moment pour en parler avec l'une de nos 14 agences !\n\n#CISImmobilier #ProjetImmobilier #VenteImmobilière #AchatImmobilier #ImmobilierSavoie #NouvelleAnnée",
+     "entete": "",
+     "auteur": "CIS Immobilier",
+     "reprise": null,
+     "date": "2 j",
+     "kind": [
+      "imageComponent"
+     ],
+     "images": [
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4E22AQHpp76WJJAevQ/feedshare-shrink_1280/B4EaJ5yhpFJsAQ-/0/1797339618110?e=1799280000&v=beta&t=GpX1SP1ly5_Qy0q0Pm5-5V0TZzCD_cPtnBpBL-BJIWE",
+       "w": 1080,
+       "h": 1080
+      }
+     ],
+     "doc_pages": [],
+     "video": null
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "nom": "4807 Immobilier",
+   "url": "https://www.linkedin.com/company/4807-immobilier-sas/",
+   "statut": "suivie",
+   "company_id": "86281879",
+   "nom_linkedin": "4807 IMMOBILIER SAS",
+   "n_trouves": 9,
+   "dernier_ts": 1797499349779,
+   "dernier_post": "10 h",
+   "actif": "OUI",
+   "n_7j": 1,
+   "posts": [
+    {
+     "urn": "urn:li:activity:7539258712775872513",
+     "ts": 1797499349779,
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7539258712775872513",
+     "texte": "Vous souhaitez louer votre bien en toute tranquillité ? Confiez nous sa gestion locative et bénéficiez d’un accompagnement complet : recherche du locataire, rédaction du bail, suivi administratif, encaissement des loyers et gestion quotidienne de votre patrimoine.\nUne opportunité idéale pour déléguer la gestion de votre patrimoine en toute sérénité avec un professionnel de proximité implanté en Haute-Savoie depuis plus de 30 ans.\nProfitez dès maintenant de notre offre spéciale et démarrez l’année 2027 l’esprit léger.\nContactez l'agence la plus proche de chez vous pour bénéficier de l'offre de Noël.\n*  à compter de la mise en location du bien. Pour connaître l’ensemble des conditions et modalités de cette opération, nous vous invitons à vous rapprocher de l'agence la plus proche de chez vous.",
+     "entete": "",
+     "auteur": "4807 IMMOBILIER SAS",
+     "reprise": null,
+     "date": "10 h",
+     "kind": [
+      "imageComponent"
+     ],
+     "images": [
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4E22AQHV7cQ6r1YNJw/feedshare-image-high-res/B4EaKDT2dPGUAU-/0/1797499349105?e=1799280000&v=beta&t=_heuXolx-NImvuBE48iwJ03gsl9I2ObXM9hZytYxGHk",
+       "w": 1200,
+       "h": 848
+      }
+     ],
+     "doc_pages": [],
+     "video": null
+    },
+    {
+     "urn": "urn:li:activity:7531985997840994305",
+     "ts": 1795765399418,
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7531985997840994305",
+     "texte": "Notre agence d'Annemasse rue Mont Blanc recrute son ou sa chargé(e) en gestion locative.\nhttps://lnkd.in/esfWzEhS\n#Annemasse #Immobilier #Location",
+     "entete": "",
+     "auteur": "4807 IMMOBILIER SAS",
+     "reprise": null,
+     "date": "3 sem.",
+     "kind": [
+      "imageComponent"
+     ],
+     "images": [
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4E22AQFPVdikDNknYw/feedshare-shrink_1280/B4EaIb9Wi9K8AI-/0/1795765398031?e=1799280000&v=beta&t=H7gB16gdLMARTrTfAuknEMfLTPCggk3SoTb4E0Y1ErQ",
+       "w": 1207,
+       "h": 873
+      }
+     ],
+     "doc_pages": [],
+     "video": null
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "nom": "Groupe CISN",
+   "url": "https://www.linkedin.com/company/groupecisn/",
+   "statut": "suivie",
+   "company_id": "16262265",
+   "nom_linkedin": "Groupe CISN",
+   "n_trouves": 9,
+   "dernier_ts": 1797499685765,
+   "dernier_post": "10 h",
+   "actif": "OUI",
+   "n_7j": 4,
+   "posts": [
+    {
+     "urn": "urn:li:activity:7539260122003337216",
+     "ts": 1797499685765,
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7539260122003337216",
+     "texte": "🏗️🎬 Zoom sur le métier de Cheffe de Projet en Construction Neuve avec Laura HAMON\n \nSon rôle ? Transformer un besoin de logement en une résidence bien réelle, du choix du terrain jusqu'à la livraison.\n \n💬 « Ce qui est le plus plaisant dans mon métier, c’est de donner vie à un projet et de le voir sortir de terre ».\n\nMatthieu Nédonchelle Lise Anne LE HAY Chiffoleau Fabien Guillaume MESSE Nicolas MONTERRAIN Julien Merlet Heide OUISSE\n#Construction #Logement #Immobilier #Chantier",
+     "entete": "",
+     "auteur": "Groupe CISN",
+     "reprise": null,
+     "date": "10 h",
+     "kind": [
+      "linkedInVideoComponent"
+     ],
+     "images": [],
+     "doc_pages": [],
+     "video": {
+      "url": "https://dms.licdn.com/playlist/vid/v2/D4E05AQFSOJpeUhXuiA/mp4-720p-30fp-crf28/B4EaKDVAK4IsB4-/0/1797499673245?e=1798142400&v=beta&t=PkcRdXBKa3ae3CVooLW0-8lpg_XXgvWbHhBLip6znZU",
+      "w": 1280,
+      "h": 720,
+      "duree_ms": 130000
+     }
+    },
+    {
+     "urn": "urn:li:activity:7538554725584211968",
+     "ts": 1797331506153,
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538554725584211968",
+     "texte": "#LIVRAISONS 📷 De Saint-Nazaire à La Turballe : zoom sur les dernières livraisons 2026\n \n🏘️ 6 programmes immobiliers et autant de projets de vie : un appartement T2 pour un 1er achat, une maison T4 pour agrandir la famille, une résidence secondaire à 2 pas de la plage… avec toujours le même objectif : loger le plus grand nombre en préservant les ressources. \n \n🔑 Des dispositifs comme la location-accession, le Bail Réel Solidaire, Les Biens négociés ont permis à nos acquéreurs d’accéder à la propriété sur des secteurs tendus comme Pornichet et La Turballe.\n\n🌊 La Ronde du Carrousel à Saint-Nazaire\n11 appartements du T2 au T5 à 150m du front de mer\n \n⛪ Les Rivières à Trignac \n25 logements du T2 au T4 (PSLA & Biens négociés)\n \n⚓ Oyat à La Turballe\n7 maisons T4 en BRS\n \n🏘️ La Grée des Moulins à Herbignac\n18 maisons T4 en PSLA\n \n🏖️ Villa Blanche à Pornichet\n10 appartements du T2 au T4 avec des vues mer\n👉 Dernière opportunité : Grand T3 de 97m2 avec terrasse et jardin en RDC\n \n☀️ Blue Armor à Pornichet \n6 appartements T2 et T3 en BRS\n\nBienvenue à tous les nouveaux habitants ! 🤩\n\nSaint-Nazaire Ville & Agglo - CapAtlantique La Baule-Guérande Agglo - Ville de Pornichet -Ville de La Turballe - Ville Herbignac\n\nARCHIMAGE ET ASSOCIES - AJT ARCHITECTURE - ARLAB Architectes - SANDRA TROFFIGUE ARCHITECTE\n\nMatthieu Nédonchelle - Pierre Magimel - Hélène FOURNIS - Auriane Hameline - Jean Yves CORBEL - Romuald Cadeau - Arnault de Kerangal - Martin Vince - Arnaud DELAGNES - Léa Morvant - Pauline GARÇON\n\n#Immobilier #Logement",
+     "entete": "",
+     "auteur": "Groupe CISN",
+     "reprise": null,
+     "date": "2 j",
+     "kind": [],
+     "images": [],
+     "doc_pages": [],
+     "video": null
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "nom": "Edifides",
+   "url": "https://www.linkedin.com/company/edifides/",
+   "statut": "suivie",
+   "company_id": "25950044",
+   "nom_linkedin": "EDIFIDES",
+   "n_trouves": 9,
+   "dernier_ts": 1797438632541,
+   "dernier_post": "1 j",
+   "actif": "OUI",
+   "n_7j": 1,
+   "posts": [
+    {
+     "urn": "urn:li:activity:7539004046221709312",
+     "ts": 1797438632541,
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7539004046221709312",
+     "texte": "Envie d'en voir plus sur Les Clématites, à Petit-Quevilly (76) ?\n\nDécouvrez la résidence en maquette orbitale, accessible sur notre site.\n\n✨ Ce que vous allez pouvoir faire :\n•\tObserver l'implantation des deux bâtiments\n•\tApprécier la passerelle végétalisée qui relie l'ensemble\n•\tVisualiser les loggias, les jardins et les volumes de chaque bâtiment\n•\tMieux comprendre l'organisation de la résidence, où que vous soyez\n\n📍 Il reste des appartements à la vente, à partir de 154 900 € pour habiter ou investir. Les 8 logements du bâtiment 1 sont acquis par Seine Habitat. Livraison prévue au 4ᵉ trimestre 2027.\n\n👉 Accédez à la maquette depuis la page du programme : https://lnkd.in/e7UwWkVM",
+     "entete": "",
+     "auteur": "EDIFIDES",
+     "reprise": null,
+     "date": "1 j",
+     "kind": [
+      "linkedInVideoComponent"
+     ],
+     "images": [
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4E05AQG0X_FRwnjHlA/videocover-high/B4EaJ_sMGGJoBM-/0/1797438623034?e=1798142400&v=beta&t=sDmtght6rnPuSa508Gi3EJPP9eSxmlzrAhmOV3Kpjpk",
+       "w": 1280,
+       "h": 720
+      }
+     ],
+     "doc_pages": [],
+     "video": {
+      "url": "https://dms.licdn.com/playlist/vid/v2/D4E05AQG0X_FRwnjHlA/mp4-720p-30fp-crf28/B4EaJ_sMGGJoB8-/0/1797438626741?e=1798142400&v=beta&t=DEQuGmSowe_6yoPYc57jCj_0O9iwoxUam54tHxLztsw",
+      "w": 1280,
+      "h": 720,
+      "duree_ms": 21000
+     }
+    },
+    {
+     "urn": "urn:li:activity:7536832529052389378",
+     "ts": 1796920902503,
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7536832529052389378",
+     "texte": "🎄Quand on est aux premières loges du marché de Noël de la Ville de Caen, on joue le jeu à fond !\nComme l'an dernier, Édifidès habille sa façade de la place de la République aux couleurs des fêtes. \nUne façon pour nous de :\n✨ Contribuer à l'attractivité du cœur de ville,\n🤝 Accompagner la belle dynamique portée par la Ville de Caen et les commerçants du marché,\n📸 Offrir un vrai plaisir pour les yeux, aux petits comme aux grands (ainsi qu'à notre équipe, qui ne s'en lasse pas 🤩).\n\nAménageur et promoteur ancré en Normandie depuis + de 60 ans, nous sommes convaincus que faire la ville, c'est aussi la faire vivre… et surtout briller ✨😉\n\nPassez nous voir, levez les yeux, et belles fêtes à toutes et à tous !\n\n#Caen #MarchéDeNoël #Attractivité #CentreVille #PlaceDeLaRépublique #decoNoël #Normandie",
+     "entete": "",
+     "auteur": "EDIFIDES",
+     "reprise": null,
+     "date": "1 sem.",
+     "kind": [
+      "imageComponent"
+     ],
+     "images": [
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4E22AQGoIgCcPg0p8g/feedshare-shrink_1280/B4EaJg1PezKIAM-/0/1796920900001?e=1799280000&v=beta&t=bgiqQess3x74vyeaz-jnhdoA3lOv-gFo3q6S5h5-DEE",
+       "w": 1280,
+       "h": 1706
+      },
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4E22AQEY80KquPxmsA/feedshare-image-high-res/B4EaJg1PibG8AU-/0/1796920900351?e=1799280000&v=beta&t=ZGI0t4vC-WJ7AwW4TErsPHXaeHEh1CWFc4ogYwvnS74",
+       "w": 2016,
+       "h": 1512
+      },
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4E22AQFWMBY3r8Nwjg/feedshare-image-high-res/B4EaJg1PX5KUAY-/0/1796920899483?e=1799280000&v=beta&t=zFObdl5i8YCYzY5C6hO9ltCL9c4-lI8z96iWwL5cnG4",
+       "w": 1950,
+       "h": 1434
+      },
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4E22AQEoFFKlewaONQ/feedshare-shrink_1280/B4EaJg1PpYGgAM-/0/1796920900560?e=1799280000&v=beta&t=wJcBvYL_KIoM7urDDiGZDm9-ckr8qlnu2zDKodydnik",
+       "w": 1280,
+       "h": 1706
+      },
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4E22AQHkd-0B25gpvg/feedshare-shrink_1280/B4EaJg1PgWKgAI-/0/1796920900487?e=1799280000&v=beta&t=m_kt4VLJSC2Ek9EcyMd1McAoE5SfpBMorV7KH23wgMU",
+       "w": 1280,
+       "h": 1706
+      },
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4E22AQElWs-CeKeVGg/feedshare-shrink_1280/B4EaJg1PbbIQAI-/0/1796920899687?e=1799280000&v=beta&t=6UMko8XHIo1pSO9jvNhrwDjqECjzolgbXCa6UjpQPuw",
+       "w": 1280,
+       "h": 1706
+      }
+     ],
+     "doc_pages": [],
+     "video": null
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "nom": "Evel immobilier",
+   "url": "https://www.linkedin.com/company/evel-immobilier/",
+   "statut": "suivie",
+   "company_id": "25748417",
+   "nom_linkedin": "Evel Immobilier",
+   "n_trouves": 9,
+   "dernier_ts": 1790778839589,
+   "dernier_post": "3 mois",
+   "actif": "NON",
+   "n_7j": 0,
+   "posts": []
+  },
+  {
+   "id": 33,
+   "nom": "Groupe FDI",
+   "url": "https://www.linkedin.com/company/fdi-groupe/",
+   "statut": "suivie",
+   "company_id": "10403038",
+   "nom_linkedin": "Groupe FDI",
+   "n_trouves": 9,
+   "dernier_ts": 1797322105494,
+   "dernier_post": "2 j",
+   "actif": "OUI",
+   "n_7j": 1,
+   "posts": [
+    {
+     "urn": "urn:li:activity:7538515296362369024",
+     "ts": 1797322105494,
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538515296362369024",
+     "texte": "[🏡 LE BAIL RÉEL SOLIDAIRE : UNE SOLUTION CONCRÈTE POUR DEVENIR PROPRIÉTAIRE]\nComment faciliter l'accès à la propriété dans un marché immobilier sous tension ?\n\nDans un reportage diffusé sur France 3 la semaine dernière, Richard Bertiau, Directeur de FDI Habitat, revient sur les avantages du Bail Réel Solidaire (BRS). Un dispositif que notre bailleur développe en s'appuyant sur FDI FONCIER SOLIDAIRE, l'Organisme de Foncier Solidaire du Groupe, pour proposer des solutions d'accession abordable adaptées aux besoins des ménages.\n\nEn dissociant le foncier du bâti et grâce à une TVA réduite à 5,5 %, ce dispositif permet de proposer des logements entre 30 et 40 % moins chers que sur le marché libre, sans compromis sur les normes et la qualité des prestations.\n\n🎥 Découvrez le reportage et l'intervention de Richard Bertiau pour mieux comprendre les atouts du BRS et son impact concret sur les parcours résidentiels.\n\n🙏 Un grand merci aux équipes de France 3 pour ce reportage et cette mise en lumière des solutions en faveur du logement abordable.\n\nMathieu Massot - Richard Bertiau - Julie Richarte - Audrey KERGOSIEN",
+     "entete": "",
+     "auteur": "Groupe FDI",
+     "reprise": null,
+     "date": "2 j",
+     "kind": [
+      "linkedInVideoComponent"
+     ],
+     "images": [
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4E05AQGmeGevOkrrYw/videocover-high/B4EaJ4vkvmKEBQ-/0/1797322086415?e=1798142400&v=beta&t=YnNq-rOAnxunBAW5w5Ceu2bez9zfxbstds_ZjuT6sBY",
+       "w": 1280,
+       "h": 720
+      }
+     ],
+     "doc_pages": [],
+     "video": {
+      "url": "https://dms.licdn.com/playlist/vid/v2/D4E05AQGmeGevOkrrYw/mp4-720p-30fp-crf28/B4EaJ4vkvmKECA-/0/1797322097417?e=1798142400&v=beta&t=zk7F2HPhVUH7KKlVNGKHDTBjWmHWiS5xDhqRUo614kw",
+      "w": 1280,
+      "h": 720,
+      "duree_ms": 196133
+     }
+    },
+    {
+     "urn": "urn:li:activity:7533524245545517056",
+     "ts": 1796132146250,
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7533524245545517056",
+     "texte": "[🏅 SAINT-CHRISTOL : UNE MÉDAILLE D’OR POUR UN QUARTIER DURABLE ET INNOVANT]\nEt si l’habitat de demain se construisait en conciliant logements, biodiversité et qualité de vie ?\n\nÀ Pézenas, le projet du quartier Saint-Christol, porté par la SEMOP Saint-Christol  et la Ville de PEZENAS, a reçu la semaine dernière la médaille d’or dans la catégorie « Territoires et Villes durables » du concours Signatures, organisé lors des Journées de l’habitat innovant du Pôle Habitat FFB.\n\nUne distinction qui récompense une ambition partagée : concevoir un quartier répondant aux besoins des habitants tout en préservant les richesses naturelles du territoire.\n\n🌿 Un projet qui place l’humain et l’environnement au cœur de son développement.\n\nQuatre ambitions structurent ce futur quartier :\n✔️ Répondre aux besoins en logements du territoire.\n✔️ Favoriser la mixité sociale et générationnelle.\n✔️ Préserver la biodiversité et les espaces naturels.\n✔️ Imaginer de nouvelles solutions écologiques pour la ville de demain.\n\nConcrètement, coulée verte, zone sanctuarisée, mare temporaire, habitats pour la faune, toitures et façades végétalisées témoignent d'une démarche environnementale intégrée dès la conception.\n\n🏅 Armand Riviere, maire de Pézenas et président de la SEMOP Saint-Christol, Frédéric Andrieux, directeur général de la SEMOP et directeur du développement territorial et sociétal chez Groupe FDI, et Franck Reiff, directeur opérationnel, étaient présents pour recevoir cette distinction. Une récompense qui illustre une conviction forte du Groupe : l’immobilier ne se limite pas à construire des logements. Il contribue à façonner des territoires vivants, durables et solidaires.\n\n👏 Félicitations aux équipes de la SEMOP Saint-Christol, à la Ville de Pézenas et à l’ensemble des partenaires mobilisés autour de cette ambition collective. Merci également au Pôle Habitat FFB pour l’organisation du concours et cette distinction qui met en lumière les initiatives contribuant à imaginer la ville de demain.\n\nFDI. L’immobilier en commun.\n\nMathieu Massot, Frédéric Andrieux, Vanessa VORON\nArmand Riviere, Franck Reiff, Celine TORRES",
+     "entete": "",
+     "auteur": "Groupe FDI",
+     "reprise": null,
+     "date": "2 sem.",
+     "kind": [
+      "imageComponent"
+     ],
+     "images": [
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4E10AQFRtwb0mCM1gQ/image-shrink_1280/B4EaIx0X7EK0AY-/0/1796132143120?e=1798142400&v=beta&t=LzIVnyXxBBPTRPE9ve2r8yuQhb31BGWmmJB4DfMMnmg",
+       "w": 1200,
+       "h": 1600
+      },
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4E10AQF6DRaP_To0rA/image-shrink_1280/B4EaIx0YMYHoAc-/0/1796132144331?e=1798142400&v=beta&t=LQl-qPbvDDgNgFVr3rEmrWrfAN5HIzwnivlCkoO6wcI",
+       "w": 1280,
+       "h": 905
+      },
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4E10AQHqQOW_CBpvqg/image-shrink_1280/B4EaIx0YaNGwAY-/0/1796132145236?e=1798142400&v=beta&t=v3i7_tqgGOVj4iAgb-y-BVOk87eNCJYJRyyWe7eTJRE",
+       "w": 1280,
+       "h": 905
+      },
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4E10AQHRWPC6tb2IhQ/image-shrink_1280/B4EaIx0YlSK0AY-/0/1796132146089?e=1798142400&v=beta&t=ylTF9HzHOp18NlKw7r1kwB_SBfR9r-Uwpt40QOV_JP4",
+       "w": 1280,
+       "h": 905
+      }
+     ],
+     "doc_pages": [],
+     "video": null
+    }
+   ]
+  },
+  {
+   "id": 34,
+   "nom": "Procivis Sud",
+   "url": "https://www.linkedin.com/company/procivis-provence/",
+   "statut": "suivie",
+   "company_id": "72754078",
+   "nom_linkedin": "Procivis Provence",
+   "n_trouves": 9,
+   "dernier_ts": 1794067150482,
+   "dernier_post": "1 mois",
+   "actif": "NON",
+   "n_7j": 0,
+   "posts": []
+  },
+  {
+   "id": 36,
+   "nom": "Immo de France Hauts-de-France",
+   "url": "https://www.linkedin.com/company/immodefrancehdf/",
+   "statut": "suivie",
+   "company_id": "88897000",
+   "nom_linkedin": "Immo de France Hauts-de-France",
+   "n_trouves": 7,
+   "dernier_ts": 1792051431117,
+   "dernier_post": "2 mois",
+   "actif": "NON",
+   "n_7j": 0,
+   "posts": []
+  },
+  {
+   "id": 37,
+   "nom": "Groupe Midi Habitat",
+   "url": "https://www.linkedin.com/company/groupe-midi-habitat/",
+   "statut": "suivie",
+   "company_id": "19056653",
+   "nom_linkedin": "Groupe MIDI HABITAT",
+   "n_trouves": 9,
+   "dernier_ts": 1793806511653,
+   "dernier_post": "1 mois",
+   "actif": "NON",
+   "n_7j": 0,
+   "posts": []
+  },
+  {
+   "id": 38,
+   "nom": "IDF Midi Habitat ADB",
+   "url": "https://www.linkedin.com/company/midihabitat/",
+   "statut": "suivie",
+   "company_id": "69514614",
+   "nom_linkedin": "Midi Habitat Services Immobiliers - Toulouse",
+   "n_trouves": 9,
+   "dernier_ts": 1797268704750,
+   "dernier_post": "3 j",
+   "actif": "OUI",
+   "n_7j": 1,
+   "posts": [
+    {
+     "urn": "urn:li:activity:7538291317408235520",
+     "ts": 1797268704750,
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538291317408235520",
+     "texte": "Ce soir, petit moment de plaisir avec la visite de ce magnifique appartement offrant une superbe vue sur Toulouse ! 😍\n\nUn cadre de vie exceptionnel, une belle luminosité et une vue qui ne laisse pas indifférent… ✨\n\nVendeurs et acquéreurs heureux ! Nous vous remercions pour ce bon moment de partage !\n\nVous avez un projet immobilier ? Achat, vente ou estimation, Midi Habitat Services Immobiliers - Toulouse est à vos côtés pour vous accompagner à chaque étape de votre projet.\n\n📍 Votre projet immobilier mérite toute notre attention !\n\nMIDI HABITAT – À vos côtés pour concrétiser vos projets. 🤝\n\nAntoine Ferrieu Cyrille Chircop Lucas Prataviera",
+     "entete": "",
+     "auteur": "Midi Habitat Services Immobiliers - Toulouse",
+     "reprise": null,
+     "date": "3 j",
+     "kind": [
+      "imageComponent"
+     ],
+     "images": [
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4E22AQEYXZQxMxVA0A/feedshare-shrink_1280/B4EaJ1kAZaI8AI-/0/1797268703654?e=1799280000&v=beta&t=661MO5YviFdhq6VTEf9G1cVEKCRkHWHPdpKb2lHXCnE",
+       "w": 1280,
+       "h": 1706
+      }
+     ],
+     "doc_pages": [],
+     "video": null
+    },
+    {
+     "urn": "urn:li:activity:7523752906085507072",
+     "ts": 1793802477380,
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7523752906085507072",
+     "texte": "Le RENT : Un rendez-vous incontournable pour les professionnels de l’immobilier !\n\nNous sommes ravis de participer à cet événement pour découvrir les dernières tendances du secteur, échanger avec les acteurs de la profession et rester à la pointe des innovations technologiques qui font évoluer nos métiers.\n\nC’est également l’occasion pour Martine cardouat de partager son expertise et son expérience en gestion locative, un domaine où l’accompagnement, la réactivité et la maîtrise des enjeux sont essentiels.\n\nParce que la gestion locative de demain se construit aujourd’hui, restons curieux, connectés et tournés vers l’avenir ! 🚀\n\nAu plaisir de vous retrouver sur le salon et d’échanger avec vous !",
+     "entete": "",
+     "auteur": "Midi Habitat Services Immobiliers - Toulouse",
+     "reprise": null,
+     "date": "1 mois",
+     "kind": [
+      "imageComponent"
+     ],
+     "images": [
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4E22AQFiugGvaCpeyg/feedshare-shrink_1280/B4EaGm9K27HUAM-/0/1793802416756?e=1799280000&v=beta&t=UG_R9MmurvZ4Ag3vICSGf5OJ7ktE1AG_PPhhMXTYFtA",
+       "w": 1280,
+       "h": 1706
+      },
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4E22AQFX19SNIlDIZw/feedshare-shrink_1280/B4EaGm9ZAsJEAM-/0/1793802474458?e=1799280000&v=beta&t=31aABPrFlpyU7cmoYGoHrLZAU332Mpj9tjpfsKWR3rI",
+       "w": 1280,
+       "h": 1706
+      },
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4E22AQF71oegBaCdIg/feedshare-shrink_1280/B4EaGm9ZYdG8AM-/0/1793802475893?e=1799280000&v=beta&t=mFpn6aQE9NistNfCbD_5KDnZEthgqmodTXft4p4JigE",
+       "w": 1280,
+       "h": 1706
+      }
+     ],
+     "doc_pages": [],
+     "video": null
+    }
+   ]
+  },
+  {
+   "id": 39,
+   "nom": "Pierre Passion",
+   "url": "https://www.linkedin.com/company/procivis-midi-pyr%C3%A9n%C3%A9es/",
+   "statut": "suivie",
+   "company_id": "10277910",
+   "nom_linkedin": "Pierre Passion",
+   "n_trouves": 9,
+   "dernier_ts": 1797433870486,
+   "dernier_post": "1 j",
+   "actif": "OUI",
+   "n_7j": 3,
+   "posts": [
+    {
+     "urn": "urn:li:activity:7538984072715436032",
+     "ts": 1797433870486,
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538984072715436032",
+     "texte": "📢 La qualité de nos résidence? Parlons en‼️ \n🌿 VILLAS MASQUERAS : Quand la nature devient architecte de votre intimité\nChez Pierre Passion, nous pensons chaque détail de vos futures maisons mitoyennes avec soin et conviction. Les Villas Masqueras à Lamasquère en sont la parfaite illustration.\nPour garantir à chaque résident une intimité immédiate dès la livraison, nous avons fait le choix d'une occultation végétale réfléchie, alliant esthétisme et durabilité :\n🌾 La brande — un écran naturel aux tonalités chaleureuses, intégré harmonieusement aux clôtures rigides, pour un rendu authentique et chaleureux.\n🤍 Le trachelospermum jasminoïde : entre les jardins des villas, la clôture rigide est entièrement recouverte de jasmin. Un voile vivant, parfumé, qui s'épanouit au fil des saisons et offre une occultation totale du voisinage.\nBien plus qu'un simple écran visuel, cette approche apporte :\n✅ De la fraîcheur naturelle aux abords de votre maison\n✅ Une intimité immédiate, sans attendre\n✅ Une contribution active à la biodiversité locale, grâce au butinage des abeilles et des insectes pollinisateurs qui trouvent refuge dans les fleurs de jasmin\nNous croyons profondément que construire responsable, c'est aussi penser à l'écosystème qui nous entoure. 🐝\nVillas Masqueras, c'est vivre dans un cadre où la nature protège, embellit et ressource.\n\nProcivisGroupe MIDI HABITATFédération des Promoteurs Immobiliers - Toulouse OccitanieQuadralOppidea EuropoliaQuadral",
+     "entete": "",
+     "auteur": "Pierre Passion",
+     "reprise": null,
+     "date": "1 j",
+     "kind": [
+      "imageComponent"
+     ],
+     "images": [
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4E22AQFlC73qoW6Yyw/feedshare-image-high-res/B4EaJ_aET3HAAU-/0/1797433869930?e=1799280000&v=beta&t=zjqhiIVFjw5_96lAUXO3mA0Cjm-oil7HZXkxJqYl8Y8",
+       "w": 2048,
+       "h": 1365
+      }
+     ],
+     "doc_pages": [],
+     "video": null
+    },
+    {
+     "urn": "urn:li:activity:7538980777728983040",
+     "ts": 1797433084900,
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538980777728983040",
+     "texte": "🐦 Qui sont les nouveaux habitants de Labarthe-sur-Lèze ? 15 familles… et pas mal de locataires à plumes ! »\nLe 9 décembre, nous avons inauguré notre résidence dernière-née à Labarthe-sur-Lèze : 15 villas en PSLA, qui permettent à de nouvelles familles de devenir propriétaires pas à pas. Un grand merci à  Jérémie LAMPE maire de Labarthe-sur-Lèze, dont la présence a beaucoup touché nos équipes comme les nouveaux habitants.\n\nMoment fort avec Faggiano Leslie, docteure en écologie et fondatrice de Symbiosphère. Elle réalise le diagnostic écologique de tous les fonciers de PIERRE PASSION et y installe les habitats qui accueillent la biodiversité en place, ou qui la font revenir. Ce jour-là, elle a sensibilisé les habitants à la biodiversité et à l'entretien des nichoirs 👏\n\nNos voisins à plumes n'ont pas eu à monter de dossier PSLA, mais ils comptent bien rester ! 😊\nHabiter, c'est aussi cohabiter : bienvenue chez vous à toutes ces familles !\n\nJérémie LAMPE, Faggiano Leslie Symbiosphère, Pierre Passion, Groupe MIDI HABITAT, Procivis, Fédération des Promoteurs Immobiliers - Toulouse Occitanie Oppidea Europolia",
+     "entete": "",
+     "auteur": "Pierre Passion",
+     "reprise": null,
+     "date": "1 j",
+     "kind": [
+      "imageComponent"
+     ],
+     "images": [
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4E22AQGMkAvnEPwwrA/feedshare-image-high-res/B4EaJ_XDzpIkAY-/0/1797433081648?e=1799280000&v=beta&t=kKOWueCGmQ55JYNAqliVAH_7x6QOwUViiqV3RjQiJuk",
+       "w": 2048,
+       "h": 1039
+      },
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4E22AQHlz7ct0NKnWA/feedshare-shrink_1280/B4EaJ_XDpDGkAM-/0/1797433080695?e=1799280000&v=beta&t=vI0idXCIXE841KccXXc7qeKUA1juiJkNPSXwLgXFB_g",
+       "w": 977,
+       "h": 1601
+      },
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4E22AQHuwtLl4Jgocg/feedshare-image-high-res/B4EaJ_XESsKgAY-/0/1797433083745?e=1799280000&v=beta&t=YLKTHgu9yg9htNdPacCOdoRUyZDomrKmG2z5TUfk7T0",
+       "w": 2048,
+       "h": 1536
+      },
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4E22AQFdIab-jp-ioQ/feedshare-shrink_1280/B4EaJ_XDlnI0AM-/0/1797433080525?e=1799280000&v=beta&t=ReLkUH4HBhxy966nzVSwdZutYz1UphJvoSK1f-bWwwc",
+       "w": 1205,
+       "h": 1594
+      },
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4E22AQGbV2LRgoeYDA/feedshare-image-high-res/B4EaJ_XDm7HgAU-/0/1797433080554?e=1799280000&v=beta&t=zboka958WGTuMIH3Dy8V1ZEWcgg3CE7HBzyLJKTXaiM",
+       "w": 2048,
+       "h": 1536
+      }
+     ],
+     "doc_pages": [],
+     "video": null
+    }
+   ]
+  },
+  {
+   "id": 40,
+   "nom": "SACICAP TOULOUSE-PYRENEES",
+   "url": "https://www.linkedin.com/company/procivis-sud-massif-central-toulouse-pyrenees/",
+   "statut": "suivie",
+   "company_id": "25293960",
+   "nom_linkedin": "Procivis Sud Massif Central",
+   "n_trouves": 9,
+   "dernier_ts": 1796718523980,
+   "dernier_post": "1 sem.",
+   "actif": "NON",
+   "n_7j": 0,
+   "posts": []
+  },
+  {
+   "id": 41,
+   "nom": "Eclisse promotion",
+   "url": "https://www.linkedin.com/company/eclisse-promotion/",
+   "statut": "suivie",
+   "company_id": "10367561",
+   "nom_linkedin": "Eclisse Promotion",
+   "n_trouves": 9,
+   "dernier_ts": 1797525690096,
+   "dernier_post": "2 h",
+   "actif": "OUI",
+   "n_7j": 5,
+   "posts": [
+    {
+     "urn": "urn:li:activity:7539369192072941568",
+     "ts": 1797525690096,
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7539369192072941568",
+     "texte": "NODEN et Octave : les travaux ont démarré à Toulouse\n \nMardi, les travaux ont débuté sur le site de nos programmes NODEN et Octave, dans le quartier Compans-Caffarelli.\n\nDeux résidences prennent forme côte à côte : NODEN, qui comptera 329 logements, et Octave, une résidence de 8 appartements proposés en bail réel solidaire avec OFS STON.\nLes premières interventions sont en cours sur le chantier. Nous vous partagerons son évolution au fil des prochains mois.\nMerci aux équipes et aux entreprises mobilisées pour ce démarrage.\n \nPartenaires des opérations : IB2M, GFC, DEKRA industrial, Taillandier Architectes Associés, Occinergy by Studibo, 2AU, Atelier d'Aménagement et d'Urbanisme, JPM LH Coordination, BTP Consultants, GROUPE GEXIA 🟣 🔵 🟢, Emacoustic\n\nOFS STON, Procivis Sud Massif Central Toulouse Pyrénées, Immo de France Toulouse, Sud Massif Central Habitat, Paul PUJOL, Ghislain Garcia\n\n#NODEN #Octave #Toulouse #Chantier #EclissePromotion #BRS",
+     "entete": "",
+     "auteur": "Eclisse Promotion",
+     "reprise": null,
+     "date": "2 h",
+     "kind": [
+      "imageComponent"
+     ],
+     "images": [
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D5622AQHIGw6U3ocHeQ/feedshare-shrink_1280/B56aKE4UE_J0AQ-/0/1797525687881?e=1799280000&v=beta&t=y_cSRc8C76iXzCR4WdUqspFeg-8R3dmFPTpvJEOyWXc",
+       "w": 1280,
+       "h": 1707
+      },
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D5622AQHfoLjBTjyqrg/feedshare-image-high-res/B56aKE4UIKKsAU-/0/1797525686729?e=1799280000&v=beta&t=3bGO99_XDC8mZ-zWapJ9HoDRwqNQyLogomgbFNo7O4U",
+       "w": 2048,
+       "h": 1536
+      },
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D5622AQEpQ0QvrfTRWw/feedshare-image-high-res/B56aKE4UP.IEAU-/0/1797525687204?e=1799280000&v=beta&t=htmgc7pZAFQB3h0fSe9RiLnYI7Lv6Ajhk6Eh_ywTvKs",
+       "w": 2048,
+       "h": 1536
+      },
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D5622AQHoVyuDeY_phA/feedshare-image-high-res/B56aKE4TBYHwAY-/0/1797525680803?e=1799280000&v=beta&t=-PL8_1NiGmG75_2BYnN_RBElfRX3qqCrz0peeRvTm7k",
+       "w": 2048,
+       "h": 1152
+      }
+     ],
+     "doc_pages": [],
+     "video": null
+    },
+    {
+     "urn": "urn:li:activity:7539263641422839808",
+     "ts": 1797500524860,
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7539263641422839808",
+     "texte": "Cœur Sébazac : les équipes du SYDOM découvrent leurs futurs bureaux\n\nVendredi dernier, nos équipes ont accueilli les collaborateurs du SYDOM Aveyron sur notre opération Cœur Sébazac, à Sébazac-Concourès.\n\nÀ quelques mois de la remise des clés, prévue en mars 2027, cette visite leur a permis de découvrir leurs futurs espaces de travail, de se projeter dans les lieux et d’échanger avec nos équipes sur l’avancement du chantier.\n\nUn moment privilégié avec les futurs occupants, qui marque une nouvelle étape dans la concrétisation de ce projet, dont HBM ARCHITECTES assure l’architecture et la maîtrise d’œuvre.\n\nMerci à Sandrine Hoarau, directrice du SYDOM Aveyron, à Matthieu MEZZACASA, directeur général adjoint, ainsi qu’à l’ensemble des collaborateurs pour leur présence et la qualité des échanges.\n\nMathilde Delpouve, Alexis FOLLAIN, Procivis Sud Massif Central Toulouse Pyrénées, Eclisse Promotion, Sud Massif Central Habitat, OFS STON\n\n#CoeurSebazac #SebazacConcoures #ImmobilierEntreprise #EclissePromotion",
+     "entete": "",
+     "auteur": "Eclisse Promotion",
+     "reprise": null,
+     "date": "9 h",
+     "kind": [
+      "imageComponent"
+     ],
+     "images": [
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4E22AQGlMiln6mbNqQ/feedshare-image-high-res/B4EaKDYUZrIAAc-/0/1797500520469?e=1799280000&v=beta&t=26guj_f0yu7UX-rfUaa0Jf-20Hg3mzHOrmHCF5C0DCQ",
+       "w": 1328,
+       "h": 1536
+      },
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4E22AQGufJSPSd14gw/feedshare-image-high-res/B4EaKDYU4tIwAY-/0/1797500522712?e=1799280000&v=beta&t=WxADlOi_196HhDs67ERok72_tI2_82LS-70dZdyJlLw",
+       "w": 1571,
+       "h": 1536
+      },
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4E22AQHfdFbJbjtl5A/feedshare-image-high-res/B4EaKDYU4OJQAU-/0/1797500522729?e=1799280000&v=beta&t=9d1r4l2ra6WVcVeJYiFFH7eRAKvEg6RbZEvfjhy7540",
+       "w": 1477,
+       "h": 1536
+      },
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4E22AQHd1nKCV8Hudw/feedshare-image-high-res/B4EaKDYULQI0AU-/0/1797500519594?e=1799280000&v=beta&t=qRwSTEYjK-TtuzWpMJKWf8c4qhdZGKu5vxsESZHmbAE",
+       "w": 1421,
+       "h": 1536
+      }
+     ],
+     "doc_pages": [],
+     "video": null
+    }
+   ]
+  },
+  {
+   "id": 42,
+   "nom": "SMC habitat",
+   "url": "https://www.linkedin.com/company/sud-massif-central-habitat/",
+   "statut": "suivie",
+   "company_id": "77921384",
+   "nom_linkedin": "Sud Massif Central Habitat",
+   "n_trouves": 7,
+   "dernier_ts": 1794222105173,
+   "dernier_post": "1 mois",
+   "actif": "NON",
+   "n_7j": 0,
+   "posts": []
+  },
+  {
+   "id": 43,
+   "nom": "OFS STON",
+   "url": "https://www.linkedin.com/company/ofs-ston/",
+   "statut": "suivie",
+   "company_id": "91744429",
+   "nom_linkedin": "OFS STON",
+   "n_trouves": 9,
+   "dernier_ts": 1797525922458,
+   "dernier_post": "2 h",
+   "actif": "OUI",
+   "n_7j": 2,
+   "posts": [
+    {
+     "urn": "urn:li:activity:7539370166669807616",
+     "ts": 1797525922458,
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7539370166669807616",
+     "texte": "NODEN et Octave : les travaux ont démarré à Toulouse\n \nMardi, les travaux ont débuté sur le site de nos programmes NODEN et Octave, dans le quartier Compans-Caffarelli.\n\nDeux résidences prennent forme côte à côte : NODEN, qui comptera 329 logements, et Octave, une résidence de 8 appartements proposés en bail réel solidaire avec OFS STON.\nLes premières interventions sont en cours sur le chantier. Nous vous partagerons son évolution au fil des prochains mois.\nMerci aux équipes et aux entreprises mobilisées pour ce démarrage.\n \nPartenaires des opérations : IB2M, GFC, DEKRA industrial, Taillandier Architectes Associés, Occinergy by Studibo, 2AU, Atelier d'Aménagement et d'Urbanisme, JPM LH Coordination, BTP Consultants, GROUPE GEXIA 🟣 🔵 🟢, Emacoustic\n\nOFS STON, Procivis Sud Massif Central Toulouse Pyrénées, Immo de France Toulouse, Sud Massif Central Habitat, Paul PUJOL, Ghislain Garcia\n\n#NODEN #Octave #Toulouse #Chantier #EclissePromotion #BRS",
+     "entete": "OFS STON reposted this",
+     "auteur": "Eclisse Promotion",
+     "reprise": null,
+     "date": "2 h",
+     "kind": [
+      "imageComponent"
+     ],
+     "images": [
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D5622AQHIGw6U3ocHeQ/feedshare-shrink_1280/B56aKE4UE_J0AQ-/0/1797525687881?e=1799280000&v=beta&t=y_cSRc8C76iXzCR4WdUqspFeg-8R3dmFPTpvJEOyWXc",
+       "w": 1280,
+       "h": 1707
+      },
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D5622AQHfoLjBTjyqrg/feedshare-image-high-res/B56aKE4UIKKsAU-/0/1797525686729?e=1799280000&v=beta&t=3bGO99_XDC8mZ-zWapJ9HoDRwqNQyLogomgbFNo7O4U",
+       "w": 2048,
+       "h": 1536
+      },
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D5622AQEpQ0QvrfTRWw/feedshare-image-high-res/B56aKE4UP.IEAU-/0/1797525687204?e=1799280000&v=beta&t=htmgc7pZAFQB3h0fSe9RiLnYI7Lv6Ajhk6Eh_ywTvKs",
+       "w": 2048,
+       "h": 1536
+      },
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D5622AQHoVyuDeY_phA/feedshare-image-high-res/B56aKE4TBYHwAY-/0/1797525680803?e=1799280000&v=beta&t=-PL8_1NiGmG75_2BYnN_RBElfRX3qqCrz0peeRvTm7k",
+       "w": 2048,
+       "h": 1152
+      }
+     ],
+     "doc_pages": [],
+     "video": null
+    },
+    {
+     "urn": "urn:li:activity:7538600387751104512",
+     "ts": 1797342392862,
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538600387751104512",
+     "texte": "Fiers de faire partie de cette dynamique collective 🤝\n\nUn projet d'accession ne se construit pas seul, et c'est tout le sens de notre engagement dans Les rencontres Easy Access. Avec le Bail Réel Solidaire, l'accession abordable devient une réalité concrète, à condition d'être bien informé et bien accompagné. \n\n👉 Vous vous interrogez sur le BRS ou vous souhaitez tester votre éligibilité ? rdv sur notre site www.ston-ofs.fr",
+     "entete": "",
+     "auteur": "OFS STON",
+     "reprise": {
+      "auteur": "Les rencontres Easy Access",
+      "texte": "𝗘𝘁 𝘀𝗶 𝗹𝗮 𝗳𝗼𝗿𝗰𝗲 𝗱’𝘂𝗻 𝗽𝗿𝗼𝗷𝗲𝘁 𝗶𝗺𝗺𝗼𝗯𝗶𝗹𝗶𝗲𝗿, 𝗰’𝗲́𝘁𝗮𝗶𝘁 𝗰𝗲𝘂𝘅 𝗾𝘂𝗶 𝗹’𝗮𝗰𝗰𝗼𝗺𝗽𝗮𝗴𝗻𝗲𝗻𝘁 ?\n\nComprendre les dispositifs.\nIdentifier les logements disponibles.\nÉvaluer la faisabilité financière.\nConstruire son parcours d’accession.\nÊtre accompagné jusqu’à la concrétisation.\n\nC’est précisément la logique des Rencontres Easy Access : réunir des expertises complémentaires autour d’un même enjeu, l’accession abordable.\n\nBailleurs, promoteurs, organismes fonciers, acteurs du financement et de l’accompagnement…\n\nDes métiers différents.\nDes expertises différentes.\nUne dynamique collective au service des futurs acquéreurs.\n\nParce que rendre l’accession plus accessible, c’est aussi la rendre plus lisible et mieux accompagnée.\n\n👉 Un projet immobilier ne se construit pas seul. Restez connectés : dans les prochaines semaines, Les Rencontres Easy Access continuent de vous donner les clés et les bons interlocuteurs pour le concrétiser.\n\n#LesRencontresEasyAccess #AccessionAbordable #Habitat #Logement #Toulouse #Immobilier\n\n\nAltéal CDC Habitat Groupe des Chalets LE COL (Comité Ouvrier du Logement) Oppidea Europolia PATRIMOINE SA Languedocienne Pierre Passion TOULOUSE METROPOLE HABITAT - l'OPH de la métropole toulousaine OFS STON Notre Maison - Groupe Valophis ZELIDOM - Groupe Promologis. ⁣"
+     },
+     "date": "2 j",
+     "kind": [
+      "documentComponent"
+     ],
+     "images": [],
+     "doc_pages": [
+      "https://media.licdn.com/dms/image/v2/D4E1FAQEUSUzh4770kA/feedshare-document-cover-images_1920/B4EaJ5HvZ5HgBU-/0/1797328404423?e=1798142400&v=beta&t=yDsWv6zpOr2kXX2Cx1eRpsUGREKUDeXZ73w-isBXJOE",
+      "https://media.licdn.com/dms/image/v2/D4E1FAQEUSUzh4770kA/feedshare-document-cover-images_1920/B4EaJ5HvZ5HgBU-/1/1797328404423?e=1798142400&v=beta&t=4p8ZSnAtd7gHt12vzJyOnbvCmKA17UTs2AHmq_MDwPw",
+      "https://media.licdn.com/dms/image/v2/D4E1FAQEUSUzh4770kA/feedshare-document-cover-images_1920/B4EaJ5HvZ5HgBU-/2/1797328404423?e=1798142400&v=beta&t=elf61olVc0gzuI3THKuGul8M3VksztWq1zydUtNwxqY"
+     ],
+     "video": null
+    }
+   ]
+  },
+  {
+   "id": 45,
+   "nom": "IMMO de FRANCE SMC RODEZ (FERNAND RATIER)",
+   "url": "https://www.linkedin.com/company/immo-de-france-smc/",
+   "statut": "suivie",
+   "company_id": "75719245",
+   "nom_linkedin": "Immo de France SMC",
+   "n_trouves": 5,
+   "dernier_ts": 1794222079232,
+   "dernier_post": "1 mois",
+   "actif": "NON",
+   "n_7j": 0,
+   "posts": []
+  },
+  {
+   "id": 46,
+   "nom": "Procivis Bretagne",
+   "url": "https://www.linkedin.com/company/procivis-bretagne/",
+   "statut": "suivie",
+   "company_id": "25939736",
+   "nom_linkedin": "PROCIVIS BRETAGNE",
+   "n_trouves": 9,
+   "dernier_ts": 1792153844070,
+   "dernier_post": "2 mois",
+   "actif": "NON",
+   "n_7j": 0,
+   "posts": []
+  },
+  {
+   "id": 47,
+   "nom": "Polimmo Développement",
+   "url": "https://www.linkedin.com/company/groupe-polimmo/",
+   "statut": "suivie",
+   "company_id": "76166625",
+   "nom_linkedin": "GROUPE POLIMMO",
+   "n_trouves": 9,
+   "dernier_ts": 1797284290965,
+   "dernier_post": "3 j",
+   "actif": "OUI",
+   "n_7j": 2,
+   "posts": [
+    {
+     "urn": "urn:li:activity:7538356690732167168",
+     "ts": 1797284290965,
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538356690732167168",
+     "texte": "🚧 Travaux - Lotissement La Fée Morgane à Boisgervilly\n\nLes enrobés viennent d'être réalisés au lotissement La Fée Morgane à Boisgervilly. \nAvec les voiries et les bordures terminées, le quartier prend forme, autour des maisons déjà construites !\n\n😃 Pour les propriétaires, c'est une étape de plus vers le quartier qu'ils avaient imaginé en choisissant de construire ici.\n\n#lotissement #boisgervilly #enrobés #travaux #terrainàbâtir #helioamenagement",
+     "entete": "GROUPE POLIMMO reposted this",
+     "auteur": "HELIO AMENAGEMENT",
+     "reprise": null,
+     "date": "3 j",
+     "kind": [
+      "imageComponent"
+     ],
+     "images": [
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4E22AQExbRm75Kw1vw/feedshare-image-high-res/B4EaJgUPmHKgAk-/0/1796912249577?e=1799280000&v=beta&t=VfBOSX30xD7ZMkBex8gxL9TGsWQW9yJ85m-bZAC0Sao",
+       "w": 1536,
+       "h": 1536
+      }
+     ],
+     "doc_pages": [],
+     "video": null
+    },
+    {
+     "urn": "urn:li:activity:7536896366774517760",
+     "ts": 1796936122602,
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7536896366774517760",
+     "texte": "✨ Nouvelle réalisation de maison à Guichen \n\nNos clients viennent de recevoir les clés de leur maison sur mesure de 94 m², construite dans le lotissement Le Domaine de la Massaye à Guichen.\n\nFonctionnelle et chaleureuse, elle a été conçue pour que chacun y trouve sa place au quotidien :\n✅ Un séjour baigné de lumière\n🛏️ 3 chambres\n✨ Une mezzanine pour un bureau, un coin détente ou un espace jeux\n📐 94 m² habitables\n\nUn grand merci à nos clients pour leur confiance et bel emménagement dans votre nouveau chez-vous !\n\n💬 Vous rêvez vous aussi de faire construire ? Nos conseillers sont à vos côtés tout au long du projet, du choix du terrain jusqu'à la remise des clés.\n\n☎️ 02 99 62 00 20 \n👉 www.maisons-elian.com\n\n#construction #guichen #nouvelleréalisation #maisonneuve #constructeurmaison #maisonpersonnalisée #illeetvilaine",
+     "entete": "GROUPE POLIMMO reposted this",
+     "auteur": "Maisons Elian",
+     "reprise": null,
+     "date": "7 j",
+     "kind": [
+      "imageComponent"
+     ],
+     "images": [
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4E22AQF5OttLKejjVg/feedshare-image-high-res/B4EaJVt4zKHsAc-/0/1796734422489?e=1799280000&v=beta&t=iPdudA3Gk9in4k4CR0n7H_3oJw_-u3UE6ccNJWj_e1w",
+       "w": 1448,
+       "h": 1086
+      }
+     ],
+     "doc_pages": [],
+     "video": null
+    }
+   ]
+  },
+  {
+   "id": 48,
+   "nom": "Maisons d'en France Bretagne",
+   "url": "https://www.linkedin.com/company/maisons-d%27en-france-bretagne/",
+   "statut": "suivie",
+   "company_id": "26854505",
+   "nom_linkedin": "MAISONS D EN FRANCE BRETAGNE",
+   "n_trouves": 9,
+   "dernier_ts": 1795624218552,
+   "dernier_post": "3 sem.",
+   "actif": "NON",
+   "n_7j": 0,
+   "posts": []
+  },
+  {
+   "id": 50,
+   "nom": "Polimmo Promotion Aménagement",
+   "url": "https://www.linkedin.com/company/polimmo-promotion-amenagement/",
+   "statut": "suivie",
+   "company_id": "32978361",
+   "nom_linkedin": "Polimmo Promotion Aménagement",
+   "n_trouves": 9,
+   "dernier_ts": 1797001213962,
+   "dernier_post": "6 j",
+   "actif": "OUI",
+   "n_7j": 2,
+   "posts": [
+    {
+     "urn": "urn:li:activity:7537169379726213121",
+     "ts": 1797001213962,
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7537169379726213121",
+     "texte": "🏐 Quel est le point commun entre le volley et l’immobilier ?\n\nC’est le collectif.\n\nCe midi, à Quimper, nous avons participé au déjeuner « Immobilier & Bâtiment » de VolleyCo, le réseau des partenaires du Quimper Volley 29.\nAutour de la table, il y avait des promoteurs, des architectes, des artisans, des banques, des notaires et des assureurs... Ce sont autant de métiers qui font avancer un projet immobilier, de la première idée à la remise des clés.\n\nNous sommes fiers d’être partenaire du Quimper Volley 29 et de soutenir son équipe féminine, qui porte les couleurs de notre territoire. Sur un terrain comme sur un chantier, personne ne réussit seul.\n\nMerci au club pour son accueil !\n\nGalaad Le Henry Severine Roger",
+     "entete": "",
+     "auteur": "Polimmo Promotion Aménagement",
+     "reprise": null,
+     "date": "6 j",
+     "kind": [
+      "imageComponent"
+     ],
+     "images": [
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4E22AQEK3FQnLsEQbQ/feedshare-image-high-res/B4EaJlaF4BIAAU-/0/1796997669175?e=1799280000&v=beta&t=AA7G10D-v_9rUhBemLjYZfVuU92rElf3pKBdR92LM6E",
+       "w": 1600,
+       "h": 1200
+      },
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4E22AQHUwOUNGq32gQ/feedshare-shrink_1280/B4EaJlaF7tHAAQ-/0/1796997668962?e=1799280000&v=beta&t=o8cNfy6CaX_4BN99ra09xZJ_dWwgsf_spGKlRDSRfC4",
+       "w": 1200,
+       "h": 1600
+      }
+     ],
+     "doc_pages": [],
+     "video": null
+    },
+    {
+     "urn": "urn:li:activity:7537154774991831040",
+     "ts": 1796997731922,
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7537154774991831040",
+     "texte": "📍 Lautech Guipavas 29\n\n💡[Lumière sur] : Médaille d’argent de Polimmo Promotion Aménagement pour la résidence PASSIVHAUSS, TY COAT à Bénodet aux Signatures Pôle Habitat FFB - Fédération Française du Bâtiment 2026\n\n🖊 Lautech est fière d’avoir participer à la réussite de ce projet de 8 logements au standard PASSIVHAUSS à Bénodet dans le Finistère.\n\nÀ travers cette réalisation, nous sommes heureux de contribuer à a réalisation d’un projet à forte valeur ajoutée dans le milieu de l’habitat.\n\n👏 Un grand merci à Polimmo Promotion Aménagement et BRULE ARCHITECTES ASSOCIES pour sa confiance et à l’ensemble de nos équipes mobilisées pour mener à bien ce projet.\n\nNous sommes fiers de mettre notre savoir-faire au service de la réussite de vos projets.\n\nNous remercions Polimmo Promotion Aménagement pour le partage de sa médaille d'argent avec les partenaires du chantier : BRULE ARCHITECTES ASSOCIES, Bureau d'études thermiques et fluides : Équipe Ingénierie ; Terrassement-VRD : STAN TP ; Gros-œuvre : GNS ; Couverture : LCLM ; MOB / Charpente / Façade : MCA ; Menuiseries intérieures: BERIET ; Serrurerie : LG METAL ; Doublage-cloisons : BRONNEC ; Peinture : LMI ; Revêtement de sols : SOLTECH ; Plomberie-sanitaires-chauffage-VMC : Sanitherm ; Electricité : LAUTECH ; Espaces verts : Bellocq Paysages. \n\n#GroupeAllez #TravailEnEquipe #TransitionEnergétique #RSE #energie #tertiaire #lumière #photovoltaique #PASSIVHAUSS",
+     "entete": "Polimmo Promotion Aménagement reposted this",
+     "auteur": "LAUTECH",
+     "reprise": null,
+     "date": "6 j",
+     "kind": [
+      "imageComponent"
+     ],
+     "images": [
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4E22AQEo1czG1ytasw/feedshare-image-high-res/B4EaI7Q1EoGwAQ-/0/1796290599529?e=1799280000&v=beta&t=YHYkxoVg5I9w1NehPvybGNgAhcEj9rOGf3hiQoK4kh4",
+       "w": 2048,
+       "h": 1536
+      }
+     ],
+     "doc_pages": [],
+     "video": null
+    }
+   ]
+  },
+  {
+   "id": 51,
+   "nom": "Groupe Polylogis",
+   "url": "https://www.linkedin.com/company/polylogis/",
+   "statut": "suivie",
+   "company_id": "6949187",
+   "nom_linkedin": "Groupe Polylogis",
+   "n_trouves": 9,
+   "dernier_ts": 1797351742089,
+   "dernier_post": "2 j",
+   "actif": "OUI",
+   "n_7j": 2,
+   "posts": [
+    {
+     "urn": "urn:li:activity:7538639601251323904",
+     "ts": 1797351742089,
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538639601251323904",
+     "texte": "🎄 𝗟𝗲𝘀 𝗲́𝗾𝘂𝗶𝗽𝗲𝘀 𝗱𝘂 Groupe Polylogis 𝘃𝗼𝘂𝘀 𝘀𝗼𝘂𝗵𝗮𝗶𝘁𝗲𝗻𝘁 𝗱𝗲 𝗯𝗲𝗹𝗹𝗲𝘀 𝗳𝗲̂𝘁𝗲𝘀 𝗱𝗲 𝗳𝗶𝗻 𝗱'𝗮𝗻𝗻𝗲́𝗲 !\n\nEt si vous profitiez des fêtes pour relever une mission ? 🎮\n\n Notre ville a besoin de vous : choisissez les bonnes solutions, déjouez les fausses bonnes idées et bâtissez une ville durable et solidaire.\n\n👉 Relevez le défi : https://lnkd.in/e2EjFdRg\n\nPartagez votre résultat en commentaire et lancez le défi à vos collègues !\n#BonnesFêtes #Habitat #VilleDurable",
+     "entete": "",
+     "auteur": "Groupe Polylogis",
+     "reprise": null,
+     "date": "2 j",
+     "kind": [
+      "linkedInVideoComponent"
+     ],
+     "images": [
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4E05AQGpAJxEu72yEA/videocover-high/B4EaJ6guk8H0BM-/0/1797351731676?e=1798142400&v=beta&t=me1UG5NdD31X5DsuvthoW2n7UcQzDO_C2i_0GmyhDHk",
+       "w": 720,
+       "h": 720
+      }
+     ],
+     "doc_pages": [],
+     "video": {
+      "url": "https://dms.licdn.com/playlist/vid/v2/D4E05AQGpAJxEu72yEA/mp4-720p-30fp-crf28/B4EaJ6guk8H0B8-/0/1797351733048?e=1798142400&v=beta&t=kgN5e9xeH5REdL30VR2kY3PQwtmKWVZcsnguhw_kBVE",
+      "w": 720,
+      "h": 720,
+      "duree_ms": 64000
+     }
+    },
+    {
+     "urn": "urn:li:activity:7537059736584912896",
+     "ts": 1796975073000,
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7537059736584912896",
+     "texte": "Karine JULIEN-ELKAÏM, présidente du comité exécutif et présidente du directoire de Groupe Polylogis et CFDT LogiRep, était au SIMI pour parler logement accessible. Son message s'adresse à toute la filière 🎙️",
+     "entete": "Groupe Polylogis reposted this",
+     "auteur": "Salon SIMI",
+     "reprise": null,
+     "date": "6 j",
+     "kind": [
+      "linkedInVideoComponent"
+     ],
+     "images": [
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4E05AQE1z90oOQnuVg/videocover-high/B4EaJWwpszGwAE-/0/1796751929000?e=1798142400&v=beta&t=zuVcCZ83Fz0Dda9iajA3VMqPAs7HSv8wE2eUqUztoP8",
+       "w": 720,
+       "h": 1280
+      }
+     ],
+     "doc_pages": [],
+     "video": {
+      "url": "https://dms.licdn.com/playlist/vid/v2/D4E05AQE1z90oOQnuVg/mp4-720p-30fp-crf28/B4EaJWwpszGwA0-/0/1796751939198?e=1798142400&v=beta&t=T8axB9JvfIyPM7Lq5MHhlfB4n8PfCVoF2n5X_YMJmHE",
+      "w": 720,
+      "h": 1280,
+      "duree_ms": 32966
+     }
+    }
+   ]
+  },
+  {
+   "id": 52,
+   "nom": "Polylogis - LogiH",
+   "url": "https://www.linkedin.com/company/logih-logicap/",
+   "statut": "suivie",
+   "company_id": "74355556",
+   "nom_linkedin": "LogiH",
+   "n_trouves": 9,
+   "dernier_ts": 1797353271821,
+   "dernier_post": "2 j",
+   "actif": "OUI",
+   "n_7j": 1,
+   "posts": [
+    {
+     "urn": "urn:li:activity:7538646017412337664",
+     "ts": 1797353271821,
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538646017412337664",
+     "texte": "🎄𝗟𝗲𝘀 𝗲́𝗾𝘂𝗶𝗽𝗲𝘀 𝗱𝗲 LogiH 𝘃𝗼𝘂𝘀 𝘀𝗼𝘂𝗵𝗮𝗶𝘁𝗲𝗻𝘁 𝗱𝗲 𝗯𝗲𝗹𝗹𝗲𝘀 𝗳𝗲̂𝘁𝗲𝘀 𝗱𝗲 𝗳𝗶𝗻 𝗱'𝗮𝗻𝗻𝗲́𝗲 !\n\nAvant la trêve, une mission vous attend 🎮\n\n Bonnes solutions, fausses bonnes idées : saurez-vous faire les bons choix pour bâtir une ville durable et solidaire ?\n\n👉 JOUEZ ici : https://lnkd.in/e2EjFdRg\n\nRelevez le défi et passez-le à votre réseau !\n\n#BonnesFêtes #Habitat #VilleDurable",
+     "entete": "",
+     "auteur": "LogiH",
+     "reprise": null,
+     "date": "2 j",
+     "kind": [
+      "linkedInVideoComponent"
+     ],
+     "images": [
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4E05AQFnaK0i6Lxyqw/videocover-high/B4EaJ6mkovHABQ-/0/1797353263534?e=1798142400&v=beta&t=hmQcVTwfWK2xiSHG7VniShZ43-App2hK2ZRFaBB7cYM",
+       "w": 720,
+       "h": 720
+      }
+     ],
+     "doc_pages": [],
+     "video": {
+      "url": "https://dms.licdn.com/playlist/vid/v2/D4E05AQFnaK0i6Lxyqw/mp4-720p-30fp-crf28/B4EaJ6mkovHACA-/0/1797353265447?e=1798142400&v=beta&t=Bb4mdqlk5b54QVeZZfi1j17wXW_mVMDPdVnkX5sCFtE",
+      "w": 720,
+      "h": 720,
+      "duree_ms": 64000
+     }
+    },
+    {
+     "urn": "urn:li:activity:7531804885105971202",
+     "ts": 1795722218777,
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7531804885105971202",
+     "texte": "Odessa, médaille d'or des Signatures 2026 du Pôle Habitat FFB. \nAprès sa sélection officielle, Odessa a été distingué ce mercredi aux Journées de l'Habitat Innovant, à Deauville : médaille d'or dans la catégorie « Rénovation et transformation de l'existant ».\n\nCette distinction récompense la première opération de rénovation/surélévation de LogiH, au 14 rue d'Odessa à Paris 14ᵉ. Elle salue aussi le premier démonstrateur de LogiRén'Up la solution du Groupe Polylogis, impulsée avec son entité UPFACTOR pour financer la rénovation des copropriétés grâce à la surélévation.\n\nBravo à Priscille Radja-Rock, qui a porté le projet devant le jury, et à toutes les équipes de LogiH  et d'UPFACTOR qui ont œuvré pour ce beau projet et pour cette récompense. \n\nFélicitations également aux autres lauréats de notre catégorie :\n🥈 Médaille d'argent : IMMOSTONE , Marie PRAT de GARAM, Gautier de Garam, PIERRE DONZELLO  et Pierre Guiraud  \n🥉 Médaille de bronze : Alliance Group  – Rénovations 108, Sophie BARON  et Régis DESCHAMPS  \n\nMerci au Pôle Habitat FFB, au jury, à ROTH (Corentin FILLEUL) coordinateur, et à l'ensemble de nos partenaires.\n\nNous reviendrons très prochainement sur ce projet.\n\n#LesSignatures2026 #PôleHabitatFFB #Surélévation #Rénovation #Logement #LogiH #GroupePolylogis #LogiRénUp\n\nBruno MOSCARDINI . Didier MIGNERY Karine JULIEN-ELKAÏM  Cédric Loret Samira SBAI MARMONT Sophie Joret Garry Le Moel  Ophélie Sorin",
+     "entete": "",
+     "auteur": "LogiH",
+     "reprise": null,
+     "date": "3 sem.",
+     "kind": [
+      "linkedInVideoComponent"
+     ],
+     "images": [
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4E05AQGlptqt08x-Nw/videocover-high/B4EaIZYmKcGoBM-/0/1795722209697?e=1798142400&v=beta&t=4gSJJC11XspycgleUux0FFLAglhRKaBS335NHxtUEx4",
+       "w": 720,
+       "h": 900
+      }
+     ],
+     "doc_pages": [],
+     "video": {
+      "url": "https://dms.licdn.com/playlist/vid/v2/D4E05AQGlptqt08x-Nw/mp4-720p-30fp-crf28/B4EaIZYmKcGoB8-/0/1795722211457?e=1798142400&v=beta&t=7wO4H4lvvUthD1iWiUld8D3QF2b3n8fT2EiM22PmFHw",
+      "w": 720,
+      "h": 900,
+      "duree_ms": 23766
+     }
+    }
+   ]
+  },
+  {
+   "id": 53,
+   "nom": "LOGIH Normandie",
+   "url": "https://www.linkedin.com/company/logihnormandie/",
+   "statut": "suivie",
+   "company_id": "74373057",
+   "nom_linkedin": "LogiH Normandie",
+   "n_trouves": 8,
+   "dernier_ts": 1797353867863,
+   "dernier_post": "2 j",
+   "actif": "OUI",
+   "n_7j": 1,
+   "posts": [
+    {
+     "urn": "urn:li:activity:7538648517393944576",
+     "ts": 1797353867863,
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538648517393944576",
+     "texte": "🎄 𝗟𝗲𝘀 𝗲́𝗾𝘂𝗶𝗽𝗲𝘀 𝗱𝗲 LogiH Normandie 𝘃𝗼𝘂𝘀 𝘀𝗼𝘂𝗵𝗮𝗶𝘁𝗲𝗻𝘁 𝗱𝗲 𝗯𝗲𝗹𝗹𝗲𝘀 𝗳𝗲̂𝘁𝗲𝘀 𝗱𝗲 𝗳𝗶𝗻 𝗱'𝗮𝗻𝗻𝗲́𝗲 !\n\nAvant la trêve, une mission vous attend 🎮\n\nBonnes solutions, fausses bonnes idées : saurez-vous faire les bons choix pour bâtir une ville durable et solidaire ?\n\n👉 𝗝𝗢𝗨𝗘𝗭 𝗜𝗖𝗜 : https://lnkd.in/e2EjFdRg\nRelevez le défi et passez-le à votre réseau !\n\n#BonnesFêtes #Habitat #VilleDurable",
+     "entete": "",
+     "auteur": "LogiH Normandie",
+     "reprise": null,
+     "date": "2 j",
+     "kind": [
+      "linkedInVideoComponent"
+     ],
+     "images": [
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4E05AQEkXQ6bkbrQSg/videocover-high/B4EaJ6o1qDLABM-/0/1797353857389?e=1798142400&v=beta&t=f_UYesSns13X4yLD5kQMGvVySMgY1424-PAWOhZmqfU",
+       "w": 720,
+       "h": 720
+      }
+     ],
+     "doc_pages": [],
+     "video": {
+      "url": "https://dms.licdn.com/playlist/vid/v2/D4E05AQEkXQ6bkbrQSg/mp4-720p-30fp-crf28/B4EaJ6o1qDLAB8-/0/1797353859236?e=1798142400&v=beta&t=z6CszQinc88z9akUiaeqnsG8eqPg8Z2xiYIbo0_ctBw",
+      "w": 720,
+      "h": 720,
+      "duree_ms": 64000
+     }
+    },
+    {
+     "urn": "urn:li:activity:7536369175796248576",
+     "ts": 1796810430478,
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7536369175796248576",
+     "texte": "🔑 𝟓𝟑 𝐥𝐨𝐠𝐞𝐦𝐞𝐧𝐭𝐬 𝐥𝐢𝐯𝐫𝐞́𝐬 à 𝐋𝐨𝐮𝐯𝐢𝐞𝐫𝐬 !\nDes engagements aux réalisations, LogiH Normandie, Groupe Polylogis, concrétise ses projets.\n\nAujourd’hui, nous sommes heureux de célébrer la livraison de la résidence 𝑳𝒆𝒔 𝑪𝒂𝒏𝒕𝒐𝒏𝒏𝒊𝒆𝒓𝒔 réalisée pour La Foncière Logement – Groupe Action Logement.\n🙌 Une opération qui est avant tout le fruit d’un travail collectif et d’une belle collaboration entre tous les acteurs du projet.\n\n🙏 Un grand merci à La Foncière Logement – Groupe Action Logement, et tout particulièrement à @Jean TRAN, Romain GOUJON et Marien Billard, ainsi qu’à la CASE – Communauté d’Agglomération Seine-Eure, la Ville de Louviers, les équipes de FONCIA, avec une mention spéciale pour Adeline Sauvage, sans oublier l’ensemble des entreprises, partenaires, équipes de maîtrise d’œuvre et collaborateurs qui ont contribué à cette réalisation.\n\n🏗️ Une promesse concrétisée, 53 nouveaux logements livrés et une nouvelle réalisation signée LogiH Normandie – Groupe Polylogis.\n\n#LOGIHNormandie #GroupePolylogis #Louviers #LesCantonniers #Livraison #ActionLogement #Immobilier #Logement #Normandie\n\n· Gris Souris Architecture · \n· Morgan DELAUNEY · Wilfrid LESAGE · Morgan BERTHELIN ·\n· CSAM76 · @DURANDFILS · BOMATEC · @FACADECOR · Batistyl Habitat · @EM2C · FERMATIC · MARCEL BLIN · CUILLER FRERES · SURFACHAPE · @OUESTDECO · PRC PATRIZIO · GUERIN PEINTURES RENOVATION · KONE · 2DTP · Compagnie Normande des Clôtures (CNC) · ESTUAIRE ELECTRICITE · SATEB · SOCOTEC ·",
+     "entete": "",
+     "auteur": "LogiH Normandie",
+     "reprise": null,
+     "date": "1 sem.",
+     "kind": [
+      "linkedInVideoComponent"
+     ],
+     "images": [
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4E05AQHayrwrGOP5nw/videocover-high/B4EaJWiL6MJwBM-/0/1796748134742?e=1798142400&v=beta&t=gGqTNKuyRZBJ8ON_YZtAsccbutNltytFVnO0N4sojXc",
+       "w": 1280,
+       "h": 720
+      }
+     ],
+     "doc_pages": [],
+     "video": {
+      "url": "https://dms.licdn.com/playlist/vid/v2/D4E05AQHayrwrGOP5nw/mp4-720p-30fp-crf28/B4EaJWiL6MJwB8-/0/1796748135561?e=1798142400&v=beta&t=cabadVbdAxaTY5sRnH0azydVBCliEt2_JrrSAr2DgO0",
+      "w": 1280,
+      "h": 720,
+      "duree_ms": 25833
+     }
+    }
+   ]
+  },
+  {
+   "id": 54,
+   "nom": "Immo de France Paris",
+   "url": "https://www.linkedin.com/company/immo-de-france-paris-ile-de-france/",
+   "statut": "suivie",
+   "company_id": "26125691",
+   "nom_linkedin": "IMMO DE FRANCE PARIS ILE DE FRANCE",
+   "n_trouves": 9,
+   "dernier_ts": 1797090682730,
+   "dernier_post": "5 j",
+   "actif": "OUI",
+   "n_7j": 1,
+   "posts": [
+    {
+     "urn": "urn:li:activity:7537544638937710592",
+     "ts": 1797090682730,
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7537544638937710592",
+     "texte": "Voici une partie du service Contentieux Immo de France, de sortie \"en ville\" 😊 comme j'ai l'habitude de dire et qui fait bien rire, aux pieds de la Grande Dame, pour guincher lors de notre soirée d'entreprise.\n\nDes \"Collègues de travail\", oui, mais pas seulement... C'est plus que ça, c'est un peu une fraternité de travail.\n\nToutes et tous royalement différents mais parfaitement en phase avec ce qui nous unit.\n2026, ON L'A FAIT ! \nUne année mouvementée portée par notre investissement : un succès.\n\nFiers d'être, aux côtés des équipes de gestion et de comptabilité, acteurs essentiels de la gestion de patrimoine, qui couronne 👑 à nouveau Immo de France de la marque NF HABITAT associée à la certification au profil SYNDIC SOCIALEMENT ENGAGÉ.\n\n\n✌️😎✌️",
+     "entete": "IMMO DE FRANCE PARIS ILE DE FRANCE collaborated on this",
+     "auteur": "Maud HOSPITAL",
+     "reprise": null,
+     "date": "5 j",
+     "kind": [
+      "imageComponent"
+     ],
+     "images": [
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4E22AQFAEwPQvk8PGw/feedshare-shrink_1280/B4EaJqzcASG0AI-/0/1797088199175?e=1799280000&v=beta&t=KeCf4VfhnRo8fYDqXT612id3s-d7zFqNBmmyGaFF4hA",
+       "w": 1280,
+       "h": 1699
+      }
+     ],
+     "doc_pages": [],
+     "video": null
+    },
+    {
+     "urn": "urn:li:activity:7528411405788749824",
+     "ts": 1794913150260,
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7528411405788749824",
+     "texte": "Vous travaillez dans l’immobilier ? Nous avons peut-être votre prochain poste !\nImmo de France Paris Ile de France et CPH Immobilier recrutent actuellement :\n- des principaux de copropriété expérimentés à Paris 17e\n- des Négociateurs Transaction à Chelles, Paris 5e, Paris 15e, Paris 18e, Viry et Courbevoie.\n\nEt plutôt que de simplement vous proposer de nous envoyer un CV, nous vous proposons de nous rencontrer !\nVendredi 20 novembre\n27 bis avenue de Villiers, Paris\nÀ l'occasion du Job Dating de la FNAIM du Grand Paris :\n10h – 13h : Transaction\n14h – 17h : Administration de biens\n\nVous êtes expérimenté(e), passionné(e) par votre métier et vous avez envie de découvrir de nouvelles perspectives ?\nPassez nous voir. Nous serons ravis d’échanger avec vous !\n\nEt si vous connaissez quelqu’un qui pourrait être intéressé, n’hésitez pas à partager ce post. \nTristan CADET",
+     "entete": "",
+     "auteur": "IMMO DE FRANCE PARIS ILE DE FRANCE",
+     "reprise": null,
+     "date": "1 mois",
+     "kind": [],
+     "images": [],
+     "doc_pages": [],
+     "video": null
+    }
+   ]
+  },
+  {
+   "id": 55,
+   "nom": "Plurimmo",
+   "url": "https://www.linkedin.com/company/plurimmo-promotion/",
+   "statut": "suivie",
+   "company_id": "79362145",
+   "nom_linkedin": "Plurimmo",
+   "n_trouves": 6,
+   "dernier_ts": 1796034017786,
+   "dernier_post": "2 sem.",
+   "actif": "NON",
+   "n_7j": 0,
+   "posts": []
+  },
+  {
+   "id": 56,
+   "nom": "Pluralis",
+   "url": "https://www.linkedin.com/company/pluralis-habitat/",
+   "statut": "suivie",
+   "company_id": "11458565",
+   "nom_linkedin": "Pluralis Habitat",
+   "n_trouves": 9,
+   "dernier_ts": 1797408884274,
+   "dernier_post": "1 j",
+   "actif": "OUI",
+   "n_7j": 3,
+   "posts": [
+    {
+     "urn": "urn:li:activity:7538879272946634752",
+     "ts": 1797408884274,
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538879272946634752",
+     "texte": "Faire de nos toits une source d'énergie locale dont nos locataires sont les premiers bénéficiaires, c'est conjuguer transition écologique et solidarité. ☀️\n\nÀ Ville de Voiron, 200 panneaux solaires vont alimenter 15 résidences Pluralis Habitat pour 7 500€ d'économies par an pour les locataires.\n\nC'est le pari qu'ont relevé les équipes de Karine RENARD à la Direction du patrimoine, Charline Roy, DESAULTY Charles, Yann GUÉRIN et Come Gire. Leur projet vient d'être désigné lauréat de l'Appel à projets 2026 de Sol Solidaire ! 🏆\n\nConcrètement, le toit du parking silo de la résidence #GeorgeSand va devenir une centrale solaire ⚡\n\nL'électricité qu'elle produira éclairera les halls et les escaliers de 15 résidences du quartier, soit près de 1 300 logements concernés.\n\nLes économies réalisées seront entièrement déduites des charges des locataires.\nPour accompagner ce projet, un volet pédagogique : réunions d'information avant le chantier, ateliers de lecture des factures d'énergie et animations en pied d'immeuble.\n\nMerci à Sol Solidaire, à Andre Joffre et au Groupe BPCE, ainsi qu'à Hespul et eepos qui nous accompagnent. 🤝\n\n#LogementSocial #TransitionÉnergétique #Isère #ProcivisLogementSocial\nProcivis",
+     "entete": "",
+     "auteur": "Pluralis Habitat",
+     "reprise": null,
+     "date": "1 j",
+     "kind": [
+      "imageComponent"
+     ],
+     "images": [
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4E22AQExVvGt6UN3pw/feedshare-shrink_1280/B4EaJ96vQUJoAM-/0/1797408879914?e=1799280000&v=beta&t=f4vXhlZnZYXT5BguQl-GF7x8sv55su_fFr674ozuF10",
+       "w": 800,
+       "h": 600
+      },
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4E22AQF4J3lUOjpYfg/feedshare-image-high-res/B4EaJ96v1kJoAU-/0/1797408882319?e=1799280000&v=beta&t=VDfrYIjLEoqbBAdH9i_HNudZ2PNuUdzz9_rA1WM0m6Q",
+       "w": 1080,
+       "h": 1350
+      }
+     ],
+     "doc_pages": [],
+     "video": null
+    },
+    {
+     "urn": "urn:li:activity:7538265011773681664",
+     "ts": 1797262432998,
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538265011773681664",
+     "texte": "Merci encore à tous ceux qui ont répondu présent mercredi dernier sur le stand du Groupe BPCE au Forum Energaïa pour la révélation des lauréats de notre AAP 2026.\n \nPour ceux qui n’y étaient pas, voici un coup de projecteur sur chacun des six projets d’autoconsommation collective que Sol Solidaire s’est engagé à soutenir financièrement.\n \nSix projets qui font de l’énergie solaire un véritable levier de justice sociale, en permettant aux habitants des logements sociaux de bénéficier d’une électricité moins chère.\n\nBATIGERE HABITAT Gironde Habitat Office Public de l’Habitat (OPH) Nantes Métropole Habitat Pluralis Habitat SHLMR",
+     "entete": "Pluralis Habitat reposted this",
+     "auteur": "Sol Solidaire",
+     "reprise": null,
+     "date": "3 j",
+     "kind": [
+      "documentComponent"
+     ],
+     "images": [],
+     "doc_pages": [
+      "https://media.licdn.com/dms/image/v2/D4E1FAQEtcJJweDYVyw/feedshare-document-cover-images_1920/B4EaJzz7LrKgBQ-/0/1797239323339?e=1798142400&v=beta&t=thIivCiqplSQeJcb4F4it1zBJBu3_MHAumz2tNysWPs",
+      "https://media.licdn.com/dms/image/v2/D4E1FAQEtcJJweDYVyw/feedshare-document-cover-images_1920/B4EaJzz7LrKgBQ-/1/1797239323339?e=1798142400&v=beta&t=1UB_BQUp04mo3j3OhLFkumh5YEZpam1Tig4YPMt8MbY",
+      "https://media.licdn.com/dms/image/v2/D4E1FAQEtcJJweDYVyw/feedshare-document-cover-images_1920/B4EaJzz7LrKgBQ-/2/1797239323339?e=1798142400&v=beta&t=e5qup3VkhDZmzC_SffbyrTLWVtgeDiy2NcttE319uP4"
+     ],
+     "video": null
+    }
+   ]
+  },
+  {
+   "id": 57,
+   "nom": "Groupe Procivis Ouest",
+   "url": "https://www.linkedin.com/company/groupeprocivisouest/",
+   "statut": "suivie",
+   "company_id": "12989618",
+   "nom_linkedin": "Groupe Procivis Ouest",
+   "n_trouves": 9,
+   "dernier_ts": 1796982921669,
+   "dernier_post": "6 j",
+   "actif": "OUI",
+   "n_7j": 2,
+   "posts": [
+    {
+     "urn": "urn:li:activity:7537092656288477184",
+     "ts": 1796982921669,
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7537092656288477184",
+     "texte": "🔑 À Angers, votre prochain logement n’a jamais été aussi proche !\n\nDans quelques jours, la résidence ISATYS signée par le Groupe Procivis Ouest  accueillera ses premiers propriétaires.\n\nAu cœur du quartier prisé et dynamique de la Madeleine, à proximité des écoles et des commerces, quelques belles opportunités restent à saisir pour habiter ou investir.\n\n🏡 Plus besoin d’attendre pour concrétiser votre projet immobilier !\n\n📩 Contactez nos équipes dès maintenant pour découvrir les derniers logements disponibles.\n\nhttps://lnkd.in/eGfY8Xjx\n\n#Angers #ImmobilierNeuf #ProcivisOuest #AccessionÀLaPropriété #InvestissementImmobilier\n\nYannick Borde Vincent BOUGARDIER Sylvain TOUZET Catherine BOISMARTEL Hugo Grislin Bernard GÉRARD Nicolas Moreau Amandine Blaizot Marlène Provost   CommunityManager Groupe Procivis Ouest Immobilier",
+     "entete": "Groupe Procivis Ouest reposted this",
+     "auteur": "Stéphane Chemouili",
+     "reprise": null,
+     "date": "6 j",
+     "kind": [
+      "linkedInVideoComponent"
+     ],
+     "images": [
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4E05AQFCV_f0aF-SXA/videocover-high/B4EaJgcJ9VKEBU-/0/1796914325278?e=1798142400&v=beta&t=Ju9BLoCnJdAGIzb5RY1W2DSXGJbhCPwHUdsiHkjul7U",
+       "w": 720,
+       "h": 1280
+      }
+     ],
+     "doc_pages": [],
+     "video": {
+      "url": "https://dms.licdn.com/playlist/vid/v2/D4E05AQFCV_f0aF-SXA/mp4-720p-30fp-crf28/B4EaJgcJ9VKECQ-/0/1796914326201?e=1798142400&v=beta&t=LzYkdGpWUZqWd-1k4qwJxTXaHIq_xLQq2SaqhXw13Sc",
+      "w": 720,
+      "h": 1280,
+      "duree_ms": 5700
+     }
+    },
+    {
+     "urn": "urn:li:activity:7537048595674513408",
+     "ts": 1796972416800,
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7537048595674513408",
+     "texte": "Selen, à Notre-Dame-de-Monts : une même résidence, plusieurs profils d'acquéreurs\n\nSur le littoral vendéen, la demande en logements neufs émane de profils variés : ménages qui s'installent à l'année, acquéreurs d'une résidence secondaire, investisseurs à la recherche d'un bien facile à louer. La résidence Selen, développée par Procivis Ouest Promoteur au centre de Notre-Dame-de-Monts, a été pensée pour répondre à chacun d'eux.\n\nSur les 23 appartements conçus par LT Archi, 15 restent disponibles. Les T1 bis, à partir de 159 900 € TTC, constituent une porte d'entrée accessible pour un premier investissement ou un pied-à-terre. Les T2, à partir de 169 000 € TTC, conviennent aussi bien à une résidence principale qu'à la location. Les T3, à partir de 235 400 € TTC, offrent des surfaces jusqu'à 75 m² pour une vie de famille.\n\nLa résidence, conforme à la RE2020, est éligible au PTZ et au dispositif Jeanbrun, et se prête à la location meublée. Les travaux sont en cours.\n\nEn savoir plus : https://lnkd.in/euP9eQhy",
+     "entete": "",
+     "auteur": "Groupe Procivis Ouest",
+     "reprise": null,
+     "date": "7 j",
+     "kind": [
+      "articleComponent"
+     ],
+     "images": [
+      {
+       "url": "https://media.licdn.com/dms/image/sync/v2/D4E27AQFOj5S7fM7aRg/articleshare-shrink_1280_800/B4EZniyI.gJgAY-/0/1760446420344?e=1798142400&v=beta&t=KLG_oeU_rGkGEm6gggY1NSG8rsCDw3iip4f4VUAN0lg",
+       "w": 1280,
+       "h": 720
+      }
+     ],
+     "doc_pages": [],
+     "video": null
+    }
+   ]
+  },
+  {
+   "id": 59,
+   "nom": "OFS Procivis sud",
+   "url": "https://www.linkedin.com/company/organisme-de-foncier-solidaire-procivis-sud/",
+   "statut": "suivie",
+   "company_id": "105398090",
+   "nom_linkedin": "OFS Procivis Sud",
+   "n_trouves": 7,
+   "dernier_ts": 1797370436389,
+   "dernier_post": "2 j",
+   "actif": "OUI",
+   "n_7j": 1,
+   "posts": [
+    {
+     "urn": "urn:li:activity:7538718010828820480",
+     "ts": 1797370436389,
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538718010828820480",
+     "texte": "🏡 ATELIER ACCESSION SOCIALE \"LE BAIL REEL SOLIDAIRE : DE L'ANALYSE CHIFFREE A LA REALITE OPERATIONNELLE\nLe 11 décembre, l’AR Hlm PACA & Corse a réuni les organismes de logement social à l’occasion de son Atelier Accession Sociale, consacré au Bail Réel Solidaire (BRS).\nDans un contexte de tension sur les marchés immobiliers et de difficultés croissantes d’accès à la propriété, le BRS constitue un véritable levier pour proposer une offre de logements durablement abordables sur nos territoires.\n \nCette rencontre s’est articulée autour de deux temps forts :\n📊 Un éclairage national et régional, avec l’intervention de l’Union sociale pour l’habitat et de l’Observatoire de Foncier Solidaire France sur les chiffres clés de l’accession sociale et les dynamiques de développement du BRS. \n🏗️ Un retour d’expérience opérationnel, avec la présentation de l’Immeuble Idéal à Marseille par l’OFS Procivis Sud. Une opération innovante qui invite à repenser les modes de conception des logements et à placer les attentes et les besoins des accédants au cœur des projets.\n \nCette rencontre a permis de croiser les regards, de partager les pratiques et d’échanger sur les leviers de développement de l’accession sociale à la propriété en région PACA.\n \nUn grand merci à nos intervenants pour la qualité de leurs présentations ainsi qu’à l’ensemble des participants pour la richesse des échanges !🙏\n\nContact : Thalia Raymond, chargée de mission Maîtrise d'Ouvrage et Patrimoine - traymond@arhlmpacacorse.com\n\n#accessionsociale #BRS #bailleurssociaux #échanges #pratiques",
+     "entete": "OFS Procivis Sud reposted this",
+     "auteur": "ARHLM PACA & CORSE",
+     "reprise": null,
+     "date": "2 j",
+     "kind": [
+      "imageComponent"
+     ],
+     "images": [
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4E22AQFtMvFfbBiwnA/feedshare-image-high-res/B4EaJ5Upn0IkAY-/0/1797331786679?e=1799280000&v=beta&t=0ert-upFIO6N_afhVqJZY3Qsc52-2VM7acmBTW67K-4",
+       "w": 2048,
+       "h": 1536
+      }
+     ],
+     "doc_pages": [],
+     "video": null
+    },
+    {
+     "urn": "urn:li:activity:7524881975292313600",
+     "ts": 1794071668456,
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7524881975292313600",
+     "texte": "Ce samedi nos équipes se sont rendues aux portes ouvertes de @Saint-Cyr-sur-Mer. Le soleil était de la partie du matin jusqu'en fin d'après-midi, et les visiteurs aussi. Souvent venus en famille, ils ont découvert sur place l'emplacement du futur programme, chemin du Sauvet, et l'implantation du bâtiment.\n\nBeaucoup de projets de vie concrets, de familles qui veulent s'installer durablement dans la commune et pour qui le bail réel solidaire OFS Procivis Sud rend cet achat possible.\n\nMerci aux équipes de la Caisse d'Epargne CEPAC venues nous épauler toute la journée. Leur présence a permis à chacun de faire un premier point sur son financement.\n\nMerci à tous ceux qui ont fait le déplacement !\n\n#BRS #AccessionAbordable #SaintCyrSurMer #Logement Pierre LE JEUNE Mehdi Landolsi Louise Burteaux Bernard PIERI",
+     "entete": "OFS Procivis Sud reposted this",
+     "auteur": "Procivis Provence",
+     "reprise": null,
+     "date": "1 mois",
+     "kind": [
+      "imageComponent"
+     ],
+     "images": [
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4E22AQERcoO7Ybwofg/feedshare-image-high-res/B4EaG2vAUYJgAU-/0/1794067148173?e=1799280000&v=beta&t=ej4DDckGj-raEoOKFl7vxkZ-Y9YWUj4wIFIRwDlPB4k",
+       "w": 2048,
+       "h": 1536
+      },
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4E22AQHroKnbobzZJA/feedshare-image-high-res/B4EaG2u_ILGkAQ-/0/1794067139714?e=1799280000&v=beta&t=VbgnGU8wnLhOeOU1h3RIkEmsqGX58_u6OvwmwlwkYbg",
+       "w": 2048,
+       "h": 1536
+      },
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4E22AQHcv4Nx7XPzFg/feedshare-shrink_1280/B4EaG2u_0TJgAI-/0/1794067145200?e=1799280000&v=beta&t=GWylELKPp550dBkHzaIkjyw9oKEKUZgk_rNwJiHsJgE",
+       "w": 1280,
+       "h": 1707
+      }
+     ],
+     "doc_pages": [],
+     "video": null
+    }
+   ]
+  },
+  {
+   "id": 60,
+   "nom": "IMMO DE FRANCE AIN",
+   "url": "https://www.linkedin.com/company/immo-de-france-ain/",
+   "statut": "suivie",
+   "company_id": "18670351",
+   "nom_linkedin": "IMMO de France Ain",
+   "n_trouves": 9,
+   "dernier_ts": 1797014276839,
+   "dernier_post": "6 j",
+   "actif": "OUI",
+   "n_7j": 1,
+   "posts": [
+    {
+     "urn": "urn:li:activity:7537224169403531264",
+     "ts": 1797014276839,
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7537224169403531264",
+     "texte": "🔑 Une belle rencontre et une page qui se tourne à Bourg-en-Bresse !\n\nUne seule visite et un mois auront suffi pour écrire la suite de l’histoire de cet appartement au Genève Kennedy. Comme quoi, quand c’est le bon endroit pour la bonne personne, le coup de cœur est immédiat !\n\nUn immense merci aux vendeurs pour leur confiance tout au long de ce projet, et toutes mes félicitations à l’acheteuse pour ce nouveau départ. C’est toujours un vrai bonheur d’accompagner de si belles étapes de vie 🤝✨\n\nVous aussi, vous avez un projet immobilier en tête ? L’équipe IMMO DE FRANCE est là pour en discuter avec vous.\n\n#Vendu #BourgEnBresse #ain #Merci #NouveauDepart IMMO de France Ain",
+     "entete": "IMMO de France Ain reposted this",
+     "auteur": "Quentin MOISSON",
+     "reprise": null,
+     "date": "6 j",
+     "kind": [
+      "imageComponent"
+     ],
+     "images": [
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4E22AQFFXa14DfvqAQ/feedshare-image-high-res/B4EaJmG6I1KwAU-/0/1797009417013?e=1799280000&v=beta&t=-Zs1wefIV3D9k8dnwFf0vf7twbx_ITFjU6rHRGXGkB4",
+       "w": 1080,
+       "h": 1350
+      }
+     ],
+     "doc_pages": [],
+     "video": null
+    },
+    {
+     "urn": "urn:li:activity:7534686579450150915",
+     "ts": 1796409268248,
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7534686579450150915",
+     "texte": "🤝 Une belle page qui se tourne en centre-ville de Bourg-en-Bresse !\n\nGrâce à une belle synergie d’équipe, ce T2 meublé de 44,26 m², lumineux et vendu loué dans un secteur recherché, a été vendu avec Anthony.\n\nFélicitations aux vendeurs et au nouvel acquéreur pour cette belle acquisition ! 🥂\n\nVous envisagez de vendre ou d’investir à Bourg-en-Bresse ? L’agence IMMO DE FRANCE vous accompagne. 💬\n\n#Immobilier #BourgEnBresse #Vendu #ain #investissementimmobilier IMMO de France Ain",
+     "entete": "IMMO de France Ain reposted this",
+     "auteur": "Quentin MOISSON",
+     "reprise": null,
+     "date": "1 sem.",
+     "kind": [
+      "imageComponent"
+     ],
+     "images": [
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4D22AQE5-oV_VNduug/feedshare-image-high-res/B4DaJCJLn9JcAQ-/0/1796406033198?e=1799280000&v=beta&t=xsepjimGF9KNCzciRjHgktrlSV1yssTkbU3gQ3KZ12s",
+       "w": 1080,
+       "h": 1350
+      }
+     ],
+     "doc_pages": [],
+     "video": null
+    }
+   ]
+  },
+  {
+   "id": 61,
+   "nom": "SLCI",
+   "url": "https://www.linkedin.com/company/slci-groupe/",
+   "statut": "suivie",
+   "company_id": "10508008",
+   "nom_linkedin": "SLCI Groupe",
+   "n_trouves": 9,
+   "dernier_ts": 1796719058007,
+   "dernier_post": "1 sem.",
+   "actif": "NON",
+   "n_7j": 0,
+   "posts": []
+  },
+  {
+   "id": 62,
+   "nom": "Maisons Axial",
+   "url": "https://www.linkedin.com/company/maisons-axial/",
+   "statut": "suivie",
+   "company_id": "5714573",
+   "nom_linkedin": "MAISONS AXIAL SAS",
+   "n_trouves": 9,
+   "dernier_ts": 1795445781818,
+   "dernier_post": "3 sem.",
+   "actif": "NON",
+   "n_7j": 0,
+   "posts": []
+  },
+  {
+   "id": 63,
+   "nom": "SEFI Lotissement",
+   "url": "https://www.linkedin.com/company/sefi-terrains/",
+   "statut": "suivie",
+   "company_id": "106881496",
+   "nom_linkedin": "SEFI Terrains",
+   "n_trouves": 9,
+   "dernier_ts": 1791557354146,
+   "dernier_post": "2 mois",
+   "actif": "NON",
+   "n_7j": 0,
+   "posts": []
+  },
+  {
+   "id": 64,
+   "nom": "SLCI Promotion",
+   "url": "https://www.linkedin.com/company/slcipromotion/",
+   "statut": "suivie",
+   "company_id": "106884458",
+   "nom_linkedin": "SLCI Promotion",
+   "n_trouves": 9,
+   "dernier_ts": 1796719011860,
+   "dernier_post": "1 sem.",
+   "actif": "NON",
+   "n_7j": 0,
+   "posts": []
+  },
+  {
+   "id": 65,
+   "nom": "Régie Simonneau",
+   "url": "https://www.linkedin.com/company/r%C3%A9gie-simonneau-lyon/",
+   "statut": "suivie",
+   "company_id": "101593878",
+   "nom_linkedin": "Régie Simonneau",
+   "n_trouves": 9,
+   "dernier_ts": 1796920251401,
+   "dernier_post": "1 sem.",
+   "actif": "LIMITE",
+   "n_7j": 0,
+   "posts": [
+    {
+     "urn": "urn:li:activity:7536829798132908032",
+     "ts": 1796920251401,
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7536829798132908032",
+     "texte": "Remise des prix du concours des 220 ans de la Régie Simonneau 🏆\n\n🎉 Pour clôturer notre concours anniversaire, nous avons accueilli les gagnants lors d'un cocktail de remise des prix 🥂 dans notre agence de la place Maréchal Lyautey, à Lyon 6e.\n\n🎁 Au programme : remise des chèques cadeaux de 220 € à dépenser chez nos commerçants partenaires, et du gros lot, un bon de 920 € à la table de Paul Bocuse 🍽️ Félicitations à tous nos gagnants 👏\n\n🤝 Ce concours, nous l'avons voulu à notre image : un ancrage fort dans notre quartier et des liens durables avec celles et ceux qui le font vivre. Un grand merci à nos commerçants partenaires pour leur engagement à nos côtés :\n• N20. – prêt-à-porter homme\n• Les Audacieuses – coiffeur\n• Tourtiller – pâtissier\n• Vignes & Vins – cave\n• Nomad et Sens – spa\n• O'kiosque – fleuriste\n• Affaires à suivre... – prêt-à-porter femme\n\n✨ Merci également à toute l'équipe pour ce beau moment de convivialité. 220 ans, et toujours la même envie d'avancer avec vous ❤️\n\nSylvain RICHERD, nicolas desmaris, Caroline Guinamard- Cohen, Benoît MONGET, Arthur Cerveau, Benoît de Montgrand, Emmanuel Augerd, Kamel Aoudia, Pierre BONNET\n\n#RégieSimonneau #220ans #Lyon #Immobilier #CommerceLocal #Lyon6",
+     "entete": "",
+     "auteur": "Régie Simonneau",
+     "reprise": null,
+     "date": "1 sem.",
+     "kind": [
+      "imageComponent"
+     ],
+     "images": [
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4E10AQH1C-4EFVs56g/image-shrink_1280/B4EaJgyscIJsAY-/0/1796920232025?e=1798142400&v=beta&t=wYQUclfg0M82RtAjKR0A50KIA2bOeMgVD4vCtRhOVhg",
+       "w": 1080,
+       "h": 1440
+      },
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4E10AQHCX9tbGKmV4g/image-shrink_1280/B4EaJgysfOKgAg-/0/1796920232231?e=1798142400&v=beta&t=99M2MXg7bkfmrgGd0gqpB2Sjwk3weR1bX9CS5HmhhAE",
+       "w": 1080,
+       "h": 1440
+      },
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4E10AQH0nZnIbnrZdA/image-shrink_1280/B4EaJgysanKEAc-/0/1796920232013?e=1798142400&v=beta&t=hw1c8peXRu2-swG5LGL6BQtmUbXPfh_98Tbu7oJoiac",
+       "w": 1080,
+       "h": 1440
+      },
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4E10AQFaTHUbHtwCpQ/image-shrink_1280/B4EaJgysfzLAAc-/0/1796920232362?e=1798142400&v=beta&t=gKDFDFvP3P2_qanCvWymXrfKFNMxPwv4jHJWnpUyAUE",
+       "w": 1080,
+       "h": 1440
+      },
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4E10AQG1AIrjesvRtQ/image-shrink_1280/B4EaJgysZTKEAg-/0/1796920231926?e=1798142400&v=beta&t=DjRZb7yG1C_-DiYseMBpMAREBPXiP3eds2sMrTss40A",
+       "w": 1080,
+       "h": 1440
+      },
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4E10AQGxPECnjGoSjQ/image-shrink_1280/B4EaJgysdpKgAY-/0/1796920232154?e=1798142400&v=beta&t=E73i285bCHpVFC4aPyNJigc3hlzbKpnvSwPVxP7Y3ns",
+       "w": 1080,
+       "h": 1440
+      },
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4E10AQG5aGJVsHIA-g/image-shrink_1280/B4EaJgyseTKEAY-/0/1796920232210?e=1798142400&v=beta&t=vPSIyNIPMo_FQwle-bqkrVsP2qlZqe94JggdTt28gJ4",
+       "w": 1080,
+       "h": 1440
+      }
+     ],
+     "doc_pages": [],
+     "video": null
+    },
+    {
+     "urn": "urn:li:activity:7536367849817362433",
+     "ts": 1796810114340,
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7536367849817362433",
+     "texte": "DPE : de F à D, un appartement rénové et reloué 🏛️\n\nQuand le locataire est parti, ce logement du Vieux Lyon avait un DPE classé F. Les conséquences étaient lourdes pour la propriétaire : loyer gelé et interdiction de le louer à partir de 2028.\n\nFace à ce type de situation, nos gestionnaires suivent toujours la même méthode :\n🔎 Le diagnostic : un DPE projeté pour savoir exactement quels travaux sont utiles\n🛠️ Le programme : ici, l'isolation des murs et des plafonds\n🤝 Le pilotage : consultation des artisans, devis validé avec le propriétaire, visites régulières sur le chantier, réception des travaux\n📄 Le résultat : un nouveau DPE, ici classé D ✅\n\nL'appartement est aujourd'hui reloué dans de bonnes conditions, avec un loyer revalorisé.\n\nC'est ainsi que nous accompagnons chacun de nos clients : nous les conseillons, pilotons les travaux, assurons le suivi technique et valorisons leur patrimoine sur le long terme.\n\n👏 Bravo à Lorene Valentin, gestionnaire gérance, qui a mené ce projet de bout en bout !\n\nVotre logement est classé E, F ou G ? Parlons-en 👇\nhttps://lnkd.in/ebwDkBvB\n\nCaroline Guinamard- Cohen, Sylvain RICHERD\n\n#GestionLocative #DPE #RénovationÉnergétique #Lyon #VieuxLyon #Patrimoine #Immobilier #RégieSimonneau",
+     "entete": "",
+     "auteur": "Régie Simonneau",
+     "reprise": null,
+     "date": "1 sem.",
+     "kind": [
+      "documentComponent"
+     ],
+     "images": [],
+     "doc_pages": [
+      "https://media.licdn.com/dms/image/v2/D4E10AQFeFDSpzfgKCQ/ads-document-cover-images_1920/B4EaJaOj_DHgBE-/0/1796810099103?e=1798142400&v=beta&t=tZ8JIyy1duxlSElmVrS882EYWUgwUGi1wkU9sh1cdIE",
+      "https://media.licdn.com/dms/image/v2/D4E10AQFeFDSpzfgKCQ/ads-document-cover-images_1920/B4EaJaOj_DHgBE-/1/1796810099103?e=1798142400&v=beta&t=3Xw-3zPRNwiGHZZKBfE9nhEtNCQuF-kI4AcMfwvB5YA",
+      "https://media.licdn.com/dms/image/v2/D4E10AQFeFDSpzfgKCQ/ads-document-cover-images_1920/B4EaJaOj_DHgBE-/2/1796810099103?e=1798142400&v=beta&t=pOk8kTu-jY8mbmteLiS1Q5AAHW3kKsHqGR-4bpWyDak"
+     ],
+     "video": null
+    }
+   ]
+  },
+  {
+   "id": 66,
+   "nom": "Régie Lescuyer et associés",
+   "url": "https://www.linkedin.com/company/regie-lescuyer/",
+   "statut": "suivie",
+   "company_id": "103506038",
+   "nom_linkedin": "Régie Lescuyer & Associés",
+   "n_trouves": 9,
+   "dernier_ts": 1792416438782,
+   "dernier_post": "2 mois",
+   "actif": "NON",
+   "n_7j": 0,
+   "posts": []
+  },
+  {
+   "id": 67,
+   "nom": "Groupe Tisserin",
+   "url": "https://www.linkedin.com/company/groupe-tisserin/",
+   "statut": "suivie",
+   "company_id": "8657037",
+   "nom_linkedin": "Groupe Procivis Nord",
+   "n_trouves": 9,
+   "dernier_ts": 1795596049688,
+   "dernier_post": "3 sem.",
+   "actif": "NON",
+   "n_7j": 0,
+   "posts": []
+  },
+  {
+   "id": 68,
+   "nom": "TISSERIN Maisons Individuelles",
+   "url": "https://www.linkedin.com/company/tisserin-maison-individuelle/",
+   "statut": "suivie",
+   "company_id": "108565892",
+   "nom_linkedin": "Tisserin Maison Individuelle",
+   "n_trouves": 5,
+   "dernier_ts": 1790240809851,
+   "dernier_post": "3 mois",
+   "actif": "NON",
+   "n_7j": 0,
+   "posts": []
+  },
+  {
+   "id": 72,
+   "nom": "Nacarat",
+   "url": "https://www.linkedin.com/company/nacarat/",
+   "statut": "suivie",
+   "company_id": "461710",
+   "nom_linkedin": "Nacarat",
+   "n_trouves": 9,
+   "dernier_ts": 1795709330784,
+   "dernier_post": "3 sem.",
+   "actif": "NON",
+   "n_7j": 0,
+   "posts": []
+  },
+  {
+   "id": 73,
+   "nom": "Tisserin Habitat",
+   "url": "https://www.linkedin.com/company/tisserin-habitat/",
+   "statut": "suivie",
+   "company_id": "16179343",
+   "nom_linkedin": "Tisserin Habitat",
+   "n_trouves": 9,
+   "dernier_ts": 1795878987876,
+   "dernier_post": "3 sem.",
+   "actif": "NON",
+   "n_7j": 0,
+   "posts": []
+  },
+  {
+   "id": 74,
+   "nom": "Tisserin Promotion",
+   "url": "https://www.linkedin.com/company/tisserin-promotion/",
+   "statut": "suivie",
+   "company_id": "16178182",
+   "nom_linkedin": "Tisserin Promotion",
+   "n_trouves": 9,
+   "dernier_ts": 1797428375691,
+   "dernier_post": "1 j",
+   "actif": "OUI",
+   "n_7j": 3,
+   "posts": [
+    {
+     "urn": "urn:li:activity:7538961025874837504",
+     "ts": 1797428375691,
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538961025874837504",
+     "texte": "𝐏𝐫𝐨𝐦𝐞𝐬𝐬𝐞 𝐭𝐞𝐧𝐮𝐞. 🥇\n\nIl y a quelques jours, notre PDG Ludovic MONTAUDON comparait nos 5 Pyramides d'Argent régionales aux 5 couronnes nationales de Miss France gagnées par le Nord-Pas-de-Calais. Il espérait « 𝑐ℎ𝑎𝑛𝑔𝑒𝑟 𝑑𝑒 𝑚𝑒́𝑡𝑎𝑙… 𝑒𝑡 𝑑𝑒 𝑑𝑖𝑚𝑒𝑛𝑠𝑖𝑜𝑛 ».\n\nC'est fait. Tisserin Promotion remporte la Pyramide d'Or 2026 dans la catégorie Bâtiment Bas Carbone pour L'Écrin – Le Domaine de la Plaine, remise par la FPI FRANCE - Fédération des Promoteurs Immobiliers de France et parrainée par EDF.\n\n83 logements, labellisés Passivhaus, récompensés pour leur ambition environnementale, leur performance énergétique et la qualité de vie proposée à leurs futurs habitants.\n\nCette distinction vient saluer notre engagement à placer la performance énergétique, la qualité d’usage et le confort au cœur de notre projet d’entreprise 𝐇𝐀𝐁𝐈𝐓𝐄𝐑 𝐁𝐲 𝐓𝐢𝐬𝐬𝐞𝐫𝐢𝐧.\n\nCe prix, on le partage avec tous ceux qui ont rendu ce projet possible :\n\nAlexandrine CARLIER, Simon Way, Dimitri Vienco et Damien Wallerick\n.Urbaniste : CABINET MAES · Architecte : DDP Agence Delassus - Dumoulin - Prévost Architecture, Recherche et Développement · Bureaux d'études : Projex Ingénierie, Diagobat et EQUIPE INGENIERIE · VRD : P2L Ingénierie · Paysagiste : 𝐄𝐌𝐀 · Bailleur : Clésence David LARBODIE , Olivier MONS, Fabrice DOMER\n\nLe Nord-Pas-de-Calais avait déjà sa couronne nationale. Il a maintenant sa pyramide. 👑\n\n#PyramidesDOr #FPI #BasCarbone #Immobilier #TisserinPromotion #HautsDeFrance",
+     "entete": "",
+     "auteur": "Tisserin Promotion",
+     "reprise": null,
+     "date": "1 j",
+     "kind": [
+      "imageComponent"
+     ],
+     "images": [
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4E22AQExnyHHEQbrGw/feedshare-image-high-res/B4EaJ_FGjaKEAY-/0/1797428374074?e=1799280000&v=beta&t=HIubRxfnf7IOJ8zjIsbdqVNUjEkFoKzbOWqe-IK4-L4",
+       "w": 896,
+       "h": 1119
+      },
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4E22AQFry1w48Kyoqw/feedshare-shrink_1280/B4EaJ_FGjZKwAI-/0/1797428374050?e=1799280000&v=beta&t=NHQ_MaA1aGfkR4jlL6VGya8FbjM8Ix2Lawub_gWgS1U",
+       "w": 1024,
+       "h": 768
+      }
+     ],
+     "doc_pages": [],
+     "video": null
+    },
+    {
+     "urn": "urn:li:activity:7538958644688715779",
+     "ts": 1797427807972,
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538958644688715779",
+     "texte": "LE VERDICT EST TOMBE ! \nCette année, on a décroché deux couronnes : celle de Miss… et la Pyramide d’Or ! 👑",
+     "entete": "",
+     "auteur": "Tisserin Promotion",
+     "reprise": {
+      "auteur": "Ludovic MONTAUDON",
+      "texte": "Ils pensaient avoir le titre de première Dauphine, ils ont finalement attrapé la couronne. \n\nBravo à Stéphane Mazuy et à ses équipes de Tisserin Promotion pour ce premier trophée national !\n\nIl vient récompenser le travail de ces dernières années : il y a moins de 6 ans, ils fabriquaient des maisons sous la marque Pierre et Territoires de France Nord, ils réalisent aujourd’hui des immeubles passifs dans la Métropole lilloise, en accord avec le projet d’entreprise du groupe, et en pleine période de crise s’il vous plaît.\n\nCe trophée, c’est d’abord leur travail, la confiance de nos partenaires et l’envie de faire des projets utiles et bien ancrés sur nos territoires.\n\nMerci à la FPI FRANCE - Fédération des Promoteurs Immobiliers de France pour cette distinction, et bravo à toutes celles et ceux qui font avancer l’aventure chaque jour !"
+     },
+     "date": "1 j",
+     "kind": [
+      "imageComponent"
+     ],
+     "images": [
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4E22AQFnewFPs3XRKg/feedshare-image-high-res/B4EaJ_AaHAHEAU-/0/1797427143396?e=1799280000&v=beta&t=Sk9ZLLPirnlVty7g6oOaQf11pVxaiMRGUak0gtVB7Vo",
+       "w": 1200,
+       "h": 1500
+      }
+     ],
+     "doc_pages": [],
+     "video": null
+    }
+   ]
+  },
+  {
+   "id": 75,
+   "nom": "VALRIM",
+   "url": "https://www.linkedin.com/company/groupe-valrim/",
+   "statut": "suivie",
+   "company_id": "13063151",
+   "nom_linkedin": "GROUPE VALRIM",
+   "n_trouves": 9,
+   "dernier_ts": 1797436876243,
+   "dernier_post": "1 j",
+   "actif": "OUI",
+   "n_7j": 2,
+   "posts": [
+    {
+     "urn": "urn:li:activity:7538996679774048257",
+     "ts": 1797436876243,
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538996679774048257",
+     "texte": "📢 Nous recrutons !\n\nDans le cadre de notre développement, nous recherchons de nouveaux talents pour rejoindre nos équipes :\n\n🔹 Gestionnaire de Copropriétés (H/F) – au sein de Immo de France Goudard Patot à Annonay\n👉https://hubs.li/Q04HHP3w0\n\n🔹 Gestionnaire de Copropriétés (H/F) - au sein du Domaine de l'Immobilier Viennois à Vienne\n👉https://hubs.li/Q04HHPZG0\n\n🔹 Assistant Syndic (H/F) – au sein du Domaine de l'Immobilier Viennois à Vienne\n👉https://hubs.li/Q04HHQNP0\n\n🔹 Gestionnaire de Copropriétés (H/F) – pour Immo de France Bellerive\n👉https://hubs.li/Q04HHPZH0\n\nVous êtes motivé(e), dynamique et souhaitez évoluer dans un environnement stimulant ? Ces opportunités sont faites pour vous !",
+     "entete": "",
+     "auteur": "GROUPE VALRIM",
+     "reprise": null,
+     "date": "1 j",
+     "kind": [
+      "documentComponent"
+     ],
+     "images": [],
+     "doc_pages": [
+      "https://media.licdn.com/dms/image/v2/D5610AQGTajqquPTzfg/ads-document-cover-images_1920/B56aJ_lhNYGgBA-/0/1797436873365?e=1798142400&v=beta&t=xKfZDFWf4X5s1FcfHOAEXFpL80JATySfPXspq-ivJgU"
+     ],
+     "video": null
+    },
+    {
+     "urn": "urn:li:activity:7538271804545650688",
+     "ts": 1797264052521,
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538271804545650688",
+     "texte": "💗 Octobre Rose : Immo de France mobilisé pour une belle cause solidaire ! 💗\n \nTout au long du mois d’octobre, les agences Immo de France Valrim se sont mobilisées dans le cadre d’Octobre Rose.\n \nGrâce à une belle dynamique commerciale tout au long du mois et à l’engagement de nos équipes, nous avons eu le plaisir de remettre un chèque de 2 085 € à l’association ACC26 – Agir Contre le Cancer.\n \nUne belle fierté collective et une façon concrète de donner du sens à notre engagement, en mettant notre énergie au service d'une cause qui nous concerne tous. 🎀\n \nAu-delà de cette action solidaire, c'est aussi l'occasion de rappeler l'importance du dépistage précoce : un geste essentiel qui peut sauver des vies.",
+     "entete": "",
+     "auteur": "GROUPE VALRIM",
+     "reprise": null,
+     "date": "3 j",
+     "kind": [
+      "imageComponent"
+     ],
+     "images": [
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4D10AQFFtZpC3ZZMdg/image-shrink_1280/B4DaJ1SPmpI4Ak-/0/1797264047560?e=1798142400&v=beta&t=JNYy0NKZKNtrt4zx4dlCyf6FdinnDqXQ6a9gWBo-Keo",
+       "w": 1280,
+       "h": 1454
+      }
+     ],
+     "doc_pages": [],
+     "video": null
+    }
+   ]
+  },
+  {
+   "id": 76,
+   "nom": "Maisons Liberté",
+   "url": "https://www.linkedin.com/showcase/maisons-libert%C3%A9---groupe-valrim/",
+   "statut": "suivie",
+   "company_id": "69900990",
+   "nom_linkedin": "Maisons Liberté - Groupe Valrim",
+   "n_trouves": 9,
+   "dernier_ts": 1797264053671,
+   "dernier_post": "3 j",
+   "actif": "OUI",
+   "n_7j": 1,
+   "posts": [
+    {
+     "urn": "urn:li:activity:7538271809368911872",
+     "ts": 1797264053671,
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538271809368911872",
+     "texte": "🏡 Construire sa maison, c’est aussi faire les bons choix pour son confort ! 🌡️\n\nPompe à chaleur, plancher chauffant, radiateurs à inertie… Face aux différentes solutions, pas toujours facile de savoir quel chauffage choisir !\n\nEt si le meilleur choix était tout simplement celui qui correspond à votre maison, votre mode de vie et votre budget ?\n\nAvec la réglementation RE2020, les maisons neuves sont pensées pour être plus économes en énergie, sans compromis sur le confort. 🌿\n\nChez Maisons Liberté, nous vous accompagnons à chaque étape pour imaginer une maison confortable, performante et adaptée à vos besoins.\n\n📞 Vous avez un projet de construction ? Contactez-nous au 04 75 82 77 20\n\n🔗 https://hubs.li/Q04GVC950",
+     "entete": "",
+     "auteur": "Maisons Liberté - Groupe Valrim",
+     "reprise": null,
+     "date": "3 j",
+     "kind": [
+      "documentComponent"
+     ],
+     "images": [],
+     "doc_pages": [
+      "https://media.licdn.com/dms/image/v2/D4D10AQH4vHRqWkZ8Gg/ads-document-cover-images_1920/B4DaJ1SQLFJABE-/0/1797264051004?e=1798142400&v=beta&t=SLyxMejRsUxJz2oXFTSOCLMbRfy2l95z4VAD7mnlnWo",
+      "https://media.licdn.com/dms/image/v2/D4D10AQH4vHRqWkZ8Gg/ads-document-cover-images_1920/B4DaJ1SQLFJABE-/1/1797264051004?e=1798142400&v=beta&t=9aAy9bk3uDiKnSgIKgHvQhvx2yHGmerJaKHHQoACVlc",
+      "https://media.licdn.com/dms/image/v2/D4D10AQH4vHRqWkZ8Gg/ads-document-cover-images_1920/B4DaJ1SQLFJABE-/2/1797264051004?e=1798142400&v=beta&t=kLn8RARwCMZwloHP-XbM0o8TSAOwfdHxY8tIzjhPt4g"
+     ],
+     "video": null
+    },
+    {
+     "urn": "urn:li:activity:7535734983668326400",
+     "ts": 1796659227292,
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7535734983668326400",
+     "texte": "🏡 ET SI VOTRE FUTURE MAISON SE TROUVAIT À CLAIX (38) ? 🌿\n\nVous rêvez de faire construire une maison qui vous ressemble, dans un cadre agréable aux portes de Grenoble ?\n\n📍 Découvrez notre nouveau programme à Claix (38) avec seulement 5 parcelles viabilisées pour concrétiser votre projet de construction !\n\n🎁 OFFRE DE FIN D'ANNEE : 5 000 € DE REMISE sur votre projet terrain + maison, jusqu'au 31 décembre 2026 !*\n\n💚 C'est le moment de donner vie à votre projet immobilier !\n\n📞 04 75 82 77 20\n📩 contact@maisons-liberte.com\n🌐 https://hubs.li/Q04GVBsJ0\n\nVoir conditions en agences, valable jusqu'au 31/12/2026.",
+     "entete": "",
+     "auteur": "Maisons Liberté - Groupe Valrim",
+     "reprise": null,
+     "date": "1 sem.",
+     "kind": [
+      "documentComponent"
+     ],
+     "images": [],
+     "doc_pages": [
+      "https://media.licdn.com/dms/image/v2/D4D10AQGAh-FTOAm3ZQ/ads-document-cover-images_1920/B4DaJRPBg7KoBA-/0/1796659225489?e=1798142400&v=beta&t=X5mfdtow-F32-B3RR1uU6tlzj_9lawRF7x4Zb69UAAU",
+      "https://media.licdn.com/dms/image/v2/D4D10AQGAh-FTOAm3ZQ/ads-document-cover-images_1920/B4DaJRPBg7KoBA-/1/1796659225489?e=1798142400&v=beta&t=E7RoOAMHtd_EhbVO2nlGdEYUQUum_5ku5DFAzj93UNE",
+      "https://media.licdn.com/dms/image/v2/D4D10AQGAh-FTOAm3ZQ/ads-document-cover-images_1920/B4DaJRPBg7KoBA-/2/1796659225489?e=1798142400&v=beta&t=46T_NYebaGTIeVIHtiZqOnnfBsJvCYuQNU0NBb0PIzE"
+     ],
+     "video": null
+    }
+   ]
+  },
+  {
+   "id": 77,
+   "nom": "Valrim aménagement",
+   "url": "https://www.linkedin.com/showcase/valrim-am%C3%A9nagement/",
+   "statut": "suivie",
+   "company_id": "72255431",
+   "nom_linkedin": "Valrim Aménagement",
+   "n_trouves": 9,
+   "dernier_ts": 1797264054394,
+   "dernier_post": "3 j",
+   "actif": "OUI",
+   "n_7j": 1,
+   "posts": [
+    {
+     "urn": "urn:li:activity:7538271812401590272",
+     "ts": 1797264054394,
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538271812401590272",
+     "texte": "🏡 Et si votre future maison prenait vie à Puygiron ? 🌿\n\nEnvie de devenir propriétaire et de construire une maison qui vous ressemble ?\n\n📍 À Puygiron, dans la Drôme, profitez d'un cadre de vie agréable pour concrétiser votre projet de construction !\n\n✨ Les dernières parcelles sont encore disponibles :\n\n📐 Terrains de 325 m² à 715 m²\n💰 À partir de 74 000 €\n\nUn terrain, une maison à votre image et un nouveau chapitre à écrire !\n\n👉 https://hubs.li/Q04GBxy_0\n\n📞 04 75 00 75 80 – Notre équipe est à votre écoute pour vous accompagner dans votre projet !",
+     "entete": "",
+     "auteur": "Valrim Aménagement",
+     "reprise": null,
+     "date": "3 j",
+     "kind": [
+      "imageComponent"
+     ],
+     "images": [
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4D10AQEc-kRBYm8Rlg/image-shrink_1280/B4DaJ1SQEFIIAY-/0/1797264048707?e=1798142400&v=beta&t=z5OQN3TrzkInZUJS1MhklOmUpPJ1YSLT-GfsDO3j_xE",
+       "w": 1080,
+       "h": 1080
+      }
+     ],
+     "doc_pages": [],
+     "video": null
+    },
+    {
+     "urn": "urn:li:activity:7535735631650557953",
+     "ts": 1796659381783,
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7535735631650557953",
+     "texte": "🌿 Et si votre prochain chapitre commençait au Clos Valentin ? 🏡\n \nImaginez votre future maison, un jardin rien qu’à vous, des moments en famille et le plaisir de profiter d’un environnement paisible, au cœur d’un cadre naturel privilégié…\nBienvenue au Clos Valentin, à Saint-Prim (38) !\n \nUn lotissement à taille humaine, niché entre champs et collines, où calme, verdure et qualité de vie se rencontrent. 🌳\n \n✨ Votre projet de maison commence ici :\n- 8 terrains à bâtir disponibles\n- Des surfaces de 470 à 920 m²\n- Des prix à partir de 115 000 €\n \n📞 Parlons de votre projet !  Contactez-nous au 04 75 44 04 77 ou au 06 10 53 62 60.\n🔗 Découvrez le programme : https://hubs.li/Q04GtJW90",
+     "entete": "",
+     "auteur": "Valrim Aménagement",
+     "reprise": null,
+     "date": "1 sem.",
+     "kind": [
+      "linkedInVideoComponent"
+     ],
+     "images": [],
+     "doc_pages": [],
+     "video": {
+      "url": "https://dms.licdn.com/playlist/vid/v2/D4D10AQFMMJqi_MbY_w/mp4-720p-30fp-crf28/B4DaJRPK8yKoBs-/0/1796659265800?e=1798142400&v=beta&t=2d_0gGWOpHrlZqnC2YWZXCQMckWYyAORqJyeUCqkSRk",
+      "w": 720,
+      "h": 720,
+      "duree_ms": 14966
+     }
+    }
+   ]
+  },
+  {
+   "id": 78,
+   "nom": "L'Immobilière Valrim",
+   "url": "https://www.linkedin.com/company/l'immobili%C3%A8re-valrim/",
+   "statut": "suivie",
+   "company_id": "72267275",
+   "nom_linkedin": "L'Immobilière Valrim",
+   "n_trouves": 9,
+   "dernier_ts": 1797436527354,
+   "dernier_post": "1 j",
+   "actif": "OUI",
+   "n_7j": 2,
+   "posts": [
+    {
+     "urn": "urn:li:activity:7538995216427462656",
+     "ts": 1797436527354,
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538995216427462656",
+     "texte": "🔑 Devenir propriétaire est souvent plus accessible qu'on ne\nle pense.\n\nAux Jardins de Libéri, à Montboucher-sur-Jabron,\nL'Immobilière Valrim propose 8 appartements neufs (6 T3 et\n2 T2) en Prêt Social Location-Accession. Le PSLA permet\nd'acheter à un prix plus avantageux, sous conditions de\nressources. Beaucoup de ménages y sont éligibles sans le\nsavoir.\n\nUne résidence à taille humaine, à 5 km de Montélimar, où\nchaque logement a son entrée indépendante, son jardin ou\nsa terrasse.\n\n👉 Pour vérifier votre éligibilité ou celle de vos proches :\n04 75 00 75 80\nhttps://hubs.li/Q04HSVKH0\nContact@groupe-valrim.fr",
+     "entete": "",
+     "auteur": "L'Immobilière Valrim",
+     "reprise": null,
+     "date": "1 j",
+     "kind": [
+      "imageComponent"
+     ],
+     "images": [
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D5610AQHiO5OJlKIRuw/image-shrink_1280/B56aJ_kLwbGUAc-/0/1797436522072?e=1798142400&v=beta&t=ITULZYIxCKHsICLTWcGz0s9GhCYRc42N1Rt97Pv4Aqc",
+       "w": 1080,
+       "h": 1080
+      }
+     ],
+     "doc_pages": [],
+     "video": null
+    },
+    {
+     "urn": "urn:li:activity:7538279185379717121",
+     "ts": 1797265812249,
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538279185379717121",
+     "texte": "️🏔️ Le Grésivaudan, entre Belledonne et Chartreuse, est l'un des territoires les plus attractifs de l'Isère.\nL'Immobilière Valrim y présente Asanoha, sa nouvelle résidence à Saint-Ismier.\n\nSituée sur la rive droite, aux portes de Grenoble, la commune associe un cadre naturel d'exception, des commerces et services de proximité et un bassin économique parmi les plus dynamiques du département.\n\nAsanoha compte 12 appartements neufs du T2 au T4. Chacun est prolongé par une terrasse ou un balcon ouvert sur les massifs et bénéficie de prestations soignées.\n\nAvec ce programme, nous poursuivons notre engagement : concevoir des logements de qualité, durables et en accord avec leur environnement, au plus près des besoins du territoire.\n\n👉 Pour en savoir plus : https://hubs.li/Q04HSDDG0\n04 76 65 18 20\ncontact@groupe-valrim.fr\n\n#ImmobiliereValrim #Gresivaudan #ImmobilierNeuf",
+     "entete": "",
+     "auteur": "L'Immobilière Valrim",
+     "reprise": null,
+     "date": "3 j",
+     "kind": [
+      "imageComponent"
+     ],
+     "images": [
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4D10AQGAnNG_VqrvVA/image-shrink_1280/B4DaJ1Y9P6GcAY-/0/1797265806560?e=1798142400&v=beta&t=uRDgdGuHqHsmNEBoAn63VytpaLFq7oclHEh2nl-wjBc",
+       "w": 1080,
+       "h": 1080
+      }
+     ],
+     "doc_pages": [],
+     "video": null
+    }
+   ]
+  },
+  {
+   "id": 79,
+   "nom": "Habitat dauphinois",
+   "url": "https://www.linkedin.com/showcase/habitat-dauphinois---groupe-valrim/",
+   "statut": "suivie",
+   "company_id": "72519650",
+   "nom_linkedin": "Habitat Dauphinois - Groupe Valrim",
+   "n_trouves": 9,
+   "dernier_ts": 1797264063156,
+   "dernier_post": "3 j",
+   "actif": "OUI",
+   "n_7j": 1,
+   "posts": [
+    {
+     "urn": "urn:li:activity:7538271849152016385",
+     "ts": 1797264063156,
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538271849152016385",
+     "texte": "🌿 LANCEMENT COMMERCIAL – VIA VERCORS À ALIXAN\n\nHabitat Dauphinois vous présente Via Vercors, une nouvelle résidence à Alixan, idéalement située entre Valence et Romans-sur-Isère.\n\n🏡 16 appartements du T2 au T4, dans un cadre paisible à deux pas du cœur du village.\n\n✨ Des logements confortables et fonctionnels, avec jardins privatifs ou belles terrasses pour profiter pleinement de chaque instant.\n\n🔑 Et si devenir propriétaire était plus accessible ?\n\nLes logements sont proposés en Location-Accession (PSLA), un dispositif permettant d'accéder progressivement à la propriété sous certaines conditions.\n\nEt si votre prochain chez-vous était ici ?\n\n🔗 Découvrez la résidence : https://hubs.li/Q04GVJLB0\n\n📞 04 75 44 92 20 – Notre équipe est à votre écoute pour concrétiser votre projet immobilier.",
+     "entete": "",
+     "auteur": "Habitat Dauphinois - Groupe Valrim",
+     "reprise": null,
+     "date": "3 j",
+     "kind": [
+      "documentComponent"
+     ],
+     "images": [],
+     "doc_pages": [
+      "https://media.licdn.com/dms/image/v2/D4D10AQEed2AL4wJR0A/ads-document-cover-images_1920/B4DaJ1SSgAHcBI-/0/1797264061965?e=1798142400&v=beta&t=EPLhU6s1j05lK-_f5gQam_c_itETCO0wJ_tlPPs98kA"
+     ],
+     "video": null
+    },
+    {
+     "urn": "urn:li:activity:7535969976936165376",
+     "ts": 1796715254053,
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7535969976936165376",
+     "texte": "🎬 À la rencontre de Julia et Héléna !\n\nAujourd’hui, nous vous invitons à découvrir Julia et Héléna, chargées de clientèle chez Habitat Dauphinois - Groupe Valrim🏡\n\nÀ travers ce portrait croisé, elles nous ouvrent les portes de leur quotidien et nous racontent leur métier, leur parcours et ce qui les anime chaque jour ❤️\n\nLeur rôle, leur relation avec les demandeurs de logement, les moments qui les marquent… Elles partagent avec nous leur expérience et leur vision d’un métier avant tout tourné vers l’humain et l’accompagnement.\n\nUn grand merci à Julia et Héléna pour ce beau partage d’expérience ! 👏\n\n🎥 Découvrez leur témoignage en vidéo !",
+     "entete": "Habitat Dauphinois - Groupe Valrim reposted this",
+     "auteur": "GROUPE VALRIM",
+     "reprise": null,
+     "date": "1 sem.",
+     "kind": [
+      "linkedInVideoComponent"
+     ],
+     "images": [
+      {
+       "url": "https://media.licdn.com/dms/image/v2/D4E05AQGtPxt3j9JKUg/videocover-high/B4EaI7_GOWK0BM-/0/1796302729849?e=1798142400&v=beta&t=4BIALYDKQ2ZCN5vWAQl93NVN0kc7CtUWks7bhP_DXGw",
+       "w": 1280,
+       "h": 720
+      }
+     ],
+     "doc_pages": [],
+     "video": {
+      "url": "https://dms.licdn.com/playlist/vid/v2/D4E05AQGtPxt3j9JKUg/mp4-720p-30fp-crf28/B4EaI7_GOWK0B8-/0/1796302737046?e=1798142400&v=beta&t=J7QJqjacy37xyvXyr92WFgHRmXEGUwYf-KFoiO1g3JI",
+      "w": 1280,
+      "h": 720,
+      "duree_ms": 141500
+     }
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "nom": "Gibert Immobilier",
+   "url": "https://www.linkedin.com/company/gibert-immobilier/",
+   "statut": "dormante",
+   "company_id": "7089001",
+   "nom_linkedin": "Gibert Immobilier",
+   "n_trouves": 3,
+   "dernier_ts": 1796727679846,
+   "dernier_post": "1 sem.",
+   "actif": "NON",
+   "n_7j": 0,
+   "posts": []
+  },
+  {
+   "id": 24,
+   "nom": "Amélogis",
+   "url": "https://www.linkedin.com/company/amelogis/",
+   "statut": "dormante",
+   "company_id": "14063216",
+   "nom_linkedin": "Amélogis",
+   "n_trouves": 2,
+   "dernier_ts": 1767866045830,
+   "dernier_post": "11 mois",
+   "actif": "NON",
+   "n_7j": 0,
+   "posts": []
+  },
+  {
+   "id": 35,
+   "nom": "IMMO de FRANCE NORMANDIE",
+   "url": "https://www.linkedin.com/company/immo-de-france-normandie/",
+   "statut": "dormante",
+   "company_id": "26443942",
+   "nom_linkedin": "IMMO DE FRANCE NORMANDIE",
+   "n_trouves": 1,
+   "dernier_ts": 1780337761238,
+   "dernier_post": "7 mois",
+   "actif": "NON",
+   "n_7j": 0,
+   "posts": []
+  },
+  {
+   "id": 44,
+   "nom": "Aveyron Habitat",
+   "url": "https://www.linkedin.com/company/aveyron-habitat/",
+   "statut": "dormante",
+   "company_id": "26150531",
+   "nom_linkedin": "AVEYRON HABITAT",
+   "n_trouves": 0,
+   "dernier_ts": null,
+   "dernier_post": "aucun",
+   "actif": "NON",
+   "n_7j": 0,
+   "posts": []
+  },
+  {
+   "id": 69,
+   "nom": "Maisons d'en Flandre",
+   "url": "https://www.linkedin.com/company/maisons-d%27en-flandre/",
+   "statut": "dormante",
+   "company_id": "11046274",
+   "nom_linkedin": "Maisons d'en Flandre",
+   "n_trouves": 0,
+   "dernier_ts": null,
+   "dernier_post": "aucun",
+   "actif": "NON",
+   "n_7j": 0,
+   "posts": []
+  },
+  {
+   "id": 70,
+   "nom": "Maisons d'en France Nord",
+   "url": "https://www.linkedin.com/company/maisons-d%27en-france-nord-pas-de-calais/",
+   "statut": "dormante",
+   "company_id": "16178375",
+   "nom_linkedin": "Maisons d'en France Nord-Pas de Calais",
+   "n_trouves": 0,
+   "dernier_ts": null,
+   "dernier_post": "aucun",
+   "actif": "NON",
+   "n_7j": 0,
+   "posts": []
+  },
+  {
+   "id": 71,
+   "nom": "Maisons ECC",
+   "url": "https://www.linkedin.com/company/maisons-ecc/",
+   "statut": "dormante",
+   "company_id": "11044874",
+   "nom_linkedin": "Maisons ECC",
+   "n_trouves": 0,
+   "dernier_ts": null,
+   "dernier_post": "aucun",
+   "actif": "NON",
+   "n_7j": 0,
+   "posts": []
+  }
+ ]
 }
